@@ -21901,13 +21901,13 @@
         },
         {
           "date": "2026-11-27",
-          "nav": 9.9321
+          "nav": 9.9947
         }
       ],
       "latest_date": "2026-11-27",
-      "latest_nav": 9.9321,
-      "change_since_first_pct": -0.86,
-      "change_1d_pct": -0.52,
+      "latest_nav": 9.9947,
+      "change_since_first_pct": -0.23,
+      "change_1d_pct": 0.1,
       "return_1m_pct": null,
       "return_3m_pct": null,
       "return_annualised_pct": null
