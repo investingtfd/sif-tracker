@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-25T08:04:14.815Z",
+ "updated_at": "2026-11-30T11:56:51.586Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -2758,57 +2758,57 @@
      -2.4
     ]
    ],
-   "net_assets_cr": 211.03,
+   "net_assets_cr": 211.74,
    "top_equity": [
     [
-     "HDFC Bank Ltd",
-     "Banks",
-     4.81
+     "ICICI Bank Ltd",
+     "",
+     5.08
     ],
     [
-     "ICICI Bank Ltd",
-     "Banks",
-     4.31
+     "HDFC Bank Ltd",
+     "",
+     5.04
     ],
     [
      "Reliance Industries Ltd",
-     "Petroleum Products",
-     4.14
+     "",
+     4.33
     ],
     [
      "Bharti Airtel Ltd",
-     "Telecom - Services",
-     2.94
+     "",
+     3.37
     ],
     [
      "Infosys Ltd",
-     "IT - Software",
-     2.55
+     "",
+     3.3
     ],
     [
      "Larsen & Toubro Ltd",
-     "Construction",
-     2.5
+     "",
+     3.18
     ],
     [
      "State Bank of India",
-     "Banks",
-     2.33
+     "",
+     2.5
     ],
     [
-     "Bajaj Finance Ltd",
-     "Finance",
-     1.86
+     "Tata Consultancy Services Ltd",
+     "",
+     2.17
     ],
     [
      "Axis Bank Ltd",
-     "Banks",
+     "",
      1.83
     ],
     [
      "ITC Ltd",
-     "Diversified FMCG",
-     1.75
+     "",
+     1.76
     ]
    ],
    "top_debt": [],
@@ -2915,7 +2915,7 @@
    "unhedged_short": 2.2,
    "unhedged_count": 6,
    "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets. Calls written on stocks the fund holds (covered calls, 1.35% of net assets at exposure value) are left out; the AMC counts them as non-hedging.",
-   "as_of": "2026-09-30",
+   "as_of": "2026-10-31",
    "source": "Franklin Templeton Mutual Fund monthly portfolio disclosure",
    "name": "Sapphire Equity Long-Short Fund",
    "source_url": "https://www.franklintempletonindia.com/sapphiresif/reports",
@@ -2941,6 +2941,24 @@
       "note": "Outstanding derivative exposure was 2.41% of net assets in September."
      }
     ]
+   },
+   "factsheet_only": true,
+   "split_source": "Fund size, top positions and risk band as on 30 Oct 2026 (monthly factsheet; last business day of October). Asset split, sectors, holdings count and derivatives as on 30 Sep 2026, pending the full October portfolio",
+   "stale_sections": {
+    "unhedged": "30 Sep 2026",
+    "sectors": "30 Sep 2026"
+   },
+   "performance": {
+    "as_on": "2026-10-30",
+    "benchmark": "Nifty 500 TRI",
+    "periods": [
+     {
+      "period": "Since inception",
+      "fund_pct": -10.2,
+      "benchmark_pct": -7.19
+     }
+    ],
+    "note": "Simple annualised since inception (29 Apr 2026), Regular plan Growth"
    }
   },
   "SIF-102": {
