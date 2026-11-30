@@ -1,5 +1,47 @@
 # SIF Tracker daily run log
 
+## 2026-11-30 07:56 Lisbon time (limited sweep, no changes)
+Result: nothing changed, facts.json not committed. Only the AMCs with funds below 31 Oct, the factsheet-only AMCs' workbook pages and the new-fund AMCs were checked; the full factsheet/checklist pass for the other AMCs was not run in this firing.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- None found. No October workbook or factsheet is out for Franklin (Sep newest), Arudha (30 Sep newest monthly), Tata (30 Sep workbook, Oct factsheet already loaded), Wealth Co (Sep), quant (Sep, next Nov), 360 ONE (Sep Excel, Oct factsheet already loaded) or Kotak (Sep workbook).
+
+### Data completeness
+Target date 31 Oct 2026. 34 of 39 SIF funds (87%) have data as on 31 Oct 2026 (unchanged); 11 of those are factsheet-only. Not in tracker: SIF-183, SIF-190.
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-96 | Franklin Sapphire | 30 Sep 2026 | Franklin lists Sep 2026 as newest portfolio and factsheet |
+| SIF-40 | Arudha | 15 Oct 2026 | Newest monthly file is 30 Sep 2026; no October file or factsheet |
+| SIF-114 | Arthaya / Union MF | 30 Sep 2026 | unionmf.com navigation denied in the browser pane |
+| SIF-183 | Eminence (AlphaGrep) | not in tracker yet | Not re-checked today; no portfolio or factsheet on 29 Nov |
+| SIF-190 | Select SIF (Sundaram) | not in tracker yet | Not re-checked today; no SIF portfolio on 29 Nov |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Site would not open | Arthaya SIF-114 | unionmf.com denied in the browser pane again | Needs Ashish: allow/open https://www.unionmf.com/arthayasif in the Claude browser pane |
+| 2 | Kotak loader URL | Kotak SIF-146 | Kotak SIF is now at infinitysif.kotakmf.com; TU.kotakApiBase() returns a relative path (/sif/kotakapi/sif-forms/user/) that works on that origin; listing shows only Sep (IHLSsept.xlsx) and Jul workbooks | Will retry automatically next run (open infinitysif.kotakmf.com before TU.loadKotakFull) |
+| 3 | Sweep incomplete | Apex, Edelweiss, HSBC, iSIF, Invesco, SBI, Jio, ITI, Mirae factsheet and checklist pass | Not opened in this firing | Will retry automatically next run |
+
+### AMC by AMC (AMCs opened this run only)
+| AMC | Page opened | Newest Excel | Newest factsheet | Action | Done |
+|---|---|---|---|---|---|
+| Franklin (96) | yes | 30 Sep 2026 | 30 Sep 2026 | nothing new | 🟥 0% |
+| Arudha (40, 62) | yes | 30 Sep 2026 | not listed after Apr 2026 | nothing new | 🟧 SIF-62 on 31 Oct, SIF-40 on 15 Oct |
+| Tata Titanium (29, 102, 169) | API yes | 30 Sep 2026 | 31 Oct 2026 (loaded) | nothing new | 🟧 50% |
+| Wealth Co (105, 111) | yes | 30 Sep 2026 | none | nothing new | 🟧 50% |
+| 360 ONE (55, 87, 143) | yes | 30 Sep 2026 | 31 Oct 2026 (loaded) | nothing new | 🟧 50% |
+| quant (3, 7, 25, 93, 117) | yes | 30 Sep 2026 | not checked | nothing new | 🟧 50% |
+| Kotak (146) | yes (new domain) | Sep 2026 | Oct 2026 (loaded) | nothing new | 🟧 50% |
+| Arthaya (114) | blocked | n/a | n/a | skipped | 🟥 0% |
+| other AMCs | not opened | n/a | n/a | not checked this run | n/a |
+
+Industry AUM (AMFI): not re-checked today (31 Oct 2026 on 29 Nov).
+
 ## 2026-11-29 09:50 Lisbon time (limited sweep, no changes)
 Result: nothing changed, facts.json not committed. Checklist (L32/L35) was NOT run for all funds in this firing; only the AMCs with open items were opened (see table). Today's firing was a late start (scheduled 07:52, ran 08:45 UTC).
 
