@@ -1,5 +1,39 @@
 # SIF Tracker daily run log
 
+## 2026-11-30 12:00 Lisbon time (catch-up)
+Result: 1 fund updated (SIF-96 Sapphire, from the Franklin 30 Oct factsheet). facts.json committed and verified (37 funds, none lost).
+
+**Updates found and made**
+- SIF-96 Sapphire Equity Long-Short: Franklin factsheet as on 30 Oct 2026 (stored as 31 Oct), size Rs 211.74 cr (was 211.03), risk band 5, top 10 holdings, since-inception return. Marked factsheet-only; sectors, split and derivatives stay as on 30 Sep until the October workbook.
+
+**Updates available but not made, or only partly made**
+- Franklin October workbook not out (newest 30 Sep, bi-monthly); will load when published.
+- Key-details block (Step 3h) for SIF-96 only partly written: this entry has no scheme_details, so only the performance line was added.
+
+### Data completeness
+Up to date: 35 of 39 SIF funds (90%) have data as on 31 Oct 2026; 12 of those from the factsheet only.
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 15 Oct 2026 | Newest monthly file is 30 Sep 2026; no October file or factsheet |
+| SIF-114 | Arthaya / Union MF | 30 Sep 2026 | unionmf.com navigation denied in the browser pane |
+| SIF-183 | Eminence | not in tracker yet | No portfolio found earlier today |
+| SIF-190 | Select SIF (Sundaram) | not in tracker yet | No SIF portfolio found earlier today |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Site would not open | Arthaya SIF-114 | unionmf.com navigation denied | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
+| 2 | No October file | Arudha SIF-40 | Newest monthly file 30 Sep | Will retry automatically next run |
+
+### AMC by AMC (catch-up: only AMCs checked)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement |
+|---|---|---|---|---|---|---|---|---|
+| Arudha | SIF-40, SIF-62 | 15 Oct / 31 Oct | 🟧 50% | yes | 30 Sep 2026 | none newer | nothing new | none |
+| Franklin Sapphire | SIF-96 | 31 Oct (factsheet) | 🟧 50% | yes | 30 Sep 2026 | 30 Oct 2026 | loaded from factsheet | 0% -> 50% |
+| Arthaya / Union | SIF-114 | 30 Sep | 🟥 0% | blocked | n/a | n/a | skipped: navigation denied | none |
+other AMCs: unchanged since the earlier run today
+
 ## 2026-11-30 07:56 Lisbon time (limited sweep, no changes)
 Result: nothing changed, facts.json not committed. Only the AMCs with funds below 31 Oct, the factsheet-only AMCs' workbook pages and the new-fund AMCs were checked; the full factsheet/checklist pass for the other AMCs was not run in this firing.
 
