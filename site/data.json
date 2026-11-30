@@ -7478,16 +7478,16 @@
         },
         {
           "date": "2026-11-30",
-          "nav": 10.5498
+          "nav": 10.6545
         }
       ],
       "latest_date": "2026-11-30",
-      "latest_nav": 10.5498,
-      "change_since_first_pct": 5.5,
-      "change_1d_pct": 0.06,
-      "return_1m_pct": 6.99,
-      "return_3m_pct": 3.69,
-      "return_annualised_pct": 5.77
+      "latest_nav": 10.6545,
+      "change_since_first_pct": 6.54,
+      "change_1d_pct": 1.06,
+      "return_1m_pct": 8.05,
+      "return_3m_pct": 4.72,
+      "return_annualised_pct": 6.87
     },
     {
       "scheme_code": "SIF-40",
