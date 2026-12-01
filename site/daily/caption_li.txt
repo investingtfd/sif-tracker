@@ -1,6 +1,6 @@
 Ashish Jain | ARN-294841 | AMFI Registered Mutual Fund & SIF Distributor
 
-📊 SIF daily sheet. NAV as on 27 Nov 2026: 16 of 39 SIFs up on the day. Best: Magnum Ex-Top 100 +0.3%. Weakest: Arthaya Equity −1.2%.
+📊 SIF daily sheet. NAV as on 30 Nov 2026: 39 of 39 SIFs up on the day. Best: Altiva Equity +2.1%. Weakest: RedHex Hybrid +0.0%.
 
 ▪️ 1D, 1W, 1M, 3M, 6M and since start
 ▪️ Risk-adjusted (Sharpe) rank and SD (volatility) within each strategy
