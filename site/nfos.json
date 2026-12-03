@@ -24,11 +24,12 @@
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
+    "Altiva SIF ISID",
     "SEBI filings (Mutual Funds draft)",
-    "Altiva SIF ISID"
+    "SIFPrime"
    ],
-   "url": "https://www.edelweissmf.com/altivasif",
    "note": "NFO dates 4 - 18 Dec 2026 per SIFscan; verify on Edelweiss page. draft ISID filed with SEBI on 6 Oct 2026 by Edelweiss AMC (Altiva SIF). Risk band 3 (Moderately High); benchmark Nifty 50 TRI (50%) + Nifty Short Duration Debt Index (35%) + Gold (7.5%) + Silver (7.5%); Rs 10 per unit.",
+   "url": "https://www.edelweissmf.com/altivasif",
    "amfi": false,
    "first_seen": "2026-11-04"
   },
@@ -39,11 +40,12 @@
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
+    "H-SIF ISID",
     "SEBI filings (Mutual Funds draft)",
-    "H-SIF ISID"
+    "SIFPrime"
    ],
-   "url": "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/h-sif-equity-ex-top-100-long-short-fund_105645.html",
    "note": "Upcoming soon: SEBI draft filed 6 Nov 2026 by HDFC Asset Management (H-SIF by HDFC Mutual Fund). NFO dates 4 - 18 Dec 2026 per SIFscan (28 Nov 2026); verify on HDFC H-SIF page. Risk band 3 (per SEBI draft SID, 6 Nov 2026); benchmark NIFTY 500 TRI.",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/h-sif-equity-ex-top-100-long-short-fund_105645.html",
    "amfi": false,
    "first_seen": "2026-11-06"
   },
@@ -54,12 +56,13 @@
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
-    "SEBI filings (Mutual Funds draft)",
     "Numa SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime",
     "SIFscan"
    ],
-   "url": "https://nuvamamutualfund.com/numasif",
    "note": "NFO dates 04/12/2026 to 18/12/2026 per SIFscan (confirmed by Ashish to use SIFscan dates, 25 Nov 2026); verify on AMC page. draft ISID filed with SEBI on 2 Nov 2026 by Nuvama Asset Management Ltd (Numa SIF by Nuvama Mutual Fund). Risk band 5 (Very High); benchmark NIFTY 500 TRI, also risk band 5; Rs 10 per unit.",
+   "url": "https://nuvamamutualfund.com/numasif",
    "amfi": false,
    "first_seen": "2026-11-04"
   },
