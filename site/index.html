@@ -307,6 +307,7 @@ function cleanSchemeName(name) {
 }
 
 let AUM = null;
+let AUM360 = null;
 
 async function init() {
   const res = await fetch('data.json');
@@ -319,6 +320,12 @@ async function init() {
     AUM = aumRes.ok ? await aumRes.json() : null;
   } catch (e) {
     AUM = null; // best-effort - the page works fine without it
+  }
+  try {
+    const r360 = await fetch('aum_sif360.json', { cache: 'no-store' });
+    AUM360 = r360.ok ? await r360.json() : null;
+  } catch (e) {
+    AUM360 = null; // secondary, provisional source; best-effort
   }
 
   document.getElementById('asOf').textContent = `Data as of ${DATA.generated_at_data_date}`;
@@ -372,18 +379,28 @@ function renderKpis() {
   `;
 }
 
+function provisionalAumHtml() {
+  // SIF360's AMC-wise month-end total is shown only while it is newer than AMFI's official report
+  if (!AUM360 || !AUM360.total_aum_cr || !AUM360.as_of) return '';
+  if (AUM && AUM.as_of && AUM.as_of >= AUM360.as_of) return '';
+  const d = new Date(AUM360.as_of + 'T00:00:00Z');
+  const when = isNaN(d) ? AUM360.as_of : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return `<div class="aum-status"><strong>Provisional: ~₹${Math.round(AUM360.total_aum_cr).toLocaleString('en-IN')} Cr</strong> as of ${when}, an AMC-wise estimate compiled by <a href="https://www.sif360.com/sif-aum" target="_blank" rel="noopener">SIF360</a>. Replaced by AMFI's official figure once it is published.</div>`;
+}
+
 function renderAum() {
   const el = document.getElementById('aumPanel');
+  const prov = provisionalAumHtml();
   if (!AUM || !AUM.grand_total || AUM.grand_total.net_aum_cr == null) {
     el.innerHTML = `
       <div class="aum-label"><strong>Category AUM</strong> — sourced monthly from AMFI's official SIF report (no per-scheme AUM exists anywhere for SIFs today).</div>
-      <div class="aum-status">Waiting on the next monthly report from AMFI.</div>`;
+      <div class="aum-status">Waiting on the next monthly report from AMFI.</div>${prov}`;
     return;
   }
   const gt = AUM.grand_total;
   el.innerHTML = `
     <div class="aum-label"><strong>₹${gt.net_aum_cr.toLocaleString('en-IN')} Cr</strong> total SIF industry AUM (as of ${AUM.as_of || AUM.report_month})</div>
-    <div class="aum-status">Category-level, from AMFI's monthly report — refreshes automatically each month.</div>`;
+    <div class="aum-status">Category-level, from AMFI's monthly report — refreshes automatically each month.</div>${prov}`;
 }
 
 const MEDAL_CLASS = ['gold', 'silver', 'bronze'];
