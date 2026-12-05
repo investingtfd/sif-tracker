@@ -1,0 +1,209 @@
+{
+ "source": "SIF360 AMC-wise compilation (provisional, not AMFI)",
+ "source_url": "https://www.sif360.com/sif-aum",
+ "fetched_at": "2026-12-05T22:49:25.892021Z",
+ "as_of": "2026-11-30",
+ "total_aum_cr": 48441.0,
+ "amcs": [
+  {
+   "rank": 1,
+   "sif": "Altiva SIF",
+   "amc": "Edelweiss Mutual Fund",
+   "aum_cr": 15690.0,
+   "share_pct": 32.4,
+   "change_cr": 1320.0,
+   "change_pct": 9.2,
+   "new": false
+  },
+  {
+   "rank": 2,
+   "sif": "iSIF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "aum_cr": 7338.0,
+   "share_pct": 15.1,
+   "change_cr": 873.0,
+   "change_pct": 13.5,
+   "new": false
+  },
+  {
+   "rank": 3,
+   "sif": "Magnum SIF",
+   "amc": "SBI Mutual Fund",
+   "aum_cr": 5910.0,
+   "share_pct": 12.2,
+   "change_cr": 226.0,
+   "change_pct": 4.0,
+   "new": false
+  },
+  {
+   "rank": 4,
+   "sif": "qsif",
+   "amc": "quant Mutual Fund",
+   "aum_cr": 5060.0,
+   "share_pct": 10.4,
+   "change_cr": 648.0,
+   "change_pct": 14.7,
+   "new": false
+  },
+  {
+   "rank": 5,
+   "sif": "Infinity SIF",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "aum_cr": 4669.0,
+   "share_pct": 9.6,
+   "change_cr": 828.0,
+   "change_pct": 21.6,
+   "new": false
+  },
+  {
+   "rank": 6,
+   "sif": "Redhex SIF",
+   "amc": "HSBC Mutual Fund",
+   "aum_cr": 2113.0,
+   "share_pct": 4.4,
+   "change_cr": 317.0,
+   "change_pct": 17.7,
+   "new": false
+  },
+  {
+   "rank": 7,
+   "sif": "Titanium SIF",
+   "amc": "Tata Mutual Fund",
+   "aum_cr": 1465.0,
+   "share_pct": 3.0,
+   "change_cr": 256.0,
+   "change_pct": 21.2,
+   "new": false
+  },
+  {
+   "rank": 8,
+   "sif": "Apex SIF",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "aum_cr": 1360.0,
+   "share_pct": 2.8,
+   "change_cr": 317.0,
+   "change_pct": 30.4,
+   "new": false
+  },
+  {
+   "rank": 9,
+   "sif": "Dyna SIF",
+   "amc": "360 ONE Asset",
+   "aum_cr": 1350.0,
+   "share_pct": 2.8,
+   "change_cr": 120.0,
+   "change_pct": 9.8,
+   "new": false
+  },
+  {
+   "rank": 10,
+   "sif": "Prism SIF",
+   "amc": "Jio BlackRock Mutual Fund",
+   "aum_cr": 744.0,
+   "share_pct": 1.5,
+   "change_cr": 128.0,
+   "change_pct": 20.8,
+   "new": false
+  },
+  {
+   "rank": 11,
+   "sif": "Summit SIF",
+   "amc": "Invesco Mutual Fund",
+   "aum_cr": 623.0,
+   "share_pct": 1.3,
+   "change_cr": 207.0,
+   "change_pct": 49.8,
+   "new": false
+  },
+  {
+   "rank": 12,
+   "sif": "Platinum SIF",
+   "amc": "Mirae Asset Mutual Fund",
+   "aum_cr": 421.0,
+   "share_pct": 0.9,
+   "change_cr": 25.0,
+   "change_pct": 6.3,
+   "new": false
+  },
+  {
+   "rank": 13,
+   "sif": "Arudha SIF",
+   "amc": "Bandhan Mutual Fund",
+   "aum_cr": 357.0,
+   "share_pct": 0.7,
+   "change_cr": 29.0,
+   "change_pct": 8.8,
+   "new": false
+  },
+  {
+   "rank": 14,
+   "sif": "Select SIF",
+   "amc": "Sundaram Mutual Fund",
+   "aum_cr": 320.0,
+   "share_pct": 0.7,
+   "change_cr": null,
+   "change_pct": null,
+   "new": true
+  },
+  {
+   "rank": 15,
+   "sif": "Sapphire SIF",
+   "amc": "Franklin Templeton Mutual Fund",
+   "aum_cr": 236.0,
+   "share_pct": 0.5,
+   "change_cr": 24.0,
+   "change_pct": 11.3,
+   "new": false
+  },
+  {
+   "rank": 16,
+   "sif": "Diviniti SIF",
+   "amc": "ITI Mutual Fund",
+   "aum_cr": 225.0,
+   "share_pct": 0.5,
+   "change_cr": 0.0,
+   "change_pct": 0.0,
+   "new": false
+  },
+  {
+   "rank": 17,
+   "sif": "MSIF",
+   "amc": "Mahindra Manulife Mutual Fund",
+   "aum_cr": 220.0,
+   "share_pct": 0.5,
+   "change_cr": 51.0,
+   "change_pct": 30.2,
+   "new": false
+  },
+  {
+   "rank": 18,
+   "sif": "Arthaya SIF",
+   "amc": "Union Mutual Fund",
+   "aum_cr": 150.0,
+   "share_pct": 0.3,
+   "change_cr": 19.0,
+   "change_pct": 14.5,
+   "new": false
+  },
+  {
+   "rank": 19,
+   "sif": "WSIF",
+   "amc": "The Wealth Company Mutual Fund",
+   "aum_cr": 141.0,
+   "share_pct": 0.3,
+   "change_cr": 19.0,
+   "change_pct": 15.6,
+   "new": false
+  },
+  {
+   "rank": 20,
+   "sif": "Eminence SIF",
+   "amc": "AlphaGrep Mutual Fund",
+   "aum_cr": 49.0,
+   "share_pct": 0.1,
+   "change_cr": null,
+   "change_pct": null,
+   "new": true
+  }
+ ]
+}
