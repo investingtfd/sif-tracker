@@ -1,5 +1,43 @@
 # SIF Tracker daily run log
 
+## 2026-12-05 20:13 Lisbon time (limited sweep, no changes)
+Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; no AMC checked today had published November data. Only a subset of AMCs was opened in this firing (see table).
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- None found. Franklin (Excel every two months, Sep newest), Arudha (30 Sep newest), Tata (30 Sep workbook, 31 Oct factsheet already loaded), HSBC RedHex (31 Oct workbook and factsheet already loaded), Apex (31 Oct already loaded), iSIF (31 Oct already loaded) have nothing newer.
+
+### Data completeness
+Target date 30 Nov 2026. 0 of 40 SIF funds have data as on 30 Nov 2026 (November files not out yet); 34 of 40 funds are on 31 Oct 2026 (11 of them factsheet-only). Below 31 Oct: SIF-40 (15 Oct), SIF-114 (30 Sep). Not in tracker yet: SIF-183, SIF-190, SIF-192.
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 15 Oct 2026 | Newest monthly file is 30 Sep 2026; no Oct file or factsheet |
+| SIF-114 | Arthaya / Union MF | 30 Sep 2026 | unionmf.com navigation denied in the browser pane |
+| SIF-183 / SIF-190 / SIF-192 | not yet identified | not in tracker yet | Not re-checked in this firing |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Site would not open | Arthaya SIF-114 | unionmf.com denied in the browser pane again | Needs Ashish: allow/open https://www.unionmf.com/arthayasif in the Claude browser pane |
+| 2 | Sweep incomplete | Edelweiss, WSIF, Mirae, Franklin factsheet, Invesco, SBI, Jio, ITI, quant, 360 ONE, Kotak, new-fund AMCs, Industry AUM | Not opened in this firing | Will retry automatically next run |
+
+### AMC by AMC (AMCs opened this run only)
+| AMC | Page opened | Newest Excel | Newest factsheet | Action | Done |
+|---|---|---|---|---|---|
+| Franklin (96) | yes | 30 Sep 2026 | not re-checked | nothing new | 🟧 50% |
+| Arudha (40, 62) | yes | 30 Sep 2026 | none after Aug 2026 | nothing new | 🟧 SIF-62 on 31 Oct, SIF-40 on 15 Oct |
+| Tata Titanium (29, 102, 169) | API yes | 30 Sep 2026 | 31 Oct 2026 (loaded) | nothing new | 🟧 50% |
+| HSBC RedHex (128) | yes | 31 Oct 2026 (loaded) | 31 Oct 2026 | nothing new | 🟩 100% on Oct |
+| Apex (80, 154, 156) | yes | 31 Oct 2026 (loaded) | not checked | nothing new | 🟩 100% on Oct |
+| iSIF ICICI (34, 35, 124, 126) | yes | 31 Oct 2026 (loaded) | not checked | nothing new | 🟩 100% on Oct |
+| Arthaya (114) | blocked | n/a | n/a | skipped | 🟥 0% |
+| other AMCs | not opened | n/a | n/a | not checked this run | n/a |
+
+Industry AUM (AMFI): not re-checked today.
+
 ## 2026-11-30 12:00 Lisbon time (catch-up)
 Result: 1 fund updated (SIF-96 Sapphire, from the Franklin 30 Oct factsheet). facts.json committed and verified (37 funds, none lost).
 
