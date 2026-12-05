@@ -243,6 +243,18 @@
    "note": "Upcoming soon: draft ISID filed with SEBI on 20 Nov 2026 by Union Asset Management Company (Arthaya SIF by Union Mutual Fund; website unionmf.com/arthayasif). Interval strategy investing in equity and debt with limited short exposure. Risk band 3; benchmark NIFTY 50 Hybrid Composite Debt 50:50 Index (band 2); Rs 10 per unit. NFO dates not yet announced.",
    "amfi": false,
    "first_seen": "2026-11-24"
+  },
+  {
+   "name": "Baroda BNP Paribas SIF (brand to be announced)",
+   "amc": "Baroda BNP Paribas Mutual Fund",
+   "strategy": "Not yet announced",
+   "open": null,
+   "close": null,
+   "sources": [
+    "Cafemutual (2 Dec 2026)"
+   ],
+   "url": "https://cafemutual.com/news/industry/39459-baroda-bnp-paribas-mf-plans-sif-and-credit-aif-foray",
+   "note": "Upcoming soon: CEO Madhu Nair told Cafemutual (2 Dec 2026) the AMC plans to launch its SIF business shortly; no brand, SEBI filing or NFO dates published yet. Risk band not yet read."
   }
  ]
 }
