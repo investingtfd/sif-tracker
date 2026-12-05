@@ -43,6 +43,10 @@ jobs:
           pip install --quiet pandas lxml xlrd
           python3 scripts/fetch_monthly_aum.py
 
+      - name: Fetch SIF360 AMC-wise AUM, secondary source (best-effort)
+        continue-on-error: true  # provisional month-end AUM by AMC, usually a month ahead of AMFI; a miss keeps the previous file
+        run: python3 scripts/fetch_sif360_aum.py
+
       - name: Fetch benchmark indices (best-effort)
         continue-on-error: true  # index data is a nice-to-have; never block the NAV publish
         run: python3 scripts/fetch_indices.py
@@ -57,6 +61,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/history.csv site/data.json
           [ -f site/aum.json ] && git add site/aum.json || true
+          [ -f site/aum_sif360.json ] && git add site/aum_sif360.json || true
           [ -f site/indices.json ] && git add site/indices.json || true
           [ -f site/nfos.json ] && git add site/nfos.json || true
           [ -f site/pending.json ] && git add site/pending.json || true
