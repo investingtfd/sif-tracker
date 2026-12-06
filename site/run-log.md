@@ -1,5 +1,33 @@
 # SIF Tracker daily run log
 
+## 2026-12-06 11:55 Lisbon time (limited sweep, no changes)
+Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; none of the AMCs opened today had published November data. Only a subset of AMCs was opened in this firing.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- None found. HSBC RedHex (newest workbook and factsheet 31 Oct), Apex (newest portfolio 31 Oct, factsheet October file), Tata (workbook 30 Sep, factsheet 31 Oct, both already loaded) have no November file yet. Wealth Company page opened (file dates not read).
+
+### Data completeness
+Target date 30 Nov 2026. 0 of 40 SIF funds have data as on 30 Nov 2026 (November files not out yet); the tracker is on 31 Oct 2026 for 34 funds. Still below Oct: SIF-40 (15 Oct), SIF-114 (30 Sep). Not in tracker yet: SIF-183, SIF-190, SIF-192.
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Sweep incomplete | Edelweiss, Mirae, Franklin, Invesco, SBI, Jio, ITI, quant, 360 ONE, Kotak, iSIF, Arudha, Arthaya, new-fund AMCs, Industry AUM | Not opened in this firing | Will retry automatically next run |
+
+### AMC by AMC (AMCs opened this run only)
+| AMC | Page opened | Newest Excel | Newest factsheet | Action |
+|---|---|---|---|---|
+| HSBC RedHex (128) | yes | 31 Oct 2026 | 31 Oct 2026 | nothing new |
+| Apex (80, 154, 156) | yes | 31 Oct 2026 | October 2026 file | nothing new |
+| Tata Titanium (29, 102, 169) | API yes | 30 Sep 2026 | 31 Oct 2026 | nothing new |
+| Wealth Company (105, 111) | yes | not read | none exists | nothing verified |
+| other AMCs | not opened | n/a | n/a | not checked this run |
+
+Industry AUM (AMFI): not re-checked today.
+
 ## 2026-12-05 20:13 Lisbon time (limited sweep, no changes)
 Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; no AMC checked today had published November data. Only a subset of AMCs was opened in this firing (see table).
 
