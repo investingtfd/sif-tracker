@@ -3,12 +3,13 @@
  "items": [
   {
    "name": "Infinity Equity Long-Short Fund",
-   "amc": "Kotak Mutual Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
    "strategy": "Equity Long-Short",
    "open": "2026-11-17",
    "close": "2026-12-01",
    "sources": [
-    "SEBI filings (Mutual Funds draft)"
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime"
    ],
    "status": "NFO closed, awaiting first NAV",
    "first_seen": "2026-12-06"
