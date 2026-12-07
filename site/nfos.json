@@ -63,7 +63,7 @@
    ],
    "note": "NFO dates 04/12/2026 to 18/12/2026 per SIFscan (confirmed by Ashish to use SIFscan dates, 25 Nov 2026); verify on AMC page. draft ISID filed with SEBI on 2 Nov 2026 by Nuvama Asset Management Ltd (Numa SIF by Nuvama Mutual Fund). Risk band 5 (Very High); benchmark NIFTY 500 TRI, also risk band 5; Rs 10 per unit.",
    "url": "https://nuvamamutualfund.com/numasif",
-   "amfi": false,
+   "amfi": true,
    "first_seen": "2026-11-04"
   },
   {
