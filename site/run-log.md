@@ -1,5 +1,28 @@
 # SIF Tracker daily run log
 
+## 2026-12-07 19:16 Lisbon time (catch-up)
+Result: 2 funds updated; facts.json committed and verified (37 funds, no mutual-fund-unit lines, no risk band lost).
+
+**Updates found and made**
+- Apex SIF-154 Equity Long-Short: Excel, 30 Nov 2026, Rs 199.6 cr (was 149.65)
+- Apex SIF-156 Equity Ex-Top 100 Long-Short: Excel, 30 Nov 2026, Rs 304.14 cr (was 278.88)
+
+**Updates available but not made, or only partly made**
+- Apex SIF-80 Hybrid: 30 Nov Excel is out but not loaded. Its split now has Equity (unhedged) 32.44% and Mutual fund units 7.74%, and the hand-built AMC split (covered calls, arbitrage, special situations) cannot be rebuilt without the November factsheet. Will retry next run once the factsheet is out.
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Not loaded | Apex SIF-80 | Strategy split needs the November factsheet (L11) | Will retry automatically next run |
+| 2 | Big change to review | Apex SIF-156 | Shorts fell from 31.29% to 1.58%, long futures rose from 4.63% to 16.58% in the 30 Nov workbook | Needs Ashish: sanity-check against Apex's November factsheet when out |
+
+### AMC by AMC (catch-up: only Apex checked)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Apex / Aditya Birla | 3 | 30 Nov (154, 156), 31 Oct (80) | 🟧 67% | yes | 30 Nov | not checked | loaded SIF-154 and SIF-156 from Excel | 0% -> 67% |
+other AMCs: unchanged since the earlier run today.
+Commentary, scheme details and strategy blocks of SIF-154/156 are still as on 31 Oct; exposure card recomputed from the workbook.
+
 ## 2026-12-07 Lisbon time (limited sweep, no changes)
 Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; none of the AMCs I could open had published November data.
 
