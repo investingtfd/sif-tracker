@@ -1,5 +1,57 @@
 # SIF Tracker daily run log
 
+## 2026-12-07 Lisbon time (limited sweep, no changes)
+Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; none of the AMCs I could open had published November data.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- None found. Apex, iSIF, HSBC RedHex, Edelweiss Altiva, Tata/Titanium, Mirae and Arudha have no November file yet. Newest Excel is 31 Oct for all of them except Arudha (30 Sep) and Tata (30 Sep).
+
+### Data completeness
+Up to date: 0 of 40 SIF funds (0%) have data as on 30 Nov 2026
+of which 0 from the full Excel portfolio and 0 from the factsheet only
+37 funds are in the tracker (36 at 31 Oct, SIF-114 at 30 Sep, SIF-40 at 15 Oct). SIF-183, SIF-190 and SIF-192 are in the NAV feed but not in the tracker yet.
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Page blocked | 360 ONE DynaSIF | Cloudflare "Attention Required" (403) | Will retry automatically next run |
+| 2 | Page would not open | quant qsif | Browser pane refused qsif.com | Will retry automatically next run |
+| 3 | Page hung | SBI Magnum | sbimf.com hung, skipped as instructed | Will retry automatically next run |
+| 4 | Loader error | Kotak SIF-146 | The factsheet reader says the newest factsheet is a new one-pager layout with no fund size | Needs Ashish: the Kotak factsheet reader in adapters.js needs a fix for the new layout |
+| 5 | Not read | Invesco Summit SIF-150, Franklin, Jio, ITI | Invesco page showed no links in the pane. Franklin, Jio and ITI were not opened because of the time budget | Will retry automatically next run |
+| 6 | Not read | The Wealth Company | Links found, dates not read | Will retry automatically next run |
+| 7 | New funds | SIF-183, SIF-190, SIF-192 | In the NAV feed, no facts entry, not investigated today | Will retry automatically next run |
+| 8 | Unavailable | Arthaya SIF-114 | unionmf.com was not opened in this run | Will retry automatically next run |
+| 9 | File missing on AMC side | Arudha SIF-40, SIF-62 | Newest monthly file is 30 Sep, no October or November monthly file | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 3 | 31 Oct | 🟥 0% | yes | Oct 2026 (dropdown ends Oct) | not checked | nothing new | none |
+| RedHex / HSBC | 1 | 31 Oct | 🟥 0% | yes | 31 Oct | Oct 2026 | nothing new | none |
+| WSIF / Wealth Co | 2 | 31 Oct | 🟥 0% | yes | links found, dates not read | none | not read | none |
+| Titanium / Tata | 3 | 31 Oct | 🟥 0% | yes (API) | 30 Sep | 31 Oct | nothing new | none |
+| Platinum / Mirae | 1 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| Sapphire / Franklin | 1 | 31 Oct | 🟥 0% | not opened | n/a | n/a | skipped | none |
+| DynaSIF / 360 ONE | 3 | 31 Oct | 🟥 0% | blocked (Cloudflare) | n/a | n/a | skipped: blocked | none |
+| Summit / Invesco | 1 | 31 Oct | 🟥 0% | yes, no links visible | n/a | n/a | skipped | none |
+| qsif / quant | 5 | 31 Oct | 🟥 0% | blocked | n/a | n/a | skipped: refused | none |
+| Prism / Jio BlackRock | 1 | 31 Oct | 🟥 0% | not opened | n/a | n/a | skipped | none |
+| Diviniti / ITI | 1 | 31 Oct | 🟥 0% | not opened | n/a | n/a | skipped | none |
+| Magnum / SBI | 2 | 31 Oct | 🟥 0% | error (hung) | n/a | n/a | skipped | none |
+| iSIF / ICICI | 4 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| Apex / Aditya Birla | 3 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| Arudha / Bandhan | 2 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep | Sep 2026 | nothing new | none |
+| Infinity / Kotak | 1 | 31 Oct | 🟥 0% | yes | not read | not read | skipped: loader error | none |
+| Arthaya / Union | 1 | 30 Sep | 🟥 0% | not opened | n/a | n/a | skipped | none |
+
+Industry AUM (AMFI): not checked in this run.
+Strategy-split check (Step 3g): not run in this limited sweep.
+Key-details check (Step 3h): not run in this limited sweep.
+
 ## 2026-12-06 11:55 Lisbon time (limited sweep, no changes)
 Result: nothing changed, facts.json not committed. Target date is 30 Nov 2026; none of the AMCs opened today had published November data. Only a subset of AMCs was opened in this firing.
 
@@ -257,7 +309,6 @@ Target date 31 Oct 2026. 34 of 39 SIF funds (87%) have data as on 31 Oct 2026 (3
 | Arthaya (114) | blocked | n/a | n/a | skipped |
 | other AMCs | not opened | n/a | n/a | not checked this run |
 
-
 ## 2026-11-26 07:10 Lisbon time (partial sweep)
 Result: nothing changed, facts.json not committed.
 
@@ -290,7 +341,6 @@ Target date 31 Oct 2026. 34 of 37 funds in facts.json are on 31 Oct 2026 (SIF-96
 | Tata/Titanium (SIF-102, 29, 169) | yes (API) | 30 Sep 2026 | nothing new |
 | Arthaya | blocked | n/a | skipped |
 | other AMCs | not opened | n/a | not checked this run |
-
 
 ## 2026-11-25 09:30 Lisbon time (manual update from files supplied by Ashish)
 Result: 1 fund updated, facts.json committed.
@@ -343,7 +393,6 @@ Industry AUM (AMFI): not re-checked this run
 Strategy-split check (Step 3g): not run
 Key-details check (Step 3h): not run
 
-
 ## 2026-11-24 09:45 Lisbon time
 Checklist: PARTIAL sweep (not all AMCs re-opened; sites blocked or unchanged). facts.json NOT changed: no AMC had a newer file for any fund I could open.
 Result: nothing changed. facts.json not committed (37 funds, unchanged).
@@ -390,7 +439,6 @@ other AMCs: not re-opened in this run; unchanged since earlier entries.
 Industry AUM (AMFI): as on 31 Oct 2026 (fetched 24 Nov)
 Strategy-split check (Step 3g): not run
 Key-details check (Step 3h): not run
-
 
 ## 2026-11-21 13:25 Lisbon time
 Checklist: PARTIAL sweep. facts.json NOT changed (no AMC had a newer file for any fund). This run was started by hand from a Claude chat on Ashish's computer because the scheduled task could not start (computer not registered with the scheduler, bound_device_absent); it was not a full sweep of all AMCs.
