@@ -88,18 +88,19 @@
    "note": "Upcoming soon: SEBI nod for the Fokkus SIF platform reported 22 Sep 2026; no scheme or NFO dates announced yet."
   },
   {
-   "name": "Accelerate SIF",
+   "name": "Accelerate Equity Long-Short Fund",
    "amc": "Axis Mutual Fund",
-   "strategy": "",
+   "strategy": "Equity Long-Short",
    "open": null,
    "close": null,
    "sources": [
     "Accelerate SIF site",
     "Angel One",
-    "Business Today"
+    "Business Today",
+    "SEBI filings (ISID, 7 Dec 2026)"
    ],
-   "url": "https://acceleratesif.com/",
-   "note": "Upcoming soon: Axis Mutual Fund's SIF platform (equity and hybrid strategies planned) is live on acceleratesif.com; NFO dates not yet published."
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-equity-long-short-fund-isid_106091.html",
+   "note": "Upcoming soon: draft ISID filed with SEBI on 7 Dec 2026 by Axis Mutual Fund (Accelerate SIF, acceleratesif.com). NFO dates not yet published. Risk band not yet read."
   },
   {
    "name": "Numa SIF Equity Long-Short Fund",
@@ -255,6 +256,18 @@
    ],
    "url": "https://cafemutual.com/news/industry/39459-baroda-bnp-paribas-mf-plans-sif-and-credit-aif-foray",
    "note": "Upcoming soon: CEO Madhu Nair told Cafemutual (2 Dec 2026) the AMC plans to launch its SIF business shortly; no brand, SEBI filing or NFO dates published yet. Risk band not yet read."
+  },
+  {
+   "name": "Titanium Equity Ex-Top 100 Long-Short Fund",
+   "amc": "Tata Mutual Fund",
+   "strategy": "Equity Ex-Top 100 Long-Short",
+   "open": null,
+   "close": null,
+   "sources": [
+    "SEBI filings (ISID, 7 Dec 2026)"
+   ],
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/titanium-equity-ex-top-100-long-short-fund-isid_106089.html",
+   "note": "Upcoming soon: draft ISID filed with SEBI on 7 Dec 2026 under the Titanium SIF brand (Tata Mutual Fund). NFO dates not yet published. Risk band not yet read."
   }
  ]
 }
