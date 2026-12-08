@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T18:17:42.545Z",
+ "updated_at": "2026-12-08T07:59:23.024Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -980,166 +980,166 @@
    "allocation": [
     [
      "eq",
-     26.09
+     28.32
     ],
     [
      "fi",
-     50.35
+     51.41
     ],
     [
      "reit",
-     9.48
+     8.23
     ],
     [
      "invit",
-     14.08
+     12.03
     ]
    ],
-   "net_assets_cr": 1780.56,
+   "net_assets_cr": 2079.85,
    "top_equity": [
     [
      "Capital Infra Trust InvIT",
      "InvIT",
-     4.35
+     3.72
     ],
     [
      "Cube Highway Trust",
      "InvIT",
-     3.82
-    ],
-    [
-     "Mindspace Business Parks REIT",
-     "REIT",
-     3.03
-    ],
-    [
-     "IRB InvIT Fund",
-     "InvIT",
-     3.02
-    ],
-    [
-     "Knowledge Realty Trust",
-     "REIT",
-     2.9
+     3.32
     ],
     [
      "ICICI Bank Limited",
      "Banks",
-     2.85
+     3.12
+    ],
+    [
+     "Mindspace Business Parks REIT",
+     "REIT",
+     2.65
+    ],
+    [
+     "IRB InvIT Fund",
+     "InvIT",
+     2.53
+    ],
+    [
+     "Knowledge Realty Trust",
+     "REIT",
+     2.52
     ],
     [
      "Embassy Office Parks REIT",
      "REIT",
-     2.1
+     1.82
     ],
     [
      "Bharat Electronics Limited",
      "Aerospace & Defense",
-     1.83
+     1.74
     ],
     [
      "Reliance Industries Limited",
      "Petroleum Products",
-     1.69
+     1.72
     ],
     [
-     "Steel Authority of India Limited",
-     "Ferrous Metals",
-     1.57
+     "HDFC Bank Limited",
+     "Banks",
+     1.45
     ]
    ],
    "top_debt": [
     [
+     "IIFL SAMASTA Finance Ltd",
+     "CRISIL AA-",
+     3.79
+    ],
+    [
+     "JSW Paints Limited",
+     "ICRA AA-",
+     3.64
+    ],
+    [
      "GMR Airports Limited",
      "CRISIL AA-",
-     3.99
+     3.45
     ],
     [
      "Incred Financial Services Ltd",
      "CRISIL AA-",
-     3.35
+     2.89
     ],
     [
      "NABARD",
      "CRISIL AAA",
-     2.79
-    ],
-    [
-     "TRIUMPH COMPOSITES PVT LTD",
-     "IND AA-",
-     2.77
-    ],
-    [
-     "Liquid Gold Series 24",
-     "CRISIL A(SO)",
-     2.76
+     2.4
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 26.09,
-   "equity_net_pct": 26.09,
-   "holdings_count": 91,
-   "turnover_ratio": 1.56,
-   "derivative_gross_exposure_cr": 464.55,
+   "equity_gross_pct": 28.32,
+   "equity_net_pct": 28.32,
+   "holdings_count": 97,
+   "turnover_ratio": 1.85,
+   "derivative_gross_exposure_cr": 589.01,
    "derivative_basis": "futures",
    "risk_band": 2,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
-     8.01
-    ],
-    [
-     "Telecom - Services",
-     2.56
+     8.83
     ],
     [
      "Ferrous Metals",
-     2.4
+     2.08
     ],
     [
      "Petroleum Products",
-     2.05
+     2.07
+    ],
+    [
+     "Telecom - Services",
+     1.86
     ],
     [
      "Aerospace & Defense",
-     1.83
+     1.74
     ],
     [
      "Other sectors",
-     9.24
+     11.74
     ]
    ],
    "split": [
     [
      "Fixed income",
-     50.36
+     51.41
     ],
     [
      "Arbitrage",
-     26.07
+     28.32
     ],
     [
      "InvITs",
-     14.08
+     12.03
     ],
     [
      "REITs",
-     9.49
+     8.23
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (26.1%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (28.3%), before futures and options hedges",
    "name": "RedHex Hybrid Long-Short Fund",
    "source": "HSBC Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.assetmanagement.hsbc.co.in/en/redhex-sif/investor-resources/information-library",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "unhedged": [],
    "unhedged_long": 0,
    "unhedged_short": 0,
    "unhedged_count": 0,
-   "unhedged_note": "No unhedged derivative positions as on 31 Oct 2026. The futures the fund holds are equity-arbitrage hedges against matching stock holdings, not directional bets.",
+   "unhedged_note": "RedHex has not used unhedged derivatives since September 2026 (3 months running). The futures the fund holds are equity-arbitrage hedges against matching stock holdings, not directional bets (as on 30 Nov 2026 the AMC reports non-hedging futures and options as Nil).",
    "unhedged_zero_since": "2026-09-30",
-   "split_source": "RedHex factsheet and portfolio summary, 31 Oct 2026. The AMC's own table: Debt 50.36% (corporate bonds 28.01, securitised debt 9.57, G-sec 0.57, HSBC Money Market Fund units 6.48, TREPS 6.14 and net current assets -0.41), equity arbitrage 26.07%, InvITs 14.08%, REITs 9.49%. Money market units and TREPS earn interest and are shown in Fixed income; nothing is netted",
+   "split_source": "Monthly portfolio 30 Nov 2026. HSBC Money Market Fund units (7.99%) are in Fixed income. Key details, performance, debt quality and commentary are as on 31 Oct 2026 until the November factsheet is out",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "RedHex Factsheet, October 2026 (HSBC, data as on 31 Oct 2026)",
@@ -1239,17 +1239,17 @@
     "items": [
      [
       "Equity held (arbitrage)",
-      26.07,
+      28.32,
       "eq"
      ],
      [
       "Hedged by futures",
-      -26.07,
+      -28.32,
       "hd"
      ]
     ],
     "net": 0,
-    "note": "Every equity position is hedged with futures (the AMC's disclosure shows 26.07% hedged and 0.00% unhedged), so the fund carries about zero net equity. REITs and InvITs are not counted."
+    "note": "Every equity position is hedged with futures (the AMC's disclosure shows 28.32% hedged and no non-hedging positions), so the fund carries about zero net equity. REITs and InvITs are not counted."
    },
    "credit_quality": {
     "as_on": "2026-10-31",
