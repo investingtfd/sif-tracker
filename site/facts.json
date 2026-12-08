@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:59:23.024Z",
+ "updated_at": "2026-12-08T16:10:50.613Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -28,7 +28,7 @@
      2.34
     ]
    ],
-   "net_assets_cr": 12221.34,
+   "net_assets_cr": 13164,
    "top_equity": [
     [
      "RBL Bank Ltd.",
@@ -85,52 +85,52 @@
     [
      "T-Bill",
      "Sovereign",
-     11.77
+     11.18
     ],
     [
      "Bajaj Finance Ltd.",
      "AAA",
-     3.75
-    ],
-    [
-     "NABARD",
-     "AAA",
-     3.62
+     3.51
     ],
     [
      "SIDBI",
      "AAA",
-     2.88
+     3.47
     ],
     [
-     "REC Ltd.",
+     "NABARD",
      "AAA",
-     2.25
+     3.39
     ],
     [
      "Tata Capital Housing Finance",
      "AAA",
-     2.06
-    ],
-    [
-     "Sun Pharma Industries Ltd.",
-     "AAA",
-     2.05
+     3.23
     ],
     [
      "Muthoot Finance Ltd.",
      "AA+",
-     1.78
+     2.16
+    ],
+    [
+     "REC Ltd.",
+     "AAA",
+     2.1
     ],
     [
      "Mahindra & Mahindra Fin Serv",
      "AAA",
-     1.71
+     1.98
     ],
     [
-     "JTPM Metal Traders Ltd.",
-     "AA",
-     0.93
+     "Sun Pharma Industries Ltd.",
+     "AAA",
+     1.92
+    ],
+    [
+     "Bharti Telecom Ltd.",
+     "AAA",
+     0.99
     ]
    ],
    "top_shorts": [
@@ -197,27 +197,31 @@
    "split": [
     [
      "Arbitrage and covered calls",
-     43
+     39
     ],
     [
      "Fixed income",
-     40
+     43
     ],
     [
      "Other derivative strategies",
-     9
+     6
     ],
     [
      "REITs",
-     2.33
+     2.2
     ],
     [
      "InvITs",
-     2.34
+     2.18
     ],
     [
      "Special situations",
-     3
+     4
+    ],
+    [
+     "Others",
+     4
     ]
    ],
    "sector_note": "Share of the fund held in stocks (39.3%), before futures and options hedges",
@@ -253,21 +257,21 @@
    "unhedged_count": 18,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets, at full market exposure. A call written against a holding or a long future is treated as covering it; written puts count as long. Futures and options on the same name are netted.",
    "name": "Altiva Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Edelweiss Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "top_equity_basis": "unhedged",
    "factcheck": "2026-10-14: written options netted with futures and holdings at notional; top holdings and derivative tile unhedged only",
-   "split_source": "As on 31 Oct 2026 · AMC's own classification (Altiva October fund note). Top positions are net of futures and options.",
+   "split_source": "AMC-style classification as shown in the Edelweiss Altiva factsheet as on 30 Nov 2026. Special situations means IPO, OFS and QIP. Fund size, split, debt quality and returns are as on 30 Nov 2026; top holdings, sector split, holdings count and unhedged card are as on 31 Oct 2026, pending the full portfolio.",
    "scheme_details": {
-    "as_on": "2026-10-30",
-    "source": "Altiva Hybrid Long-Short Fund October 2026 fund note",
+    "as_on": "2026-11-30",
+    "source": "Altiva Hybrid Long-Short Fund November 2026 fund note",
     "inception_date": "2025-10-20",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
     "strategy_type": "Interval",
     "plans": "Regular | Growth, IDCW",
-    "nav_regular": 10.8591,
-    "ber_regular_pct": 1.21,
+    "nav_regular": 11.0645,
+    "ber_regular_pct": 1.22,
     "exit_load": "0.50% of NAV if units are redeemed or switched out within 30 days of allotment; nil after 30 days",
     "min_application": "INR 10 lakh (subject to a minimum of Rs 10 lakh across all Altiva strategies)",
     "min_sip_stp_swp": "Rs 1,000 and in multiples of Re 1 thereafter (subject to the Rs 10 lakh minimum across all Altiva strategies)",
@@ -312,48 +316,48 @@
     "exit_load_short": "0.50% if sold within 30 days, nil after"
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 8.61,
-    "modified_duration_yr": 1.26,
-    "avg_maturity_yr": 1.7,
+    "as_on": "2026-11-30",
+    "avg_maturity_yr": 1.65,
     "macaulay_duration_yr": 1.36,
-    "note": "Excludes T-bills"
+    "modified_duration_yr": 1.25,
+    "note": "Excludes T-bills",
+    "ytm_pct": 8.72
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "basis": "Share of fixed income, rebased to 100",
     "items": [
      [
       "SOV, AAA, TREPS",
-      84
+      84.7
      ],
      [
       "AA+",
-      7
+      6.8
      ],
      [
       "AA",
-      9
+      8.5
      ]
     ]
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
     "periods": [
      {
       "period": "1Y",
-      "fund_pct": 8.42,
-      "benchmark_pct": -4.68
+      "fund_pct": 9.45,
+      "benchmark_pct": 1.01
      },
      {
       "period": "Since inception",
-      "fund_pct": 8.59,
-      "benchmark_pct": -4.97
+      "fund_pct": 9.52,
+      "benchmark_pct": 1.63
      }
     ],
     "volatility_since_launch_pct": 3.5,
-    "nifty50_volatility_pct": 13.6,
+    "nifty50_volatility_pct": 14.2,
     "arbitrage_category_since_inception_pct": 6
    },
    "monthly_returns": {
@@ -418,10 +422,20 @@
       "2026-10",
       -0.81,
       0.5
+     ],
+     [
+      "2026-11",
+      1.89,
+      7.14
      ]
     ]
    },
    "idcw_history": [
+    [
+     "2026-11-25",
+     0.06,
+     10.54
+    ],
     [
      "2026-10-26",
      0.06,
@@ -518,15 +532,19 @@
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "Altiva Hybrid Long-Short Fund note, October 2026, portfolio commentary",
+    "as_on": "2026-11-30",
+    "source": "Altiva Hybrid Long-Short Fund note, November 2026, portfolio commentary",
     "points": [
-     "Carry strategies rose to about 43% of the portfolio; cash-future arbitrage increased modestly and covered call/put strategies stayed a large part of the book.",
-     "Fixed income stayed in high-quality paper: blended YTM improved to about 8.6% and duration fell to about 1.3 years. Surplus cash sits in Treasury Bills and TREPS.",
-     "Derivative strategies (straddles and strangles) moderated to about 9%; special situations (open offers, QIPs, block deals, IPOs) stayed active; REITs and InvITs about 5%.",
-     "The fund fell 0.75% in October as the broader F&O universe dropped about 3% on average (weaker half about -9%) and higher yields hit REIT and debt marks.",
-     "Since launch: 9.7% against 6.7% for the average arbitrage fund, with volatility of about 3.5% against about 13.6% for the Nifty."
+     "Carry strategies (cash-future arbitrage and covered calls) eased to about 39% of the portfolio; covered call and put strategies remained a significant part of the book.",
+     "Fixed income stayed in high-quality paper: blended YTM about 8.7% and duration about 1.3 years, with surplus cash in Treasury Bills and TREPS.",
+     "Other derivative strategies (straddles and strangles) were about 6%, special situations about 4% and REITs and InvITs about 4%.",
+     "Over the last year the fund returned 10.5% (Direct) against 6.9% for the average arbitrage category; the fund returned about 2% in November. Since-launch volatility is about 3.5% against about 14.2% for the Nifty."
     ]
+   },
+   "factsheet_only": true,
+   "stale_sections": {
+    "unhedged": "31 Oct 2026",
+    "sectors": "31 Oct 2026"
    }
   },
   "SIF-122": {
@@ -5510,11 +5528,11 @@
    "allocation": [
     [
      "eq",
-     66.98
+     68.14
     ],
     [
      "opt",
-     -0.6
+     -0.52
     ],
     [
      "reit",
@@ -5522,80 +5540,80 @@
     ],
     [
      "fi",
-     29.06
+     27.9
     ],
     [
      "invit",
-     3.76
+     3.69
     ],
     [
      "fut",
-     -0.52
+     -5.19
     ]
    ],
-   "net_assets_cr": 3994.8,
+   "net_assets_cr": 4048.37,
    "top_equity": [
-    [
-     "Kotak Mahindra Bank Ltd.",
-     "Banks",
-     3.97
-    ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     3.66
+     4.55
     ],
     [
      "ICICI Bank Ltd.",
      "Banks",
-     3.07
+     3.65
+    ],
+    [
+     "Kotak Mahindra Bank Ltd.",
+     "Banks",
+     3.33
     ],
     [
      "Axis Bank Ltd.",
      "Banks",
-     2.8
-    ],
-    [
-     "Biocon Ltd.",
-     "Pharmaceuticals & Biotechnology",
-     2.77
-    ],
-    [
-     "Raajmarg Infra Investment Trust",
-     "InvIT",
-     2.65
+     3.15
     ],
     [
      "Reliance Industries Ltd.",
      "Petroleum Products",
-     2.56
-    ],
-    [
-     "Adani Ports and Special Economic Zone Ltd.",
-     "Transport Infrastructure",
-     2.49
+     3
     ],
     [
      "HDFC Life Insurance Company Ltd.",
      "Insurance",
-     2.31
+     2.6
+    ],
+    [
+     "Raajmarg Infra Investment Trust",
+     "InvIT",
+     2.6
+    ],
+    [
+     "Maruti Suzuki India Ltd.",
+     "Automobiles",
+     2.4
+    ],
+    [
+     "Bank of Baroda",
+     "Banks",
+     2.39
     ],
     [
      "Sun Pharmaceutical Industries Ltd.",
      "Pharmaceuticals & Biotechnology",
-     2.16
+     2.36
     ]
    ],
    "top_debt": [
     [
      "91 DAY T-BILL 24.12.26",
      "Sovereign",
-     2.48
+     2.46
     ],
     [
      "7.37% CGL 2028",
      "Sovereign",
-     2.03
+     1.99
     ],
     [
      "Cholamandalam Investment & Finance Co. Ltd.Perpetual",
@@ -5605,67 +5623,77 @@
     [
      "91 DAY T-BILL 03.12.26",
      "Sovereign",
-     1.37
+     1.36
     ],
     [
-     "91 DAY T-BILL 12.11.26",
+     "91 DAY T-BILL 14.01.27",
      "Sovereign",
-     1.25
+     1.23
     ]
    ],
    "top_shorts": [
     [
-     "Persistent Systems Ltd.",
-     "IT - Software",
-     -0.52
+     "Kotak Mahindra Bank Ltd.",
+     "Banks",
+     -3.35
+    ],
+    [
+     "ICICI Bank Ltd.",
+     "Banks",
+     -1.55
+    ],
+    [
+     "APL Apollo Tubes Ltd.",
+     "Industrial Products",
+     -0.3
     ]
    ],
-   "equity_gross_pct": 66.98,
-   "equity_net_pct": 65.86,
-   "holdings_count": 139,
-   "turnover_ratio": 3.83,
-   "derivative_gross_exposure_cr": 20.67,
+   "equity_gross_pct": 68.14,
+   "equity_net_pct": 62.43,
+   "holdings_count": 146,
+   "turnover_ratio": 3.73,
+   "derivative_gross_exposure_cr": 210.21,
    "derivative_basis": "futures",
    "risk_band": 1,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
-     17.29
-    ],
-    [
-     "Pharmaceuticals & Biotechnology",
-     6.03
+     19.18
     ],
     [
      "Automobiles",
-     5.45
-    ],
-    [
-     "Finance",
-     5.18
+     6.37
     ],
     [
      "Petroleum Products",
-     3.92
+     4.63
+    ],
+    [
+     "Retailing",
+     4.11
+    ],
+    [
+     "Insurance",
+     4.02
     ],
     [
      "Other sectors",
-     29.11
+     29.84
     ]
    ],
    "split": [
     [
      "Arbitrage and covered calls",
-     62.76
+     61.45
     ],
     [
      "Fixed income",
-     29.06
+     27.9
     ],
     [
      "Equity (unhedged)",
-     3.62
+     6.17
     ],
     [
      "REITs",
@@ -5673,20 +5701,20 @@
     ],
     [
      "InvITs",
-     3.76
+     3.69
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (67.0%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (68.1%), before futures and options hedges",
    "unhedged": [],
    "unhedged_long": 0,
    "unhedged_short": 0,
    "unhedged_count": 0,
    "name": "Magnum Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "SBI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.sbimf.com/magnumsif-portfolios",
-   "split_source": "Magnum Hybrid invests mainly in covered calls, arbitrage and debt (SBI factsheet objective), so the hedged-equity bucket is shown as Arbitrage and covered calls. Equity (unhedged) is the unhedged equity part. Portfolio workbook, 31 Oct 2026",
-   "unhedged_note": "No unhedged derivative positions as on 31 Oct 2026. The futures the fund holds are hedges against matching holdings (arbitrage), not directional bets.",
+   "split_source": "Magnum Hybrid invests mainly in covered calls, arbitrage and debt (SBI factsheet objective), so the hedged-equity bucket is shown as Arbitrage and covered calls. It covers stock hedged by futures (5.19% of net assets) and calls written (about 57%). Equity (unhedged) is the unhedged equity part. Portfolio workbook, 30 Nov 2026",
+   "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The futures the fund holds are hedges against matching holdings (arbitrage), not directional bets.",
    "unhedged_zero_since": "2026-09-30",
    "strategy_overview": {
     "as_on": "2026-10-30",
@@ -5800,181 +5828,168 @@
    "allocation": [
     [
      "eq",
-     79
+     83.76
     ],
     [
      "fi",
-     18.19
-    ],
-    [
-     "mf",
-     2.81
+     16.24
     ],
     [
      "fut",
-     11.18
+     10.87
     ]
    ],
-   "net_assets_cr": 1689.62,
+   "net_assets_cr": 1868.59,
    "top_equity": [
     [
      "Navin Fluorine International Ltd.",
      "Chemicals & Petrochemicals",
-     3.85
-    ],
-    [
-     "The South Indian Bank Ltd.",
-     "Banks",
-     3.58
-    ],
-    [
-     "Elgi Equipments Ltd.",
-     "Industrial Products",
-     3.54
+     4.17
     ],
     [
      "Kotak Mahindra Bank Ltd.",
      "Banks",
-     3.52
+     3.53
     ],
     [
      "Urban Company Ltd.",
      "Retailing",
-     3.17
+     3.52
     ],
     [
-     "Cohance Lifesciences Ltd.",
-     "Pharmaceuticals & Biotechnology",
-     3.02
+     "Elgi Equipments Ltd.",
+     "Industrial Products",
+     3.49
     ],
     [
-     "Sun TV Network Ltd.",
-     "Entertainment",
-     3.02
+     "The South Indian Bank Ltd.",
+     "Banks",
+     3.38
     ],
     [
-     "BlackBuck Ltd.",
-     "Transport Services",
-     2.92
+     "Thangamayil Jewellery Ltd.",
+     "Consumer Durables",
+     3.14
     ],
     [
      "Bajaj Finance Ltd.",
      "Finance",
+     3.08
+    ],
+    [
+     "Cohance Lifesciences Ltd.",
+     "Pharmaceuticals & Biotechnology",
+     3.03
+    ],
+    [
+     "Balkrishna Industries Ltd.",
+     "Auto Components",
      2.91
     ],
     [
-     "Paradeep Phosphates Ltd.",
-     "Fertilizers & Agrochemicals",
-     2.83
+     "Sun TV Network Ltd.",
+     "Entertainment",
+     2.89
     ]
    ],
    "top_debt": [
     [
-     "91 DAY T-BILL 27.11.26",
-     "Sovereign",
-     4.42
-    ],
-    [
      "91 DAY T-BILL 24.12.26",
      "Sovereign",
-     2.94
+     2.67
+    ],
+    [
+     "91 DAY T-BILL 18.02.27",
+     "Sovereign",
+     2.64
     ],
     [
      "7.04% CGL 2029",
      "Sovereign",
-     0.59
+     0.54
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 79,
-   "equity_net_pct": 90.18,
-   "holdings_count": 47,
-   "turnover_ratio": 0.66,
-   "derivative_gross_exposure_cr": 188.9,
+   "equity_gross_pct": 83.76,
+   "equity_net_pct": 94.63,
+   "holdings_count": 48,
+   "turnover_ratio": 0.83,
+   "derivative_gross_exposure_cr": 203.16,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 3,
    "sectors": [
     [
      "Retailing",
-     8.64
+     8.79
     ],
     [
      "Finance",
-     8.35
+     8.46
     ],
     [
      "Banks",
-     7.1
+     6.91
     ],
     [
      "Industrial Manufacturing",
-     6.08
+     6
     ],
     [
-     "Industrial Products",
-     5.55
+     "Chemicals & Petrochemicals",
+     5.26
     ],
     [
      "Other sectors",
-     43.28
+     48.34
     ]
    ],
    "split": [
     [
      "Equity",
-     79
+     83.76
     ],
     [
      "Fixed income",
-     18.19
-    ],
-    [
-     "Gold ETF",
-     2.81
+     16.24
     ]
    ],
    "unhedged": [
     [
      "HDFC Bank Ltd. (futures)",
      "Banks",
-     2.48
-    ],
-    [
-     "Varun Beverages Ltd. (futures)",
-     "Beverages",
-     2.21
+     2.83
     ],
     [
      "Bank of India (futures)",
      "Banks",
-     2.05
+     2.3
     ],
     [
-     "Angel One Ltd. (futures)",
-     "Capital Markets",
-     2.02
+     "Varun Beverages Ltd. (futures)",
+     "Beverages",
+     2.22
+    ],
+    [
+     "Tech Mahindra Ltd. (futures)",
+     "IT - Software",
+     1.99
     ],
     [
      "Container Corporation of India Ltd. (futures)",
      "Transport Services",
-     1.65
-    ],
-    [
-     "Navin Fluorine International Ltd. (futures)",
-     "Chemicals & Petrochemicals",
-     0.77
+     1.53
     ]
    ],
-   "unhedged_long": 11.18,
+   "unhedged_long": 10.87,
    "unhedged_short": 0,
-   "unhedged_count": 6,
-   "unhedged_note": "Six long stock futures, all classed by the AMC as non-hedging (total 11.18% of net assets, matching the AMC's own figure). The AMC reports no hedging futures and no options of any kind as on 31 Oct 2026, so there are no shorts, puts or calls.",
+   "unhedged_count": 5,
+   "unhedged_note": "Five long stock futures, all classed by the AMC as non-hedging (total 10.87% of net assets, matching the AMC's own figure). The AMC reports no hedging futures and no options of any kind as on 30 Nov 2026, so there are no shorts, puts or calls.",
    "name": "Magnum Equity Ex-Top 100 Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "SBI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.sbimf.com/magnumsif-portfolios",
-   "unhedged_source": "SBI Magnum SIF portfolio workbook, 31 Oct 2026",
+   "unhedged_source": "SBI Magnum SIF portfolio workbook, 30 Nov 2026",
    "strategy_overview": {
     "as_on": "2026-10-30",
     "source": "SBI Magnum SIF factsheet, October 2026",
@@ -9069,32 +9084,32 @@
      15.64
     ]
    ],
-   "net_assets_cr": 508.47,
+   "net_assets_cr": 720,
    "top_equity": [
-    [
-     "ICICI Bank Ltd.",
-     "Banks",
-     6.95
-    ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     6.91
+     7.55
+    ],
+    [
+     "ICICI Bank Ltd.",
+     "Banks",
+     6.78
     ],
     [
      "Reliance Industries Ltd.",
      "Petroleum Products",
-     5.61
+     5.77
     ],
     [
      "Bharti Airtel Ltd.",
      "Telecom - Services",
-     4.23
+     3.58
     ],
     [
      "Larsen & Toubro Ltd.",
      "Construction",
-     3.62
+     3.2
     ],
     [
      "State Bank of India",
@@ -9104,22 +9119,22 @@
     [
      "Infosys Ltd.",
      "IT - Software",
-     2.57
+     2.68
     ],
     [
      "Axis Bank Ltd.",
      "Banks",
-     2.24
+     2.42
     ],
     [
-     "Bajaj Finance Ltd.",
-     "Finance",
-     2.18
+     "Kotak Mahindra Bank Ltd.",
+     "Banks",
+     2.05
     ],
     [
      "Mahindra & Mahindra Ltd.",
      "Automobiles",
-     2.1
+     1.99
     ]
    ],
    "top_debt": [
@@ -9177,19 +9192,19 @@
    "split": [
     [
      "Net equity (incl. long futures)",
-     87
+     90.5
     ],
     [
      "Derivatives and other strategies",
-     11
+     9
     ],
     [
      "Cash and others",
-     2
+     0.5
     ]
    ],
    "name": "Altiva Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Edelweiss Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "unhedged": [
@@ -9221,7 +9236,7 @@
    "unhedged_source": "Edelweiss portfolio workbook, October 2026, read by hand",
    "sector_note": "Share of the fund held in stocks (84.5%), before futures and options hedges",
    "scheme_details": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "plans": "Direct, Regular | Growth, IDCW",
     "strategy_type": "Open-ended",
     "exit_load": "If the units are redeemed/switched out on or before 90 days from the date of allotment – 0.50% of the applicable NAV. If redeemed/switched out after 90 days – Nil",
@@ -9236,8 +9251,8 @@
     "inception_date": "2026-09-30",
     "benchmark": "NIFTY 100 TRI",
     "benchmark_short": "NIFTY 100 TRI",
-    "nav_regular": 10.0932,
-    "ber_regular_pct": 2.1,
+    "nav_regular": 11.3325,
+    "ber_regular_pct": 2.04,
     "min_application": "INR 10 lakh. Existing Altiva SIF investors who have met the minimum threshold may invest ₹1,000 and in multiples of ₹1 thereafter.",
     "fund_managers": [
      {
@@ -9261,7 +9276,7 @@
     ],
     "benchmark_risk_band": 3
    },
-   "split_source": "As on 31 Oct 2026 · AMC's own classification (Altiva Equity Long-Short Fund note, Portfolio summary). Net equity includes about 12.5% through index futures; derivatives and other strategy is covered calls (about 11%).",
+   "split_source": "As on 30 Nov 2026 · AMC's own classification (Altiva Equity Long-Short Fund note, Portfolio summary). Net equity includes about 13% through index futures; derivatives and other strategy is covered calls (about 9%). Fund size and top positions as on 30 Nov 2026 (monthly fund note); sector split, holdings count and unhedged card are as on 31 Oct 2026, pending the full portfolio.",
    "strategy_overview": {
     "as_on": "2026-10-31",
     "source": "Altiva Equity Long-Short Fund October 2026 fund note",
@@ -9297,14 +9312,18 @@
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "Altiva Equity Long-Short Fund note, October 2026, portfolio commentary",
+    "as_on": "2026-11-30",
+    "source": "Altiva Equity Long-Short Fund note, November 2026, portfolio commentary",
     "points": [
-     "The September NFO proceeds were fully deployed in October into a large-cap oriented portfolio: about 81% large cap, 8% mid cap, 11% small cap.",
-     "Long equity exposure was about 87%, including about 12.5% through index futures, and about 11% was in covered call strategies to earn option premium while keeping the underlying shares.",
-     "Overweight Financial Services (+3.7%), Capital Goods (+2.9%) and Telecom (+2.3%) against the Nifty 100; underweight Power (-2.5%), Healthcare (-2.3%) and Metals and Mining (-2.3%).",
-     "Three return engines: market participation, stock alpha and derivative income."
+     "The portfolio stayed aligned with its large-cap oriented mandate: equity exposure was about 91% at month-end, including about 13% through index futures, with large caps at about 81%.",
+     "Covered call strategies were adjusted to about 9%, selectively monetising opportunities where option premiums offered attractive carry while keeping participation in the underlying shares.",
+     "Relative to the benchmark the fund was overweight Consumer Services (+3.5%), Capital Goods (+1.6%) and Financial Services (+1.5%), and underweight Power (-2.4%), Metals and Mining (-2.2%) and Oil and Gas (-1.6%)."
     ]
+   },
+   "factsheet_only": true,
+   "stale_sections": {
+    "unhedged": "31 Oct 2026",
+    "sectors": "31 Oct 2026"
    }
   },
   "SIF-114": {
