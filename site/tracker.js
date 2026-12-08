@@ -153,4 +153,5 @@ fetch('https://raw.githubusercontent.com/investingtfd/sif-tracker/main/site/fact
 window.annCell=function(f){var d=fundDays(f);if(d<1||f.ann==null)return '—';return d<182?'<span class="early">'+pctTxt(f.ann)+'</span>':pctTxt(f.ann)};
 var orig=window.refreshAllViews;
 window.refreshAllViews=function(){try{Object.keys(FUNDS).forEach(function(c){var f=FUNDS[c],s=f&&f.series;if(f&&f.ann==null&&s&&s.length>1){var d=(new Date(s[s.length-1][0]+'T00:00:00')-new Date(s[0][0]+'T00:00:00'))/864e5;if(d>=1&&s[0][1]>0)f.ann=(Math.pow(s[s.length-1][1]/s[0][1],365/d)-1)*100}})}catch(e){}return orig.apply(this,arguments)};
+try{window.refreshAllViews()}catch(e){}
 })();
