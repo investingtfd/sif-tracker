@@ -116,6 +116,20 @@
    "first_seen": "2026-11-24"
   },
   {
+   "name": "Arudha Equity Ex-Top 100 Long-Short Fund",
+   "amc": "Bandhan Mutual Fund",
+   "strategy": "Equity Ex-Top 100 Long-Short",
+   "open": null,
+   "close": null,
+   "sources": [
+    "SEBI filings (Mutual Funds draft)"
+   ],
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/arudha-equity-ex-top-100-long-short-fund_92402.html",
+   "note": "Upcoming soon: SEBI draft filed 8 Dec 2026 by Bandhan Mutual Fund (Arudha SIF). No NFO dates announced yet. Risk band not yet read.",
+   "amfi": false,
+   "first_seen": "2026-12-08"
+  },
+  {
    "name": "Baroda BNP Paribas SIF (brand to be announced)",
    "amc": "Baroda BNP Paribas Mutual Fund",
    "strategy": "Not yet announced",
