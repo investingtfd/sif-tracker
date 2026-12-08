@@ -1,5 +1,5 @@
 {
-  "generated_at_data_date": "2026-12-07",
+  "generated_at_data_date": "2026-12-08",
   "categories": [
     "Interval Fund Schemes ( Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund )",
     "Interval Fund Schemes ( Hybrid Investment Strategies - Hybrid Long-Short Fund )",
@@ -6647,15 +6647,19 @@
         {
           "date": "2026-12-07",
           "nav": 934.9271
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 936.078
         }
       ],
-      "latest_date": "2026-12-07",
-      "latest_nav": 934.9271,
-      "change_since_first_pct": -6.58,
-      "change_1d_pct": 0.73,
-      "return_1m_pct": 3.84,
-      "return_3m_pct": 1.62,
-      "return_annualised_pct": -6.52
+      "latest_date": "2026-12-08",
+      "latest_nav": 936.078,
+      "change_since_first_pct": -6.47,
+      "change_1d_pct": 0.12,
+      "return_1m_pct": 3.97,
+      "return_3m_pct": 2.19,
+      "return_annualised_pct": -6.38
     },
     {
       "scheme_code": "SIF-29",
@@ -14866,15 +14870,19 @@
         {
           "date": "2026-12-07",
           "nav": 10.7998
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 10.7934
         }
       ],
-      "latest_date": "2026-12-07",
-      "latest_nav": 10.7998,
-      "change_since_first_pct": 8.07,
-      "change_1d_pct": -0.12,
-      "return_1m_pct": 4.01,
-      "return_3m_pct": 1.38,
-      "return_annualised_pct": 14.45
+      "latest_date": "2026-12-08",
+      "latest_nav": 10.7934,
+      "change_since_first_pct": 8.01,
+      "change_1d_pct": -0.06,
+      "return_1m_pct": 3.95,
+      "return_3m_pct": 1.64,
+      "return_annualised_pct": 14.26
     },
     {
       "scheme_code": "SIF-111",
@@ -15459,15 +15467,19 @@
         {
           "date": "2026-12-07",
           "nav": 10.8654
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 10.8732
         }
       ],
-      "latest_date": "2026-12-07",
-      "latest_nav": 10.8654,
-      "change_since_first_pct": 8.68,
-      "change_1d_pct": -0.09,
-      "return_1m_pct": 3.96,
-      "return_3m_pct": 4.02,
-      "return_annualised_pct": 15.56
+      "latest_date": "2026-12-08",
+      "latest_nav": 10.8732,
+      "change_since_first_pct": 8.76,
+      "change_1d_pct": 0.07,
+      "return_1m_pct": 4.03,
+      "return_3m_pct": 4.42,
+      "return_annualised_pct": 15.63
     },
     {
       "scheme_code": "SIF-117",
