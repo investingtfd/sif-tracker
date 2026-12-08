@@ -148,3 +148,9 @@ function sl(n){return String(n).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace
 function link(){document.querySelectorAll('tr[data-code]').forEach(function(tr){var fn=tr.querySelector('.fn');if(!fn||fn.querySelector('a.fl'))return;var s=SLUG[tr.getAttribute('data-code')];if(!s)return;var a=document.createElement('a');a.className='fl';a.href='/sif-tracker/'+s+'/';a.style.cssText='color:inherit;text-decoration:none';a.textContent=fn.textContent;a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault()});fn.textContent='';fn.appendChild(a)})}
 fetch('https://raw.githubusercontent.com/investingtfd/sif-tracker/main/site/facts.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){var F=(j&&j.funds)||j||{};Object.keys(F).forEach(function(c){if(F[c]&&F[c].name)SLUG[c]=sl(F[c].name)});link();setInterval(link,3000)}).catch(function(){})
 })();
+/* AJ 8 Dec 2026: show Annualised in the All SIFs table from 1 day of NAV history (page code hides it under 30 days) */
+(function(){if(window.__tfdAnn1)return;window.__tfdAnn1=1;
+window.annCell=function(f){var d=fundDays(f);if(d<1||f.ann==null)return '—';return d<182?'<span class="early">'+pctTxt(f.ann)+'</span>':pctTxt(f.ann)};
+var orig=window.refreshAllViews;
+window.refreshAllViews=function(){try{Object.keys(FUNDS).forEach(function(c){var f=FUNDS[c],s=f&&f.series;if(f&&f.ann==null&&s&&s.length>1){var d=(new Date(s[s.length-1][0]+'T00:00:00')-new Date(s[0][0]+'T00:00:00'))/864e5;if(d>=1&&s[0][1]>0)f.ann=(Math.pow(s[s.length-1][1]/s[0][1],365/d)-1)*100}})}catch(e){}return orig.apply(this,arguments)};
+})();
