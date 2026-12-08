@@ -22823,7 +22823,7 @@
       "change_1d_pct": 0.13,
       "return_1m_pct": null,
       "return_3m_pct": null,
-      "return_annualised_pct": null
+      "return_annualised_pct": -2.56
     },
     {
       "scheme_code": "SIF-190",
@@ -22912,7 +22912,7 @@
       "change_1d_pct": -0.08,
       "return_1m_pct": null,
       "return_3m_pct": null,
-      "return_annualised_pct": null
+      "return_annualised_pct": 34.44
     },
     {
       "scheme_code": "SIF-192",
@@ -22949,7 +22949,7 @@
       "change_1d_pct": 0.38,
       "return_1m_pct": null,
       "return_3m_pct": null,
-      "return_annualised_pct": null
+      "return_annualised_pct": 9.68
     }
   ]
 }
