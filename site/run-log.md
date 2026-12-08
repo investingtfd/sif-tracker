@@ -1,5 +1,85 @@
 # SIF Tracker daily run log
 
+## 2026-12-08 11:55 Lisbon time
+Result: 1 fund updated (RedHex SIF-128); full sweep not completed, see Fails. facts.json committed.
+
+**Updates found and made**
+- RedHex SIF-128 Hybrid: Excel, 30 Nov 2026, Rs 2,079.85 cr (was 1,780.56 cr); no unhedged derivatives (3 months running); HSBC Money Market units moved to Fixed income
+
+**Updates available but not made, or only partly made**
+- Apex SIF-80 Hybrid: 30 Nov Excel is out (Rs 844.89 cr) but not loaded. Loader split still has Equity (unhedged) 32.44% and Mutual fund units 7.74%; the AMC-style split needs the November Apex factsheet (not out; newest holds 31 Oct data). Will retry next run.
+- RedHex SIF-128: key details, performance, debt quality and commentary stay as on 31 Oct 2026 until the November factsheet is out (newest is October).
+
+### Data completeness
+Up to date: 3 of 40 SIF funds (8%) have data as on 30 Nov 2026
+of which 3 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+### Not yet up to date
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-80 | Apex | 31 Oct | Nov Excel out, needs hand split (see above) |
+| SIF-11, 122, 161 | Altiva | 31 Oct | AMC has not published yet (portfolio page lists up to Oct) |
+| SIF-102, 29, 169 | Titanium (Tata) | 31 Oct (factsheet) | AMC has not published yet (API newest: portfolio Sep, factsheet Oct) |
+| SIF-105, 111 | Wealth Company | 31 Oct (factsheet) | AMC has not published yet (page newest Sep) |
+| SIF-136 | Platinum (Mirae) | 31 Oct | AMC has not published yet (newest Excel 31.10.2026) |
+| SIF-96 | Sapphire (Franklin) | 31 Oct (factsheet) | AMC has not published yet (page newest Sep) |
+| SIF-55, 87, 143 | DynaSIF (360 ONE) | 31 Oct (factsheet) | Excel bi-monthly; Nov factsheet not out (newest Oct) |
+| SIF-150, 177 | Summit (Invesco) | 31 Oct | AMC has not published yet (newest 31 Oct) |
+| SIF-3, 7, 25, 93, 117 | quant | 31 Oct (factsheet) | Excel bi-monthly (newest Sep); Nov-data factsheet not out |
+| SIF-138 | Prism (Jio BlackRock) | 31 Oct | AMC has not published yet (Nov selection shows no file) |
+| SIF-21 | Diviniti (ITI) | 31 Oct | AMC has not published yet (newest Oct) |
+| SIF-13, 157 | Magnum (SBI) | 31 Oct | AMC has not published yet (newest 31 Oct) |
+| SIF-34, 35, 124, 126 | iSIF (ICICI) | 31 Oct | AMC has not published yet (loader newest Oct) |
+| SIF-40, 62 | Arudha (Bandhan) | 15 Oct / 31 Oct | AMC has not published yet (newest monthly file Sep) |
+| SIF-146 | Infinity (Kotak) | 31 Oct (factsheet) | AMC has not published yet (newest factsheet 31 Oct, one-pager) |
+| SIF-114 | Arthaya (Union) | 30 Sep | site would not open in the browser pane |
+| SIF-174 | MSIF (Mahindra Manulife) | 31 Oct | site not read this run (see Fails) |
+| SIF-183, 190, 192 | AlphaGrep / Sundaram / unknown | not in tracker yet | not opened this run |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Full sweep not completed | all | This run probed each AMC for a November file and loaded RedHex only. L25 reconciliation, Step 3h, sweep fixes (3c, 3f, 3g), L32 checklist and L20 risk-band reads were not run | Will retry automatically next run |
+| 2 | Not loaded | Apex SIF-80 | Needs the November factsheet for the split; workbook rows could not be read from the Apex page (blob URL blocked) | Will retry automatically next run |
+| 3 | Mahindra page not read | MSIF SIF-174 | The browser permission check refused my click on the "I am not a US person" declaration, so the downloads list stayed hidden | Needs Ashish: tick the declaration once at mahindramanulife.com/msif/downloads in the browser pane, or tell me in chat that I may |
+| 4 | Arthaya site would not open | Union MF SIF-114 | Navigation to unionmf.com was denied or failed | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
+| 5 | Not opened | Sundaram SIF-190, AlphaGrep SIF-183, SIF-192 (not in tracker) | Skipped this run | Will retry automatically next run |
+| 6 | Older entry | Arudha SIF-40 | Newest monthly file is 30 Sep; entry is 15 Oct | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 3 | 31 Oct | 🟥 0% | yes | Oct | not checked | nothing new | none |
+| RedHex / HSBC | 1 | 30 Nov | 🟩 100% | yes | 30 Nov | Oct | loaded from Excel | 0% -> 100% |
+| WSIF / Wealth Company | 2 | 31 Oct | 🟥 0% | yes | Sep | none | nothing new | none |
+| Titanium / Tata | 3 | 31 Oct | 🟥 0% | yes (API) | Sep | Oct | nothing new | none |
+| Platinum / Mirae | 1 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| Sapphire / Franklin | 1 | 31 Oct | 🟥 0% | yes | Sep | not checked | nothing new | none |
+| DynaSIF / 360 ONE | 3 | 31 Oct | 🟥 0% | yes | Sep | Oct | nothing new | none |
+| Summit / Invesco | 2 | 31 Oct | 🟥 0% | yes | Oct | not checked | nothing new | none |
+| quant | 5 | 31 Oct | 🟥 0% | yes | Sep | Nov file (Oct data) | nothing new | none |
+| Prism / Jio BlackRock | 1 | 31 Oct | 🟥 0% | yes | none for Nov | not checked | nothing new | none |
+| Diviniti / ITI | 1 | 31 Oct | 🟥 0% | yes | Oct | none | nothing new | none |
+| Magnum / SBI | 2 | 31 Oct | 🟥 0% | yes | Oct | not checked | nothing new | none |
+| iSIF / ICICI | 4 | 31 Oct | 🟥 0% | yes | Oct | not checked | nothing new | none |
+| Apex / Aditya Birla | 3 | 30 Nov (154, 156), 31 Oct (80) | 🟧 67% | yes | 30 Nov | Nov26 file (Oct data) | SIF-80 not loaded | none |
+| Arudha / Bandhan | 2 | 15 Oct / 31 Oct | 🟥 0% | yes | Sep | Sep | nothing new | none |
+| Infinity / Kotak | 1 | 31 Oct | 🟥 0% | yes | not out | Oct | nothing new | none |
+| Arthaya / Union | 1 | 30 Sep | 🟥 0% | blocked | n/a | n/a | skipped: site would not open | none |
+| Mahindra Manulife MSIF | 1 | 31 Oct | 🟥 0% | not read | n/a | n/a | skipped: declaration click refused | none |
+| AlphaGrep Eminence | 0 | not in tracker | 🟥 0% | not opened | n/a | n/a | skipped | none |
+| Sundaram Select | 0 | not in tracker | 🟥 0% | not opened | n/a | n/a | skipped | none |
+
+Industry AUM (AMFI): not checked this run
+Strategy-split check (Step 3g): not run
+Key-details check (Step 3h): not run; RedHex blocks left as on 31 Oct
+Risk-band check (L20): not run
+
+### Funds changed
+| Fund | Source | as_of before -> after | Size before -> after (Rs cr) | Risk band | Unhedged long/short | Other |
+|---|---|---|---|---|---|---|
+| SIF-128 | HSBC Excel | 2026-10-31 -> 2026-11-30 | 1,780.56 -> 2,079.85 | 2 -> 2 | 0/0 -> 0/0 | HSBC Money Market units 7.99% moved to Fixed income; split Fixed income 51.41, Arbitrage 28.32, InvITs 12.03, REITs 8.23 |
+
 ## 2026-12-07 19:16 Lisbon time (catch-up)
 Result: 2 funds updated; facts.json committed and verified (37 funds, no mutual-fund-unit lines, no risk band lost).
 
