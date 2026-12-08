@@ -1,5 +1,91 @@
 # SIF Tracker daily run log
 
+## 2026-12-08 17:10 Lisbon time (full sweep, asked by Ashish)
+Result: 4 funds updated (Altiva SIF-11 and SIF-161 from the November fund notes; Magnum SIF-13 and SIF-157 from the SBI 30 Nov workbook). facts.json committed and verified (37 funds, none lost, no Mutual fund units line).
+
+**Updates found and made**
+- Altiva Hybrid SIF-11: factsheet (fund note), 30 Nov 2026, Rs 13,164 cr (was 12,221.34); AMC-style split 39/43/6/2.20/2.18/4/4; debt quality, IDCW, returns and commentary refreshed
+- Altiva Equity SIF-161: factsheet (fund note), 30 Nov 2026, Rs 720 cr (was 508.47); risk band 5; top 10 and split refreshed
+- Magnum Hybrid SIF-13: Excel, 30 Nov 2026, Rs 4,048.37 cr (was 3,994.80); no unhedged derivatives (3 months running)
+- Magnum Equity Ex-Top 100 SIF-157: Excel, 30 Nov 2026, Rs 1,868.59 cr (was 1,689.62); unhedged card rebuilt by hand: five long futures, 10.87% (matches SBI's figure)
+
+**Updates available but not made, or only partly made**
+- Apex SIF-80: 30 Nov Excel is out but still needs the November factsheet for the split (newest factsheet holds 31 Oct data). Will retry next run.
+- Altiva SIF-11 and SIF-161: top holdings, sector split, holdings count and unhedged card stay as on 31 Oct until the Excel is out (marked stale_sections). SIF-11 top holdings and top shorts are on a net-of-hedge basis that the fund note's gross weights cannot reproduce.
+- SBI SIF-13 and SIF-157: key details, performance and strategy overview stay as on 30 Oct until SBI's November factsheet is out.
+- Step 3h backfill and the 3c/3f/3g sweeps were not run in this pass.
+
+### Data completeness
+Up to date: 7 of 40 SIF funds (18%) have data as on 30 Nov 2026
+of which 5 from the full Excel portfolio and 2 from the factsheet only (full portfolio still to come)
+
+### Not yet up to date
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-80 | Apex | 31 Oct | Nov Excel out, needs the Nov factsheet for the split |
+| SIF-122 | Altiva | 31 Oct | AMC has not published yet (no Nov fund note for Ex-Top 100; no Nov Excel) |
+| SIF-102, 29, 169 | Titanium (Tata) | 31 Oct (factsheet) | AMC has not published yet (API newest: portfolio Sep, factsheet Oct) |
+| SIF-105, 111 | Wealth Company | 31 Oct (factsheet) | AMC has not published yet (files undated, none newer than before) |
+| SIF-136 | Platinum (Mirae) | 31 Oct | AMC has not published yet (newest Excel 31.10.2026) |
+| SIF-96 | Sapphire (Franklin) | 31 Oct (factsheet) | AMC has not published yet (newest Sep) |
+| SIF-55, 87, 143 | DynaSIF (360 ONE) | 31 Oct (factsheet) | Excel bi-monthly; newest factsheet is Oct |
+| SIF-150, 177 | Summit (Invesco) | 31 Oct | AMC has not published yet (newest 31 Oct) |
+| SIF-3, 7, 25, 93, 117 | quant | 31 Oct (factsheet) | Excel bi-monthly (newest Sep); newest factsheet file (November) holds 31 Oct data |
+| SIF-138 | Prism (Jio BlackRock) | 31 Oct | AMC has not published yet (Nov selection shows no file, portfolio or factsheet) |
+| SIF-21 | Diviniti (ITI) | 31 Oct | AMC has not published yet (newest Oct) |
+| SIF-34, 35, 124, 126 | iSIF (ICICI) | 31 Oct | AMC has not published yet (loader newest Oct) |
+| SIF-40, 62 | Arudha (Bandhan) | 15 Oct / 31 Oct | AMC has not published yet (newest monthly file and factsheet Sep) |
+| SIF-146 | Infinity (Kotak) | 31 Oct (factsheet) | AMC has not published yet (new site: factsheets to Oct, portfolios Jul and Sep only) |
+| SIF-114 | Arthaya (Union) | 30 Sep | site would not open in the browser pane |
+| SIF-174 | MSIF (Mahindra Manulife) | 31 Oct | site shows a US-person declaration; not accepted without Ashish |
+| SIF-183 Eminence (AlphaGrep), SIF-190 Select (Sundaram), SIF-192 H-SIF (HDFC) | not in tracker yet | new funds, only launch documents found, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Not loaded | Apex SIF-80 | Needs the Nov factsheet for the split | Will retry automatically next run |
+| 2 | Site would not open | Union MF SIF-114 | Navigation to unionmf.com was denied | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
+| 3 | Declaration not accepted | Mahindra Manulife SIF-174 | Page requires a "not a US person" declaration, which is Ashish's own attestation | Needs Ashish: tick it once at mahindramanulife.com/msif/downloads in the browser pane, or tell me in chat that I may |
+| 4 | Finalize could not read options | SBI SIF-157 | Adapter said it cannot read options; the AMC lists none | Fixed in this run: card rebuilt by hand from the derivatives table |
+| 5 | Finalize split disagreed with AMC | SBI SIF-13 | Finalize counted only futures (5.19%) as hedge; SBI also hedges about 57% through calls written | Fixed in this run: kept the loader split (Arbitrage and covered calls 61.45, Equity unhedged 6.17). Adapter should be taught to count calls written |
+| 6 | Kotak page moved | Infinity SIF-146 | Site is now infinitysif.kotakmf.com with year accordions; loader URLs may be stale | Will retry automatically next run (checked by hand today, nothing newer) |
+| 7 | Possible AMC data error | Altiva SIF-11 | Fund note says Nifty 50 gained 13.5% in November and shows the benchmark at 7.14% for the month; I wrote the table figure as stated and left the Nifty claim out of the commentary | Needs Ashish: sanity-check Nov benchmark figure |
+| 8 | Null risk band | SIF-169, 174, 177 | No factsheet band yet (pre-existing) | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel found | Newest factsheet found | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 3 | 30 Nov (11, 161), 31 Oct (122) | 🟧 67% | yes | Oct | Nov (Equity, Hybrid) | loaded from factsheet | 0% -> 67% |
+| RedHex / HSBC | 1 | 30 Nov | 🟩 100% | not re-opened, already at target month | 30 Nov | Oct | nothing new | none |
+| WSIF / Wealth Company | 2 | 31 Oct | 🟥 0% | yes | undated, none newer | none | nothing new | none |
+| Titanium / Tata | 3 | 31 Oct | 🟥 0% | yes (API) | Sep | Oct | nothing new | none |
+| Platinum / Mirae | 1 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| Sapphire / Franklin | 1 | 31 Oct | 🟥 0% | yes | Sep | not checked | nothing new | none |
+| DynaSIF / 360 ONE | 3 | 31 Oct | 🟥 0% | yes | Sep | Oct | nothing new | none |
+| Summit / Invesco | 2 | 31 Oct | 🟥 0% | yes | 31 Oct | not checked | nothing new | none |
+| quant | 5 | 31 Oct | 🟥 0% | yes | Sep | Nov file (Oct data) | nothing new | none |
+| Prism / Jio BlackRock | 1 | 31 Oct | 🟥 0% | yes | none for Nov | none for Nov | nothing new | none |
+| Diviniti / ITI | 1 | 31 Oct | 🟥 0% | yes | Oct | not checked | nothing new | none |
+| Magnum / SBI | 2 | 30 Nov | 🟩 100% | yes | 30 Nov | not checked | loaded from Excel | 0% -> 100% |
+| iSIF / ICICI | 4 | 31 Oct | 🟥 0% | yes (loader) | Oct | not checked | nothing new | none |
+| Apex / Aditya Birla | 3 | 30 Nov (154, 156), 31 Oct (80) | 🟧 67% | yes | 30 Nov | Oct file (Oct data) | SIF-80 not loaded | none |
+| Arudha / Bandhan | 2 | 15 Oct / 31 Oct | 🟥 0% | yes | Sep | Sep | nothing new | none |
+| Infinity / Kotak | 1 | 31 Oct | 🟥 0% | yes (new site) | Sep | Oct | nothing new | none |
+| Arthaya / Union | 1 | 30 Sep | 🟥 0% | blocked | n/a | n/a | skipped: site would not open | none |
+| Mahindra Manulife MSIF | 1 | 31 Oct | 🟥 0% | yes, declaration not accepted | n/a | n/a | skipped | none |
+| AlphaGrep / Sundaram / HDFC (new) | 3 | not in tracker | 🟥 0% | web search only | none | none | new funds, launch documents only | none |
+Industry AUM (AMFI): not checked in this pass
+Strategy-split check (Step 3g): not run in this pass (Magnum SIF-13 keeps Arbitrage and covered calls label)
+Key-details check (Step 3h): written for SIF-11 and SIF-161 (size, BER, NAV, debt quality, IDCW, returns, commentary); backfill not run; SIF-13 and SIF-157 waiting for the SBI November factsheet
+
+### Funds changed
+| Fund | Source | as_of before -> after | Size before -> after (Rs cr) | Risk band | Unhedged long/short | Other fields changed |
+|---|---|---|---|---|---|---|
+| SIF-11 | Altiva factsheet | 2026-10-31 -> 2026-11-30 | 12,221.34 -> 13,164 | 1 -> 1 | frozen (Oct) | AMC-style split, debt quants, credit quality, top debt, IDCW, Nov return row, performance, key details written/updated, stale_sections |
+| SIF-161 | Altiva factsheet | 2026-10-31 -> 2026-11-30 | 508.47 -> 720 | 5 -> 5 | frozen (Oct) | top 10, split, BER and NAV, commentary, stale_sections |
+| SIF-13 | SBI Excel | 2026-10-31 -> 2026-11-30 | 3,994.80 -> 4,048.37 | 1 -> 1 | 0/0 -> 0/0 | split kept as Arbitrage and covered calls, no-unhedged note |
+| SIF-157 | SBI Excel | 2026-10-31 -> 2026-11-30 | 1,689.62 -> 1,868.59 | 5 -> 5 | 11.18/0 -> 10.87/0 | unhedged card rebuilt by hand, units line gone |
+
 ## 2026-12-08 11:55 Lisbon time
 Result: 1 fund updated (RedHex SIF-128); full sweep not completed, see Fails. facts.json committed.
 
