@@ -48,7 +48,7 @@ def _period_returns(series):
     looking back ~30/91 calendar days from the latest NAV. Annualised is the
     CAGR since the first tracked date (the scheme's actual inception date,
     since we backfill since-inception history), extrapolated out to a yearly
-    rate as soon as a scheme has at least 1 month of history (AJ's call,
+    rate as soon as a scheme has at least 1 day of history (was 1 month until 8 Dec 2026) (AJ's call,
     since SIFs are a new category and almost none have a full year of
     history yet) - note this means an early Annualised figure is a
     projection, not a lived year, and can swing a lot as more days land; it
@@ -67,7 +67,7 @@ def _period_returns(series):
 
     ret_1m = pct(_nav_on_or_before(parsed, last_date - timedelta(days=30))) if days_span >= 30 else None
     ret_3m = pct(_nav_on_or_before(parsed, last_date - timedelta(days=91))) if days_span >= 91 else None
-    if days_span >= 30 and first_nav:
+    if days_span >= 1 and first_nav:  # AJ 8 Dec 2026: show annualised even for very new funds (1 day of NAV is enough)
         annualised = round((((last_nav / first_nav) ** (365.0 / days_span)) - 1) * 100, 2)
     else:
         annualised = None
