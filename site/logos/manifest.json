@@ -1,0 +1,28 @@
+{
+ "note": "Logos for Investing TFD decks. SIF brand logos (not mutual fund logos) plus stock logos. Fetch via raw.githubusercontent.com/investingtfd/sif-tracker/main/site/logos/<file>",
+ "sif": {
+  "apex": "apex-sif.png",
+  "altiva": "altiva-sif.svg",
+  "isif": "isif-sif.png",
+  "magnum": "magnum-sif.png",
+  "dynasif": "dyna-sif.png",
+  "sundaram_select": "sundaram-select-sif.png",
+  "qsif": "qsif-sif.png",
+  "wsif": "wsif-sif.png"
+ },
+ "stocks": {
+  "lg-electronics": "stock-lg-electronics.png",
+  "schaeffler": "stock-schaeffler.png",
+  "swiggy": "stock-swiggy.png",
+  "ge-vernova-td": "stock-ge-vernova-td.png",
+  "urban-company": "stock-urban-company.png",
+  "sagility": "stock-sagility.png",
+  "paytm": "stock-paytm.png",
+  "bharat-forge": "stock-bharat-forge.png",
+  "kpit": "stock-kpit.png"
+ },
+ "notes": {
+  "magnum-sif.png": "white-on-dark logo: place on a dark tile",
+  "sundaram-select-sif.png": "place on a dark tile"
+ }
+}
