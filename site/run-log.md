@@ -2700,3 +2700,12 @@ No AMC was re-opened: every fund is already on the target month (30 Sep 2026) lo
 
 Industry AUM (AMFI): as on 30 Sep 2026
 Strategy-split check (Step 3g): not run today; no AMC could have a newer month yet, existing splits unchanged (SIF-13 already labelled Arbitrage and covered calls).
+
+## 2026-12-09 night (split rebuild, AMC by AMC)
+- One split vocabulary for every fund; every split now sorted highest to lowest (money lines first, exposure lines after).
+- Rebuilt from the latest workbook: Altiva SIF-161 and SIF-11 (30 Nov), Dyna SIF-143/55/87, iSIF SIF-34/35/124/126 (margin), SIF-124 commodity lines, SBI SIF-157 and SIF-13 (30 Nov; margin, and SIF-13 hedge split Arbitrage 5.19 and Covered calls 56.26), Titanium SIF-29/102/169 (30 Nov; new money line Commodity arbitrage 12.47 for SIF-169), Mirae SIF-136, ITI SIF-21, Arudha SIF-40 (latest out, margin taken from Fixed income).
+- Exposure card: Equity held now excludes covered-call stocks (SIF-161, 34, 35, 126 show them as a separate row).
+- Checked, no change needed: Invesco Summit SIF-150/177 (31 Oct), Mahindra SIF-174 (31 Oct; November held until its factsheet is out).
+- Not done: Jio Prism SIF-138 (workbook link refuses the pane; margin missing), qsif x5 (workbook not out), Kotak SIF-146, WSIF, Franklin (factsheet only), Arthaya SIF-114 (site refuses the pane), Arudha SIF-62 and Altiva SIF-122 (no newer file), Apex November commentary.
+- Mirae and the Titanium hybrid funds: covered-call share cannot be proved from contract counts alone for Mirae, so it stays in Equity (noted in split_source).
+- Glossary: Commodity arbitrage added on page 896. Bucket gaps fixed for SIF-105/111/150/55/96/143/7/146; SIF-114 now sums to 100.
