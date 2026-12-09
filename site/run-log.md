@@ -17,6 +17,8 @@ Written for each: size, top holdings (equity and InvIT rows only), risk bands re
 - iSIF SIF-34, 35, 124, 126: the 30 Nov workbook is out and a covered-call split was rebuilt (Equity 55.49 / Fixed income 25.50 / Covered calls 19.01 for SIF-34, and similar), but NOT committed: Ashish wants the workbook and the PDF factsheet loaded together so October stays in sync, and the November factsheet is not out (404 at the usual address). Will retry automatically next run.
 - Apex SIF-80: waiting for the November factsheet.
 
+**Follow-up (same day, after Ashish pointed out the factsheet charts):** the qsif factsheet pages carry chart images that text extraction missed. Read from the images for all five funds: Asset Allocation pie exists only for SIF-93 (Equity 51.5, ETCDs 11.05, Covered calls 3.4, Debt 8.1; chart adds to 74.05, balance 25.95 shown as Cash and others) and SIF-7 (Equity 62.0, Debt 24.9, InvITs 5.9, Covered calls 3.4; balance 3.8 Cash and others); both splits now follow the AMC's chart. SIF-25, 3 and 117 have no allocation pie, so their splits stay as on 30 Sep 2026. Market cap contribution (large/mid/small) added to the commentary of all five; SIF-117 sector weights added. Open: label "ETCDs" needs a help entry in WordPress page 896 (needs Ashish signed in to wp-admin); Cash and others balance to be checked against the workbook.
+
 ### Fails and fixes
 | # | What failed | AMC / fund | Why | Resolution (proposed) |
 |---|---|---|---|---|
