@@ -6532,7 +6532,11 @@
     ],
     [
      "Fixed income",
-     18.63
+     15.27
+    ],
+    [
+     "Margin locked",
+     3.36
     ]
    ],
    "sector_note": "Share of the fund held in stocks (81.4%), before futures and options hedges",
@@ -6550,7 +6554,7 @@
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
    "unhedged_zero_since": "2026-09-30",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (81.37% gross, before options). Fixed income is T-bills 9.17% plus short-term debt and net current assets 9.46%. Written calls (-11.75%) and bought puts (+2.59%) are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 11.42% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 81.37%",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (81.37% gross, before options). Fixed income is T-bills 9.17% plus short-term debt and net current assets 9.46%. Written calls (-11.75%) and bought puts (+2.59%) are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 11.42% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 81.37% Margin locked 3.36% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
    "exposure": {
     "items": [
      [
@@ -6650,7 +6654,8 @@
       "name": "Other equity and debt",
       "group": "Up to 35% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Large caps, debt and money market instruments and debt fund units for relative stability and carry.",
       "note": "18.63% in October: T-bills 9.17% and short-term debt with net current assets 9.46%."
@@ -6813,7 +6818,11 @@
     ],
     [
      "Fixed income",
-     32.3
+     30.26
+    ],
+    [
+     "Margin locked",
+     2.04
     ],
     [
      "Long derivatives (exposure)",
@@ -6845,7 +6854,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (67.70% gross). Fixed income is debt holdings 29.91% (bonds, G-secs, T-bills, certificates of deposit, cash and TREPS) plus net current assets 2.39%. Futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 5.41% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 67.7%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (67.70% gross). Fixed income is debt holdings 29.91% (bonds, G-secs, T-bills, certificates of deposit, cash and TREPS) plus net current assets 2.39%. Futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 5.41% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 67.7%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); Margin locked 2.04% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
    "exposure": {
     "items": [
      [
@@ -6986,7 +6995,8 @@
       "name": "Debt and money market",
       "group": "25-35% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt, money market instruments and units of debt-oriented funds, with up to 25% unhedged short exposure through derivatives.",
       "note": "32.30% in October: G-secs and state bonds 8.4%, corporate securities 13.65%, certificates of deposit 1.47%, cash, TREPS and net current assets 7.9%. Yield 7.69%, modified duration 2.62 years."
@@ -7179,7 +7189,7 @@
    "split": [
     [
      "Fixed income",
-     50.54
+     46.62
     ],
     [
      "Equity",
@@ -7192,6 +7202,10 @@
     [
      "InvITs",
      3.47
+    ],
+    [
+     "Margin locked",
+     3.92
     ],
     [
      "Commodity arbitrage (exposure)",
@@ -7264,7 +7278,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it: equity 45.99%, debt 50.54% (T-bills 11.10%, G-secs 6.98%, corporate bonds 11.99%, certificates 0.80%, cash, TREPS and term deposits 17.93%, net current assets and other debt), InvITs 3.47%. Futures, options and gold and silver futures are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 31.67% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 45.99%. Exposure on top of the 100% (31 Oct 2026 positions): Commodity arbitrage 2.99 (gold mini long 2.99 against gold mini short 3.02), Gold derivatives 2.69, Silver derivatives 0.26, Long derivatives 0.49 (ICICI Bank, HDFC Life futures), Short derivatives 0.88 (Bharti Airtel call written, not covered). Margin is not yet separated from Fixed income.",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it: equity 45.99%, debt 50.54% (T-bills 11.10%, G-secs 6.98%, corporate bonds 11.99%, certificates 0.80%, cash, TREPS and term deposits 17.93%, net current assets and other debt), InvITs 3.47%. Futures, options and gold and silver futures are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 31.67% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 45.99%. Exposure on top of the 100% (31 Oct 2026 positions): Commodity arbitrage 2.99 (gold mini long 2.99 against gold mini short 3.02), Gold derivatives 2.69, Silver derivatives 0.26, Long derivatives 0.49 (ICICI Bank, HDFC Life futures), Short derivatives 0.88 (Bharti Airtel call written, not covered). Margin is not yet separated from Fixed income. Margin locked 3.92% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
    "exposure": {
     "items": [
      [
@@ -7394,7 +7408,8 @@
       "name": "Debt and money market",
       "group": "Debt model",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt and money market instruments and debt fund units, with duration and credit set by internal macro frameworks.",
       "note": "50.54% in October: cash, call and TREPS 17.93%, T-bills 11.10%, corporate bonds 11.99%, G-secs 6.98%. Yield 6.82%, modified duration 1.60 years."
@@ -7569,7 +7584,11 @@
     ],
     [
      "Fixed income",
-     14.66
+     6.97
+    ],
+    [
+     "Margin locked",
+     7.69
     ],
     [
      "Long derivatives (exposure)",
@@ -7596,7 +7615,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (85.34% gross). Fixed income is T-bills 2.19% plus short-term debt and net current assets 12.46%. Stock futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 12.32% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 85.34%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (85.34% gross). Fixed income is T-bills 2.19% plus short-term debt and net current assets 12.46%. Stock futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 12.32% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 85.34%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); Margin locked 7.69% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
    "exposure": {
     "items": [
      [
@@ -7678,7 +7697,8 @@
       "name": "Debt and money market",
       "group": "Up to 20% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt, money market instruments and units of debt-oriented funds.",
       "note": "14.66% in October: T-bills 2.19% and short-term debt with net current assets 12.46%."
