@@ -9675,16 +9675,24 @@
    ],
    "split": [
     [
-     "Net equity (incl. long futures)",
-     90.5
+     "Equity",
+     77.63
     ],
     [
-     "Derivatives and other strategies",
-     9
+     "Covered calls",
+     8.96
     ],
     [
-     "Cash and others",
-     0.5
+     "Fixed income",
+     11.79
+    ],
+    [
+     "Margin locked",
+     1.62
+    ],
+    [
+     "Long derivatives (exposure)",
+     12.96
     ]
    ],
    "name": "Altiva Equity Long-Short Fund",
@@ -9693,29 +9701,34 @@
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "unhedged": [
     [
-     "Nifty Index Future (23 Nov 2026)",
+     "Nifty Index 29-12-2026 (futures)",
      "Index",
-     9.27
+     7.83
     ],
     [
-     "Bank Nifty Index Future (23 Nov 2026)",
+     "Bank Nifty Index 29-12-2026 (futures)",
      "Index",
-     3.23
+     3.85
     ],
     [
-     "Ather Energy Ltd. (futures)",
-     "Automobiles",
-     0.45
+     "Midcap Nifty Index 29-12-2026 (futures)",
+     "Index",
+     1.03
     ],
     [
      "Premier Energies Ltd (futures)",
      "Electrical Equipment",
-     0.25
+     0.17
+    ],
+    [
+     "Coforge Ltd. (futures)",
+     "IT - Software",
+     0.08
     ]
    ],
-   "unhedged_long": 13.2,
+   "unhedged_long": 12.96,
    "unhedged_short": 0,
-   "unhedged_count": 4,
+   "unhedged_count": 5,
    "unhedged_note": "Long futures the fund is not using to hedge a holding, as % of net assets (the AMC prints 13.21% of net assets for futures other than hedging). Not counted: index and share call options written (premium value below 0.1% of net assets each), which the AMC reports separately.",
    "unhedged_source": "Edelweiss portfolio workbook, October 2026, read by hand",
    "sector_note": "Share of the fund held in stocks (84.5%), before futures and options hedges",
@@ -9760,38 +9773,48 @@
     ],
     "benchmark_risk_band": 3
    },
-   "split_source": "As on 30 Nov 2026 · AMC's own classification (Altiva Equity Long-Short Fund note, Portfolio summary). Net equity includes about 13% through index futures; derivatives and other strategy is covered calls (about 9%). Fund size and top positions as on 30 Nov 2026 (monthly fund note); sector split, holdings count and unhedged card are as on 31 Oct 2026, pending the full portfolio.",
+   "split_source": "Altiva monthly portfolio workbook, 30 Nov 2026, proven against the November fund note. Stocks held 86.59%: of which 8.96% carry written calls (covered calls; the fund note says about 9%) and 77.63% are plain long equity (the note's net equity 90.5% less 12.96% index futures = 77.5%). Fixed income 11.79% = T-bills 4.20% and TREPS 11.45% less net payables 2.24% and less margin 1.62%. Margin locked 1.62% is the margin held on the futures. These four lines add to 100%. Long derivatives (exposure) 12.96% = Nifty, Bank Nifty and Midcap Nifty index futures 12.71% plus Premier Energies and Coforge futures 0.25%; they use only margin and sit on top of the 100%. Sector split and holdings count are still as on 31 Oct 2026.",
    "strategy_overview": {
     "as_on": "2026-10-31",
     "source": "Altiva Equity Long-Short Fund October 2026 fund note",
     "tagline": "A diversified large-cap oriented portfolio, constructed to seek returns above the Nifty 100 index, with an overlay of income-oriented derivative strategies.",
     "buckets": [
      {
-      "name": "Net equity",
-      "group": "Core strategy",
+      "name": "Long equity",
+      "group": "Equity",
       "match": [
-       "Net equity (incl. long futures)"
+       "Equity"
       ],
       "text": "A large-cap oriented portfolio (about 80% large cap, 20% mid and small cap over the long term) aiming to beat the Nifty 100.",
-      "note": "About 87% net equity in October, including about 12.5% through index futures; about 81% large caps, 8% mid caps and 11% small caps."
+      "note": "Equity exposure about 91% at month end including about 13% through index futures; large caps about 81% (30 Nov 2026 fund note)."
      },
      {
-      "name": "Derivatives and other strategy",
-      "group": "Overlay",
+      "name": "Covered calls",
+      "group": "Derivatives and other strategy",
       "match": [
-       "Derivatives and other strategies"
+       "Covered calls"
       ],
-      "text": "Income-oriented derivative strategies such as covered calls, straddles and strangles.",
-      "note": "About 11% deployed through covered call strategies in October."
+      "text": "Income-oriented option strategy: the fund keeps the shares and sells call options on them to earn premium, giving up gains above the strike.",
+      "note": "Adjusted to about 9% in November; the workbook gives 8.96% of the fund."
      },
      {
-      "name": "Cash and others",
-      "group": "Overlay",
+      "name": "Fixed income and margin",
+      "group": "Cash and others",
       "match": [
-       "Cash and others"
+       "Fixed income",
+       "Margin locked"
       ],
-      "text": "Cash and cash equivalents.",
-      "note": "About 2% of the fund."
+      "text": "T-bills and TREPS, plus the cash kept aside as margin for the futures.",
+      "note": "The AMC prints about 0.5% as cash in November; T-bills and TREPS in the workbook are 15.65%."
+     },
+     {
+      "name": "Index futures",
+      "group": "Derivatives",
+      "match": [
+       "Long derivatives (exposure)"
+      ],
+      "text": "Index and stock futures bought without paying the full value in cash. They add market exposure on top of the 100% of money.",
+      "note": "30 Nov 2026: 12.96% of the fund."
      }
     ]
    },
@@ -9808,6 +9831,22 @@
    "stale_sections": {
     "unhedged": "31 Oct 2026",
     "sectors": "31 Oct 2026"
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      86.59,
+      "eq"
+     ],
+     [
+      "Long futures",
+      12.96,
+      "lg"
+     ]
+    ],
+    "net": 90.5,
+    "note": "From the 30 Nov 2026 workbook: stocks held 86.59% (8.96% of the fund is covered by written calls) plus index and stock futures 12.96%. The AMC's own net equity is about 91% because the written calls reduce the market exposure. Futures use only margin, not cash."
    }
   },
   "SIF-114": {
