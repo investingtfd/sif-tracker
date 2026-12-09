@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T12:51:10.642Z",
+ "updated_at": "2026-12-09T13:54:53.872Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -3881,20 +3881,24 @@
    "sectors": [],
    "split": [
     [
-     "Fixed income",
-     54.93
-    ],
-    [
      "Equity",
-     33.92
+     62
     ],
     [
-     "REITs",
-     1.64
+     "Fixed income",
+     24.9
     ],
     [
      "InvITs",
-     9.51
+     5.9
+    ],
+    [
+     "Covered calls",
+     3.4
+    ],
+    [
+     "Cash and others",
+     3.8
     ]
    ],
    "unhedged": [
@@ -3933,7 +3937,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9 (shown here as Fixed income, excluding TREPS), InvITs 5.9, Covered calls 3.4. The chart adds to 96.2%; Cash and others 3.8 is the balance, which the AMC does not print (mainly TREPS) and is to be checked against the workbook. Positions, sectors and derivatives are as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4018,7 +4022,8 @@
       "name": "Equity arbitrage / all cap cash equity (Long)",
       "group": "35–65% of the fund",
       "match": [
-       "Equity"
+       "Equity",
+       "Covered calls"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
       "note": "Overweight telecom, oil and gas and FMCG, underweight financial services."
@@ -4509,12 +4514,24 @@
    "sectors": [],
    "split": [
     [
-     "Fixed income",
-     64.1
+     "Equity",
+     51.5
     ],
     [
-     "Equity",
-     35.9
+     "ETCDs",
+     11.05
+    ],
+    [
+     "Covered calls",
+     3.4
+    ],
+    [
+     "Fixed income",
+     8.1
+    ],
+    [
+     "Cash and others",
+     25.95
     ]
    ],
    "unhedged": [
@@ -4548,7 +4565,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 51.5, ETCDs (gold and silver commodity derivatives) 11.05, Covered calls 3.4, Debt 8.1 (shown here as Fixed income). The chart adds to 74.05%; Cash and others 25.95 is the balance, which the AMC does not print (it includes TREPS, margin and other items) and is to be checked against the workbook. Positions, sectors and derivatives are as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4628,7 +4645,8 @@
       "name": "All cap cash equity / equity arbitrage",
       "group": "35–65% of the fund",
       "match": [
-       "Equity"
+       "Equity",
+       "Covered calls"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
       "note": "Overweight telecom and FMCG, underweight financial services; large cap exposure is highest, then small and mid caps."
@@ -4651,7 +4669,8 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Debt and money market holdings; derivatives on the debt side are allowed."
+      "text": "Debt and money market holdings; derivatives on the debt side are allowed.",
+      "note": "Debt exposure about 8% of the fund."
      },
      {
       "name": "Debt unhedged derivatives (Short)",
@@ -4668,13 +4687,18 @@
      {
       "name": "Commodities Long / arbitrage",
       "group": "0–30% of the fund",
-      "match": [],
-      "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%."
+      "match": [
+       "ETCDs"
+      ],
+      "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%.",
+      "note": "Exposure to gold and silver derivatives about 11% of the fund."
      },
      {
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
-      "match": [],
+      "match": [
+       "Cash and others"
+      ],
       "text": "Cash, T-bills and government securities kept as margin."
      }
     ]
