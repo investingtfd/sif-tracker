@@ -1,5 +1,20 @@
 # SIF Tracker daily run log
 
+## 2026-12-09 late (split layout with derivative lines, rules update, with Ashish)
+Result: facts.json committed three times and verified each time (37 funds, no risk_band that was set went null; SIF-174, 177 and 169 were already blank). Rules L36 to L46 added to site/factsheet-rules.md.
+
+**Updates made**
+- Apex SIF-156 (Equity Ex-Top 100): split now Equity 66.59, Fixed income 29.31, Margin locked 4.10, plus Long futures (exposure) 16.58 and Short futures (exposure) 1.58 on top of the 100%. Net equity box kept at 81.58. Proof: Excel and the Apex December factsheet agree (net equity about 82%, shorts 1.6%, long futures 16.58%, TREPS 17.54%, T-bills 16.33%). Margin comes from the Excel only.
+- Apex SIF-154 (Equity Long-Short): Equity 77.93, Fixed income 21.20, Margin locked 0.87, Long futures 4.24 and Long options 1.46 (Nifty call at premium) as exposure; net 83.63 (factsheet about 84%).
+- 22 other funds got Long derivatives (exposure) and Short derivatives (exposure) lines from unhedged_long and unhedged_short (0.1 or more): SIF-11, 136, 105, 111, 29, 96, 102, 3, 7, 25, 93, 117, 21, 157, 35, 124, 126, 80, 62, 146, 174 (and the margin is not yet separated for them). Left alone: SIF-55, 87, 143, 161, 169.
+- Strategy buckets "Derivative positions" and "Margin on futures" added so the bar fills; split_definitions and WordPress page 896 glossary got Silver, Gold, ETCDs, Margin locked, Long and Short futures, Long and Short derivatives, Long options (the "?" help).
+
+**Held or not done**
+- Apex November factsheet is out (file named Empower for the Month of December 2026): commentary and key details for SIF-154 and 156 are still October on the tracker. To load next run.
+- Margin still to separate from Fixed income for every non-Apex fund when its workbook is next read.
+- Mobile check: no sideways overflow found by script; a visual check on a phone is still to do.
+- Live tracker shows facts 10 to 15 minutes after a commit (raw.githubusercontent cache key).
+
 ## 2026-12-09 evening (deep sweep of every AMC, with Ashish)
 Result: 13 of 40 funds (33%) are on 30 Nov 2026. Four AMCs are held on purpose until their factsheet PDF is out, so November stays in sync with October.
 
