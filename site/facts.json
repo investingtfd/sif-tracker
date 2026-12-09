@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:37:03.940Z",
+ "updated_at": "2026-12-09T12:51:10.642Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -3478,57 +3478,57 @@
      29.89
     ]
    ],
-   "net_assets_cr": 1098,
+   "net_assets_cr": 1224,
    "top_equity": [
-    [
-     "Bharti Airtel Limited",
-     "",
-     9.48
-    ],
-    [
-     "Indus Towers Limited",
-     "",
-     9.11
-    ],
     [
      "ITC Limited",
      "",
-     8.41
+     9.8
     ],
     [
      "Jio Platforms Limited",
      "",
-     6.53
+     9.61
+    ],
+    [
+     "Reliance Industries Limited",
+     "",
+     8.93
+    ],
+    [
+     "Jio Financial Services Limited",
+     "",
+     8.76
+    ],
+    [
+     "Bharti Airtel Limited",
+     "",
+     8.44
+    ],
+    [
+     "Indus Towers Limited",
+     "",
+     8.19
+    ],
+    [
+     "JSW Infrastructure Limited",
+     "",
+     5.95
+    ],
+    [
+     "Ashok Leyland Limited",
+     "",
+     5.85
     ],
     [
      "Adani Green Energy Limited",
      "",
-     5.45
+     4.8
     ],
     [
-     "Persistent Systems Limited",
+     "National Stock Exchange Of India Limited",
      "",
-     5.36
-    ],
-    [
-     "Indegene Limited",
-     "",
-     4.47
-    ],
-    [
-     "Info Edge (India) Ltd",
-     "",
-     3.93
-    ],
-    [
-     "National Stock Exchange of India Limited",
-     "",
-     3.86
-    ],
-    [
-     "LG Electronics India Limited",
-     "",
-     3.49
+     4.49
     ]
    ],
    "top_debt": [
@@ -3577,7 +3577,7 @@
    "derivative_gross_exposure_cr": 132.1,
    "derivative_basis": "futures",
    "risk_band": 3,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 3,
    "sectors": [],
    "split": [
     [
@@ -3619,51 +3619,51 @@
    "unhedged_long": 5.99,
    "unhedged_short": 6.99,
    "unhedged_count": 6,
-   "unhedged_note": "In October 2026 the factsheet states average equity deployment (long + short) about 93%, average unhedged long exposure about 90%, average short exposure about 3%, average net exposure about 87%. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 94%, average unhedged long exposure about 89%, average short exposure about 4%, average net exposure about 85%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
     "periods": [
      {
       "period": "1M",
-      "fund_pct": -0.97,
-      "benchmark_pct": -0.75
+      "fund_pct": 4.9,
+      "benchmark_pct": 11.44
      },
      {
       "period": "3M",
-      "fund_pct": -0.92,
-      "benchmark_pct": -6.05
+      "fund_pct": 1.7,
+      "benchmark_pct": 3.79
      },
      {
       "period": "6M",
-      "fund_pct": 7.68,
-      "benchmark_pct": -2.83
+      "fund_pct": 10.66,
+      "benchmark_pct": 8.3
      },
      {
       "period": "1Y",
-      "fund_pct": 7.64,
-      "benchmark_pct": -7.34
+      "fund_pct": 13.3,
+      "benchmark_pct": 2.81
      },
      {
       "period": "Since inception",
-      "fund_pct": 8.72,
-      "benchmark_pct": -4.48
+      "fund_pct": 12.65,
+      "benchmark_pct": 5.34
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "inception_date": "2025-10-07",
     "benchmark": "NIFTY 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
@@ -3699,11 +3699,11 @@
       "role": "Fund manager"
      }
     ],
-    "benchmark_risk_band": null
+    "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "tagline": "A flexi cap strategy that brings globally accepted long-short investing into the transparency and accessibility of a mutual fund structure: market capitalisation agnostic, with beta managed through a 25% shorting option",
     "buckets": [
      {
@@ -3713,28 +3713,25 @@
        "Equity"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
-      "note": "Large caps lead, then mid and small caps; overweight telecom and healthcare, underweight financial services."
+      "note": "Overweight telecom and FMCG, underweight financial services; more constructive on large caps after their underperformance."
      },
      {
       "name": "All cap unhedged derivatives (Long)",
       "group": "0–35% of the fund",
       "match": [],
-      "text": "Extra long exposure taken through derivatives that are not hedging a holding.",
-      "note": "Average unhedged long exposure was about 90% in October."
+      "text": "Extra long exposure taken through derivatives that are not hedging a holding."
      },
      {
       "name": "All cap unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall.",
-      "note": "Average short exposure was about 3% in October."
+      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall."
      },
      {
       "name": "Hedging",
       "group": "0–100% of the fund",
       "match": [],
-      "text": "Derivatives used only to hedge positions the fund holds.",
-      "note": ""
+      "text": "Derivatives used only to hedge positions the fund holds."
      },
      {
       "name": "Margins (Cash, T-bills, G-secs)",
@@ -3742,8 +3739,7 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Cash, T-bills and government securities kept as margin.",
-      "note": ""
+      "text": "Cash, T-bills and government securities kept as margin."
      }
     ]
    },
@@ -3751,27 +3747,37 @@
     "items": [
      [
       "Average unhedged long exposure",
-      90,
+      89,
       "eq"
      ],
      [
       "Average short exposure",
-      -3,
+      -4,
       "sh"
      ]
     ],
-    "net": 87,
-    "note": "October average from the AMC factsheet: equity deployed about 93% (long plus short), beta 1.07. Month-end positions follow when the full portfolio is published."
+    "net": 85,
+    "note": "November average from the AMC factsheet: equity deployed about 94% (long plus short), beta 0.71. Month-end positions follow when the full portfolio is published."
    },
    "unhedged_pending": true,
    "unhedged_factsheet": {
-    "as_on": "2026-10-31",
-    "long_pct": 90,
-    "short_pct": 3,
-    "net_pct": 87,
-    "deployment_pct": 93,
-    "beta": 1.07,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The October factsheet gives the average: unhedged long about 90%, short about 3%, net about 87% of the fund, portfolio beta 1.07."
+    "as_on": "2026-11-30",
+    "long_pct": 89,
+    "short_pct": 4,
+    "net_pct": 85,
+    "deployment_pct": 94,
+    "beta": 0.71,
+    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 89%, short about 4%, net about 85% of the fund, portfolio beta 0.71."
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
+    "points": [
+     "Average long-short ratio of 40x against 36x in the prior month, in view of a decisive rally in Indian equities.",
+     "Unhedged shorting was low and the covered call strategy was deployed.",
+     "Portfolio is higher in large caps, then mid and small caps; overweight telecom and FMCG, underweight financial services; turned more constructive on large caps after months of underperformance.",
+     "Average equity deployment about 94%, unhedged long about 89%, short about 4%, net about 85%; month-end beta 0.71."
+    ]
    }
   },
   "SIF-7": {
@@ -3797,42 +3803,42 @@
      9.51
     ]
    ],
-   "net_assets_cr": 843,
+   "net_assets_cr": 1021,
    "top_equity": [
-    [
-     "Bharti Airtel Limited",
-     "",
-     9.34
-    ],
-    [
-     "Indus Towers Limited",
-     "",
-     8.38
-    ],
     [
      "ITC Limited",
      "",
-     6.77
+     9.55
+    ],
+    [
+     "Reliance Industries Limited",
+     "",
+     8.86
     ],
     [
      "Jio Platforms Limited",
      "",
-     6.38
+     8.31
+    ],
+    [
+     "Jio Financial Services Limited",
+     "",
+     7.92
+    ],
+    [
+     "Indus Towers Limited",
+     "",
+     6.93
     ],
     [
      "IRB InvIT Fund (InvIT)",
      "InvIT",
-     5.24
+     4.23
     ],
     [
-     "ESDS Software Solution Limited",
+     "Ashok Leyland Limited",
      "",
-     3.86
-    ],
-    [
-     "Moneyview Limited",
-     "",
-     3.12
+     3.59
     ]
    ],
    "top_debt": [
@@ -3871,7 +3877,7 @@
    "derivative_gross_exposure_cr": 54.73,
    "derivative_basis": "futures",
    "risk_band": 3,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 2,
    "sectors": [],
    "split": [
     [
@@ -3921,51 +3927,51 @@
    "unhedged_long": 6.06,
    "unhedged_short": 2.2,
    "unhedged_count": 5,
-   "unhedged_note": "In October 2026 the factsheet states average equity deployment (long + short) about 58%, average unhedged long exposure about 57%, average short exposure about 1%, average net exposure about 56%. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 65%, average unhedged long exposure about 62%, average short exposure about 2%, average net exposure about 60%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
     "periods": [
      {
       "period": "1M",
-      "fund_pct": -3.12,
-      "benchmark_pct": 0.5
+      "fund_pct": 3.66,
+      "benchmark_pct": 7.14
      },
      {
       "period": "3M",
-      "fund_pct": 15.64,
-      "benchmark_pct": -3.48
+      "fund_pct": 17.4,
+      "benchmark_pct": 3.79
      },
      {
       "period": "6M",
-      "fund_pct": 19.68,
-      "benchmark_pct": -1.42
+      "fund_pct": 25.34,
+      "benchmark_pct": 6.49
      },
      {
       "period": "1Y",
-      "fund_pct": 25.01,
-      "benchmark_pct": -4.96
+      "fund_pct": 30.28,
+      "benchmark_pct": 0.99
      },
      {
       "period": "Since inception",
-      "fund_pct": 24.89,
-      "benchmark_pct": -3.8
+      "fund_pct": 26.8,
+      "benchmark_pct": 2.58
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "inception_date": "2025-10-15",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
     "benchmark_short": "NIFTY 50 Hybrid Composite Debt 50:50",
@@ -4001,11 +4007,11 @@
       "role": "Fund manager"
      }
     ],
-    "benchmark_risk_band": null
+    "benchmark_risk_band": 2
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "tagline": "A conservative hybrid strategy built on three engines — arbitrage accruals, investment-grade fixed income, and unhedged long-short equity — aimed at returns above debt without the swings of pure equity",
     "buckets": [
      {
@@ -4015,21 +4021,19 @@
        "Equity"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
-      "note": "Within equities, the fund is overweight on Telecom while remaining underweight on fi nancial services."
+      "note": "Overweight telecom, oil and gas and FMCG, underweight financial services."
      },
      {
       "name": "All cap unhedged derivatives (Long)",
       "group": "0–40% of the fund",
       "match": [],
-      "text": "Extra long exposure taken through derivatives that are not hedging a holding.",
-      "note": "Average unhedged long exposure was about 57% in October."
+      "text": "Extra long exposure taken through derivatives that are not hedging a holding."
      },
      {
       "name": "All cap unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall.",
-      "note": "Average short exposure was about 1% in October."
+      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall."
      },
      {
       "name": "Debt incl. unhedged debt derivatives and money market",
@@ -4037,8 +4041,7 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Debt and money market holdings; derivatives on the debt side are allowed.",
-      "note": ""
+      "text": "Debt and money market holdings; derivatives on the debt side are allowed."
      }
     ]
    },
@@ -4046,52 +4049,62 @@
     "items": [
      [
       "Average unhedged long exposure",
-      57,
+      62,
       "eq"
      ],
      [
       "Average short exposure",
-      -1,
+      -2,
       "sh"
      ]
     ],
-    "net": 56,
-    "note": "October average from the AMC factsheet: equity deployed about 58% (long plus short), beta 0.68. Month-end positions follow when the full portfolio is published."
+    "net": 60,
+    "note": "November average from the AMC factsheet: equity deployed about 65% (long plus short), beta 0.47. Month-end positions follow when the full portfolio is published."
    },
    "unhedged_pending": true,
    "unhedged_factsheet": {
-    "as_on": "2026-10-31",
-    "long_pct": 57,
-    "short_pct": 1,
-    "net_pct": 56,
-    "deployment_pct": 58,
-    "beta": 0.68,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The October factsheet gives the average: unhedged long about 57%, short about 1%, net about 56% of the fund, portfolio beta 0.68."
+    "as_on": "2026-11-30",
+    "long_pct": 62,
+    "short_pct": 2,
+    "net_pct": 60,
+    "deployment_pct": 65,
+    "beta": 0.47,
+    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 62%, short about 2%, net about 60% of the fund, portfolio beta 0.47."
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 6.74,
-    "modified_duration_yr": 0.3,
-    "avg_maturity_yr": 0.34,
-    "macaulay_duration_yr": 0.31,
+    "as_on": "2026-11-30",
+    "ytm_pct": 6.6,
+    "modified_duration_yr": 0.19,
+    "macaulay_duration_yr": 0.2,
+    "avg_maturity_yr": 0.22,
     "note": "Excludes TREPS"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "basis": "Share of fixed income excluding TREPS (about 25% of the fund), rebased to 100",
     "items": [
      [
       "AAA",
-      36
+      44
      ],
      [
       "Sovereign",
-      34
+      31
      ],
      [
       "AA+",
-      30
+      25
      ]
+    ]
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
+    "points": [
+     "Combines directional equity with fixed income and yield-generating assets to cushion equity volatility.",
+     "Equity: overweight telecom, oil and gas and FMCG, underweight financial services.",
+     "Average equity deployment about 65%, unhedged long about 62%, short about 2%, net about 60%; month-end beta 0.47. Shorts were low and a covered call strategy was deployed.",
+     "Debt: YTM 6.60%, modified duration 0.19 year, Macaulay duration 0.20 year, average maturity 0.22 year. Debt excluding TREPS is about 25% of the fund: 44% AAA, 31% sovereign, 25% AA+. InvITs about 6%."
     ]
    }
   },
@@ -4110,57 +4123,57 @@
      33
     ]
    ],
-   "net_assets_cr": 1264,
+   "net_assets_cr": 1425,
    "top_equity": [
     [
      "Indus Towers Limited",
      "",
-     9.14
+     8.12
     ],
     [
-     "Persistent Systems Limited",
+     "HFCL Limited",
      "",
-     8.96
+     6.18
+    ],
+    [
+     "Ashok Leyland Limited",
+     "",
+     5.9
+    ],
+    [
+     "One 97 Communications Limited",
+     "",
+     5.47
+    ],
+    [
+     "Steel Authority Of India Ltd",
+     "",
+     5.31
     ],
     [
      "Jio Platforms Limited",
      "",
-     5.69
+     4.96
     ],
     [
-     "Bharti Airtel Limited",
+     "Dabur India Limited",
      "",
-     4.89
+     4.18
     ],
     [
-     "Gujarat Themis Biosyn Ltd",
+     "JSW Infrastructure Limited",
      "",
-     4.31
+     4.16
     ],
     [
-     "Sona Blw Precision Forgings Limited",
+     "Sona BLW Precision Forgings Limited",
      "",
-     4.11
+     3.77
     ],
     [
-     "Zydus Lifesciences Limited",
+     "Zetwerk Manufacturing Business Limited",
      "",
-     4.08
-    ],
-    [
-     "Colgate-Palmolive (India) Ltd",
-     "",
-     3.57
-    ],
-    [
-     "LG Electronics India Limited",
-     "",
-     3.51
-    ],
-    [
-     "Indegene Limited",
-     "",
-     3.4
+     3.65
     ]
    ],
    "top_debt": [
@@ -4204,7 +4217,7 @@
    "derivative_gross_exposure_cr": 238.9,
    "derivative_basis": "futures",
    "risk_band": 4,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 3,
    "sectors": [],
    "split": [
     [
@@ -4246,46 +4259,51 @@
    "unhedged_long": 14.41,
    "unhedged_short": 7.11,
    "unhedged_count": 7,
-   "unhedged_note": "In October 2026 the factsheet states average equity deployment (long + short) about 94%, average unhedged long exposure about 89%, average short exposure about 5%, average net exposure about 84%. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 96%, average unhedged long exposure about 96%, average short exposure under 1%, average net exposure about 96%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Equity Ex-Top 100 Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
     "periods": [
      {
       "period": "1M",
-      "fund_pct": -3.02,
-      "benchmark_pct": -0.75
+      "fund_pct": 5.18,
+      "benchmark_pct": 11.44
      },
      {
       "period": "3M",
-      "fund_pct": -0.89,
-      "benchmark_pct": -6.05
+      "fund_pct": 0.59,
+      "benchmark_pct": 3.79
      },
      {
       "period": "6M",
-      "fund_pct": 11.69,
-      "benchmark_pct": -2.83
+      "fund_pct": 15.79,
+      "benchmark_pct": 8.3
+     },
+     {
+      "period": "1Y",
+      "fund_pct": 16.54,
+      "benchmark_pct": 2.81
      },
      {
       "period": "Since inception",
-      "fund_pct": 10.94,
-      "benchmark_pct": -7.36
+      "fund_pct": 15.85,
+      "benchmark_pct": 3.08
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "inception_date": "2025-11-12",
     "benchmark": "NIFTY 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
@@ -4321,11 +4339,11 @@
       "role": "Fund manager"
      }
     ],
-    "benchmark_risk_band": null
+    "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "tagline": "A SMID cap strategy positioned beyond India’s top 100 companies, dynamically rebalancing between small and mid caps while retaining the flexibility to short up to 25% and to step into large caps when conditions demand it",
     "buckets": [
      {
@@ -4335,35 +4353,31 @@
        "Equity"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
-      "note": "During the month, from a portfolio optimization point of view, we have increased large cap exposure."
+      "note": "Short exposure during the month was very low, on an expectation of a decisive rally in Indian equities; the fund focuses on under-owned SMID stocks and is overweight telecom, FMCG and metals, underweight financial services."
      },
      {
       "name": "SMID cap unhedged derivatives (Long)",
       "group": "0–35% of the fund",
       "match": [],
-      "text": "Extra long exposure taken through derivatives that are not hedging a holding.",
-      "note": "Average unhedged long exposure was about 89% in October."
+      "text": "Extra long exposure taken through derivatives that are not hedging a holding."
      },
      {
       "name": "SMID cap unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall.",
-      "note": "Average short exposure was about 5% in October."
+      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall."
      },
      {
       "name": "Large cap long-only",
       "group": "0–35% of the fund",
       "match": [],
-      "text": "Large-cap stocks the fund can step into when conditions demand it.",
-      "note": ""
+      "text": "Large-cap stocks the fund can step into when conditions demand it."
      },
      {
       "name": "Hedging",
       "group": "0–100% of the fund",
       "match": [],
-      "text": "Derivatives used only to hedge positions the fund holds.",
-      "note": ""
+      "text": "Derivatives used only to hedge positions the fund holds."
      },
      {
       "name": "Margins (Cash, T-bills, G-secs)",
@@ -4371,8 +4385,7 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Cash, T-bills and government securities kept as margin.",
-      "note": ""
+      "text": "Cash, T-bills and government securities kept as margin."
      }
     ]
    },
@@ -4380,27 +4393,32 @@
     "items": [
      [
       "Average unhedged long exposure",
-      89,
+      96,
       "eq"
-     ],
-     [
-      "Average short exposure",
-      -5,
-      "sh"
      ]
     ],
-    "net": 84,
-    "note": "October average from the AMC factsheet: equity deployed about 94% (long plus short), beta 1.09. Month-end positions follow when the full portfolio is published."
+    "net": 96,
+    "note": "November average from the AMC factsheet: equity deployed about 96% (long plus short), beta 0.6. Month-end positions follow when the full portfolio is published."
    },
    "unhedged_pending": true,
    "unhedged_factsheet": {
-    "as_on": "2026-10-31",
-    "long_pct": 89,
-    "short_pct": 5,
-    "net_pct": 84,
-    "deployment_pct": 94,
-    "beta": 1.09,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The October factsheet gives the average: unhedged long about 89%, short about 5%, net about 84% of the fund, portfolio beta 1.09."
+    "as_on": "2026-11-30",
+    "long_pct": 96,
+    "short_pct": 0,
+    "net_pct": 96,
+    "deployment_pct": 96,
+    "beta": 0.6,
+    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 96%, short under 1%, net about 96% of the fund, portfolio beta 0.6."
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
+    "points": [
+     "Short exposure during the month was very low, based on an expectation of a decisive rally in Indian equities.",
+     "Focus stays on under-owned, under-researched and undervalued SMID stocks, with some IPO opportunities; month-end portfolio is skewed to mid caps, then small caps and large caps.",
+     "Overweight telecom, FMCG and metals; underweight financial services; high active share versus the benchmark.",
+     "Average equity deployment about 96%, average unhedged long about 96%, short under 1%, net about 96%; month-end beta 0.6."
+    ]
    }
   },
   "SIF-93": {
@@ -4418,47 +4436,47 @@
      64.1
     ]
    ],
-   "net_assets_cr": 1099,
+   "net_assets_cr": 1296,
    "top_equity": [
-    [
-     "Indus Towers Limited",
-     "",
-     8.74
-    ],
     [
      "ITC Limited",
      "",
-     8.69
+     9.56
+    ],
+    [
+     "Indus Towers Limited",
+     "",
+     7.43
     ],
     [
      "Jio Platforms Limited",
      "",
-     5.99
+     6
     ],
     [
-     "LIC Housing Finance Ltd",
+     "Reliance Industries Limited",
      "",
-     4.68
+     4.22
     ],
     [
-     "LG Electronics India Limited",
+     "Jio Financial Services Limited",
      "",
-     3.89
+     3.64
     ],
     [
      "Bharti Airtel Limited",
      "",
-     3.84
+     3.07
     ],
     [
-     "Glenmark Pharmaceuticals Ltd",
+     "Ashok Leyland Limited",
      "",
-     3.45
+     2.87
     ],
     [
-     "ESDS Software Solution Limited",
+     "One 97 Communications Limited",
      "",
-     2.95
+     2.65
     ]
    ],
    "top_debt": [
@@ -4487,7 +4505,7 @@
    "derivative_gross_exposure_cr": 86.97,
    "derivative_basis": "futures",
    "risk_band": 3,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 5,
    "sectors": [],
    "split": [
     [
@@ -4524,46 +4542,46 @@
    "unhedged_long": 5.06,
    "unhedged_short": 4.5,
    "unhedged_count": 4,
-   "unhedged_note": "In October 2026 the factsheet states average equity deployment (long + short) about 59%, average unhedged long exposure about 57%, average short exposure about 2%, average net exposure about 55%. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 61%, average unhedged long exposure about 58%, average short exposure about 3%, average net exposure about 55%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Active Asset Allocator Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
     "periods": [
      {
       "period": "1M",
-      "fund_pct": -3.53,
-      "benchmark_pct": -2.09
+      "fund_pct": 2.98,
+      "benchmark_pct": 3.04
      },
      {
       "period": "3M",
-      "fund_pct": 11.47,
-      "benchmark_pct": -4.31
+      "fund_pct": 12.88,
+      "benchmark_pct": -3.69
      },
      {
       "period": "6M",
-      "fund_pct": 26.5,
-      "benchmark_pct": -4.64
+      "fund_pct": 26.76,
+      "benchmark_pct": -2.6
      },
      {
       "period": "Since inception",
-      "fund_pct": 26.59,
-      "benchmark_pct": -5.08
+      "fund_pct": 30.36,
+      "benchmark_pct": -2.19
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "inception_date": "2026-04-21",
     "benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
     "benchmark_short": "40% NSE 500 TRI + 30% CRISIL Short Term Bond + 30% iCOMDEX Composite",
@@ -4599,11 +4617,11 @@
       "role": "Fund manager"
      }
     ],
-    "benchmark_risk_band": null
+    "benchmark_risk_band": 5
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "tagline": "A multi-asset strategy that treats allocation itself as the source of alpha, dynamically rebalancing across equity, debt and commodities — cross asset, cross market — so the timing burden never sits with the investor",
     "buckets": [
      {
@@ -4613,21 +4631,19 @@
        "Equity"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
-      "note": "From an equity allocation standpoint, the fund is overweight on Telecom & FMCG while remaining underweight on fi nancial services."
+      "note": "Overweight telecom and FMCG, underweight financial services; large cap exposure is highest, then small and mid caps."
      },
      {
       "name": "All cap unhedged derivatives (Long)",
       "group": "0–65% of the fund",
       "match": [],
-      "text": "Extra long exposure taken through derivatives that are not hedging a holding.",
-      "note": "Average unhedged long exposure was about 57% in October."
+      "text": "Extra long exposure taken through derivatives that are not hedging a holding."
      },
      {
       "name": "All cap unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall.",
-      "note": "Average short exposure was about 2% in October."
+      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall."
      },
      {
       "name": "Debt / debt unhedged derivatives (Long)",
@@ -4635,36 +4651,31 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Debt and money market holdings; derivatives on the debt side are allowed.",
-      "note": ""
+      "text": "Debt and money market holdings; derivatives on the debt side are allowed."
      },
      {
       "name": "Debt unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through debt derivatives.",
-      "note": ""
+      "text": "Short positions taken through debt derivatives."
      },
      {
       "name": "Hedging",
       "group": "0–100% of the fund",
       "match": [],
-      "text": "Derivatives used only to hedge positions the fund holds.",
-      "note": ""
+      "text": "Derivatives used only to hedge positions the fund holds."
      },
      {
       "name": "Commodities Long / arbitrage",
       "group": "0–30% of the fund",
       "match": [],
-      "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%.",
-      "note": ""
+      "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%."
      },
      {
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
       "match": [],
-      "text": "Cash, T-bills and government securities kept as margin.",
-      "note": ""
+      "text": "Cash, T-bills and government securities kept as margin."
      }
     ]
    },
@@ -4672,27 +4683,37 @@
     "items": [
      [
       "Average unhedged long exposure",
-      57,
+      58,
       "eq"
      ],
      [
       "Average short exposure",
-      -2,
+      -3,
       "sh"
      ]
     ],
     "net": 55,
-    "note": "October average from the AMC factsheet: equity deployed about 59% (long plus short), beta 0.68. Month-end positions follow when the full portfolio is published."
+    "note": "November average from the AMC factsheet: equity deployed about 61% (long plus short), beta 0.33. Month-end positions follow when the full portfolio is published."
    },
    "unhedged_pending": true,
    "unhedged_factsheet": {
-    "as_on": "2026-10-31",
-    "long_pct": 57,
-    "short_pct": 2,
+    "as_on": "2026-11-30",
+    "long_pct": 58,
+    "short_pct": 3,
     "net_pct": 55,
-    "deployment_pct": 59,
-    "beta": 0.68,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The October factsheet gives the average: unhedged long about 57%, short about 2%, net about 55% of the fund, portfolio beta 0.68."
+    "deployment_pct": 61,
+    "beta": 0.33,
+    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 58%, short about 3%, net about 55% of the fund, portfolio beta 0.33."
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
+    "points": [
+     "Designed to move across equity (growth), debt (relative stability) and commodities (inflation play); managed dynamically on high-frequency analytics.",
+     "Equity: overweight telecom and FMCG, underweight financial services; large cap exposure is highest, followed by small cap and mid cap.",
+     "Average equity deployment about 61%, unhedged long about 58%, short about 3%, net about 55%; month-end beta 0.33.",
+     "Exposure to gold and silver derivatives about 11% and debt about 8%."
+    ]
    }
   },
   "SIF-117": {
@@ -4710,12 +4731,12 @@
      29.72
     ]
    ],
-   "net_assets_cr": 72,
+   "net_assets_cr": 125,
    "top_equity": [
     [
-     "Zydus Lifesciences Limited",
+     "Lupin Limited",
      "",
-     9.56
+     9.69
     ],
     [
      "Jio Platforms Limited",
@@ -4723,44 +4744,44 @@
      9.48
     ],
     [
-     "Divi's Laboratories Limited",
+     "Reliance Industries Limited",
      "",
-     9.35
+     9.43
     ],
     [
-     "ITC Limited",
+     "Jindal Steel Limited",
      "",
-     9.35
+     9.24
     ],
     [
-     "Bharti Airtel Limited",
+     "HFCL Limited",
      "",
-     9.3
-    ],
-    [
-     "Indus Towers Limited",
-     "",
-     9.17
-    ],
-    [
-     "Aurobindo Pharma Limited",
-     "",
-     6.28
+     9.21
     ],
     [
      "Glenmark Pharmaceuticals Ltd",
      "",
-     4.77
+     8.94
+    ],
+    [
+     "Bharti Airtel Limited",
+     "",
+     8.71
+    ],
+    [
+     "Indus Towers Limited",
+     "",
+     7.63
+    ],
+    [
+     "JSW Steel Limited",
+     "",
+     4.78
     ],
     [
      "Gujarat Themis Biosyn Ltd",
      "",
-     4.69
-    ],
-    [
-     "Indegene Limited",
-     "",
-     1.58
+     2.48
     ]
    ],
    "top_debt": [
@@ -4819,7 +4840,7 @@
    "derivative_gross_exposure_cr": 20.12,
    "derivative_basis": "futures",
    "risk_band": 3,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 3,
    "sectors": [],
    "split": [
     [
@@ -4851,41 +4872,46 @@
    "unhedged_long": 9.96,
    "unhedged_short": 0,
    "unhedged_count": 2,
-   "unhedged_note": "In October 2026 the factsheet states average equity deployment (long + short) about 90%, average unhedged long exposure about 72%, average short exposure about 0%, average net exposure about 72%. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 81%, average unhedged long exposure about 75%, average short exposure about 0%, average net exposure about 75%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Sector Rotation Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 Total Return Index",
     "periods": [
      {
       "period": "1M",
-      "fund_pct": 0.77,
-      "benchmark_pct": -0.75
+      "fund_pct": 3,
+      "benchmark_pct": 11.44
      },
      {
       "period": "3M",
-      "fund_pct": 2.4,
-      "benchmark_pct": -6.05
+      "fund_pct": 4.1,
+      "benchmark_pct": 3.79
+     },
+     {
+      "period": "6M",
+      "fund_pct": 6.16,
+      "benchmark_pct": 8.3
      },
      {
       "period": "Since inception",
-      "fund_pct": 3.84,
-      "benchmark_pct": -2.22
+      "fund_pct": 6.95,
+      "benchmark_pct": 8.97
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "inception_date": "2026-05-15",
     "benchmark": "NIFTY 500 Total Return Index",
     "benchmark_short": "Nifty 500 TRI",
@@ -4921,11 +4947,11 @@
       "role": "Fund manager"
      }
     ],
-    "benchmark_risk_band": null
+    "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "qsif October 2026 factsheet",
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
     "tagline": "A focused business cycle strategy that takes a view on sectoral cycles rather than market direction: a maximum of four sectors, each held long or short in full",
     "buckets": [
      {
@@ -4936,28 +4962,25 @@
        "Arbitrage (hedged equity)"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
-      "note": ""
+      "note": "Largely a long bias; exposure towards healthcare, telecom, oil and gas and FMCG."
      },
      {
       "name": "All cap unhedged derivatives (Long)",
       "group": "0–35% of the fund",
       "match": [],
-      "text": "Extra long exposure taken through derivatives that are not hedging a holding.",
-      "note": "Average unhedged long exposure was about 72% in October."
+      "text": "Extra long exposure taken through derivatives that are not hedging a holding."
      },
      {
       "name": "All cap unhedged derivatives (Short)",
       "group": "0–25% of the fund",
       "match": [],
-      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall.",
-      "note": "Average short exposure was about 0% in October."
+      "text": "Short positions taken through derivatives, used to manage market beta and to gain from stocks expected to fall."
      },
      {
       "name": "Hedging",
       "group": "0–100% of the fund",
       "match": [],
-      "text": "Derivatives used only to hedge positions the fund holds.",
-      "note": ""
+      "text": "Derivatives used only to hedge positions the fund holds."
      },
      {
       "name": "Margins (Cash, T-bills, G-secs)",
@@ -4965,8 +4988,7 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Cash, T-bills and government securities kept as margin.",
-      "note": ""
+      "text": "Cash, T-bills and government securities kept as margin."
      }
     ]
    },
@@ -4974,22 +4996,31 @@
     "items": [
      [
       "Average unhedged long exposure",
-      72,
+      75,
       "eq"
      ]
     ],
-    "net": 72,
-    "note": "October average from the AMC factsheet: equity deployed about 90% (long plus short), beta 0.84. Month-end positions follow when the full portfolio is published."
+    "net": 75,
+    "note": "November average from the AMC factsheet: equity deployed about 81% (long plus short), beta 0.56. Month-end positions follow when the full portfolio is published."
    },
    "unhedged_pending": true,
    "unhedged_factsheet": {
-    "as_on": "2026-10-31",
-    "long_pct": 72,
+    "as_on": "2026-11-30",
+    "long_pct": 75,
     "short_pct": 0,
-    "net_pct": 72,
-    "deployment_pct": 90,
-    "beta": 0.84,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The October factsheet gives the average: unhedged long about 72%, short about 0%, net about 72% of the fund, portfolio beta 0.84."
+    "net_pct": 75,
+    "deployment_pct": 81,
+    "beta": 0.56,
+    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 75%, short about 0%, net about 75% of the fund, portfolio beta 0.56."
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
+    "points": [
+     "Markets are cyclical and sectors lead at different times; the fund goes long on sectors expected to outperform and short on those expected to draw down.",
+     "During the month a long bias was largely maintained, with exposure to healthcare, telecom, oil and gas and FMCG.",
+     "Average equity deployment about 81%, unhedged long about 75%, short about 0%, net about 75%; month-end beta 0.56. Some positions were hedged, which lowers the unhedged long figure."
+    ]
    }
   },
   "SIF-138": {
