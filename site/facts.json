@@ -7860,8 +7860,16 @@
      29.31
     ],
     [
+     "Long futures (exposure)",
+     16.58
+    ],
+    [
      "Margin locked",
      4.1
+    ],
+    [
+     "Short futures (exposure)",
+     1.58
     ]
    ],
    "sectors": [
@@ -7988,6 +7996,16 @@
       ],
       "text": "Cash set aside with the exchange as margin for the futures positions. It stays locked while the positions are open.",
       "note": "About 4.1% of the fund at 30 Nov 2026."
+     },
+     {
+      "name": "Futures positions",
+      "group": "Derivatives",
+      "match": [
+       "Long futures (exposure)",
+       "Short futures (exposure)"
+      ],
+      "text": "Futures bought or sold without paying the full value in cash. The fund puts up only margin, so these add market exposure on top of the 100% of money.",
+      "note": "30 Nov 2026: long futures 16.58%, short futures on stocks not held 1.58%."
      }
     ]
    },
@@ -8000,7 +8018,7 @@
      "Apex revised the risk band from 3 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity is listed stocks (66.59). Margin locked is the margin held against futures (4.10, inside the T-bills and TREPS line). Fixed income is T-bills and TREPS less that margin, net of payables (29.31). Futures sit on top as exposure. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. The first three money lines (Equity 66.59, Fixed income 29.31, Margin locked 4.10) add to 100% of the fund. Long futures (16.58) and short futures on stocks not held (1.58) use only margin, not cash, so they are exposure on top of the 100%. Arbitrage (stocks hedged by a future) is about 0.01%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
    "exposure": {
     "items": [
      [
@@ -8024,8 +8042,8 @@
       "hd"
      ]
     ],
-    "net": null,
-    "note": "Computed from Apex's 30 Nov 2026 portfolio workbook as % of the fund. Futures use only margin, not cash: 17 long futures 16.58%, two short futures (Bharat Forge, KPIT) 1.58% on stocks the fund does not hold, so they are naked shorts, not arbitrage. Shown separately, with no net figure."
+    "net": 81.58,
+    "note": "Computed from Apex's 30 Nov 2026 portfolio workbook as % of the fund. Futures use only margin, not cash: 17 long futures 16.58%, two short futures (Bharat Forge, KPIT) 1.58% on stocks the fund does not hold, so they are naked shorts, not arbitrage. Net equity exposure = equity held + long futures - naked shorts - hedges."
    }
   },
   "SIF-154": {
@@ -9922,6 +9940,8 @@
   "Net equity (incl. long futures)": "The fund's equity exposure after hedges, counting long index and stock futures as equity.",
   "Derivatives and other strategies": "Covered calls and other option-income strategies that sit on top of the equity portfolio, as the AMC reports them.",
   "Cash future arbitrage": "Buying shares and selling their futures to lock in the price gap, a low-risk return that does not depend on market direction.",
-  "Margin locked": "Cash kept aside as margin for futures positions. It earns interest but cannot be used while the positions are open."
+  "Margin locked": "Cash kept aside as margin for futures positions. It earns interest but cannot be used while the positions are open.",
+  "Long futures (exposure)": "Futures the fund has bought. They use only margin, not cash, so this is market exposure on top of the 100% of money.",
+  "Short futures (exposure)": "Futures the fund has sold on stocks it does not hold. These are bets on a fall, not hedges. They use only margin, so this is exposure on top of the 100% of money."
  }
 }
