@@ -225,7 +225,7 @@
     ],
     [
      "Short derivatives (exposure)",
-     4.97
+     2.03
     ],
     [
      "Long derivatives (exposure)",
@@ -270,7 +270,7 @@
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "top_equity_basis": "unhedged",
    "factcheck": "2026-10-14: written options netted with futures and holdings at notional; top holdings and derivative tile unhedged only",
-   "split_source": "Altiva monthly portfolio workbook, 30 Nov 2026, split by the stock-by-stock method. Stocks 42.36%: Arbitrage 3.78% (shares with a short future on the same stock), Covered calls 33.85% (shares with calls written on them, capped at the holding), Special situations 4.73% (the rest). Altiva's November factsheet prints Arbitrage and covered calls about 39% and Special situations about 4%; the workbook gives 37.63% and 4.73%, so the two agree within about 1.4 points. REITs 2.19%, InvITs 2.18%. Margin locked 5.14% is the margin held on the futures (taken out of Fixed income); Fixed income 48.13% is debt, T-bills, TREPS and accrued interest less margin, payables and the derivatives' mark to market. These seven lines add to 100%. The factsheet's separate \"Other derivative strategies 6%\" (option income strategies such as written puts) is not shown as a line because the workbook cannot prove it. Long and short derivative lines are exposure on top of the 100%. Top holdings and sector split are still as on 31 Oct 2026.",
+   "split_source": "Altiva portfolio workbook, 30 Nov 2026, split stock by stock. Calls written above the shares held are not shown, as the workbook gives no option quantities.",
    "scheme_details": {
     "as_on": "2026-11-30",
     "source": "Altiva Hybrid Long-Short Fund November 2026 fund note",
@@ -488,13 +488,13 @@
       "lg"
      ],
      [
-      "Short derivatives not matched to shares held",
-      -4.97,
+      "Short Nifty index future (hedge)",
+      -2.03,
       "sh"
      ]
     ],
-    "net": 0.54,
-    "note": "From the Altiva 30 Nov 2026 workbook. Stocks held are 42.36% of the fund. Of that, 3.78% is hedged by a short future on the same stock (arbitrage) and 33.85% has calls written on it (covered calls); the rest, 4.73%, is open (special situations). Short derivatives of 4.97% are calls written above the shares held (2.94%) and short futures beyond the holding, including a Nifty index future used as a hedge (2.03%). Written puts are not counted here."
+    "net": 3.48,
+    "note": "From the Altiva 30 Nov 2026 workbook. Stocks held are 42.36% of the fund. Of that, 3.78% is hedged by a short future on the same stock (arbitrage) and 33.85% has calls written on it (covered calls); the rest, 4.73%, is open (special situations). The only short derivative beyond the shares held that the workbook proves is a Nifty index future of 2.03%, used as a hedge. Calls written beyond the shares held are not counted, because the workbook does not give the option quantities. Written puts are not counted either."
    },
    "strategy_overview": {
     "as_on": "2026-10-31",
@@ -548,7 +548,7 @@
        "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 0.77%, short 3.02% of the fund."
+      "note": "As on 2026-11-30: long 0.77%, short 2.03% of the fund."
      }
     ]
    },
@@ -769,7 +769,8 @@
      "New additions highlighted: MCX, Elecon Engineering, Tonbo Imaging and Karur Vysya Bank.",
      "About 99% invested (small caps 71%, mid 23%, large 6%); no short positions."
     ]
-   }
+   },
+   "split_source": ""
   },
   "SIF-136": {
    "allocation": [
@@ -980,7 +981,7 @@
    "as_of": "2026-10-31",
    "source": "Mirae Asset Mutual Fund monthly portfolio disclosure",
    "source_url": "https://platinumsif.miraeassetmf.co.in/forms-downloads/regulatory/portfolio",
-   "split_source": "Rebuilt 9 Dec 2026 from the Mirae 31 Oct 2026 portfolio workbook (the latest out; November is not published yet). Arbitrage 30.64% is stock held and hedged by short futures. Equity 37.53% is the remaining stock; call options are written on part of it, but the workbook gives only contract counts, so the covered share cannot be proved and it stays in Equity. Margin locked 8.48% is the margin maintained on the futures (3,385 lakh on 39,907 lakh), taken out of Fixed income. Long derivatives 4.00% are long Bank Nifty, Nifty, Eternal and Hindalco futures, on top of the 100% of money.",
+   "split_source": "Mirae portfolio workbook, 31 Oct 2026. Calls written on part of the equity are not split out, as only contract counts are given.",
    "strategy_overview": {
     "as_on": "2026-09-30",
     "source": "Platinum SIF factsheet, September 2026 data (fund manager commentary)",
@@ -1511,7 +1512,7 @@
     ]
    },
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026"
    },
@@ -1731,7 +1732,7 @@
     ]
    },
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026"
    },
@@ -1922,7 +1923,8 @@
       "note": ""
      }
     ]
-   }
+   },
+   "split_source": ""
   },
   "SIF-29": {
    "allocation": [
@@ -2151,7 +2153,7 @@
    "unhedged_count": 16,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
    "factsheet_only": true,
-   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Stocks 58.31% of the fund: 4.27% has calls written on the full holding (Covered calls) and the rest is Equity. Fixed income is government securities 5.24%, NCDs 19.18%, T-bill 4.36%, repo 10.59% and net current assets 2.32%, less margin. Margin locked 2.01% is the margin maintained on the stock futures (1,145 lakh on 56,876 lakh). Long derivatives 4.82% are long stock futures (Cummins, HCL Tech, Adani Power, Sagility, Page, Siemens Energy). Short derivatives 6.41% are short futures on DLF, Hyundai, Tech Mahindra, Muthoot, Polycab and the Nifty Midcap Select index. Long and short derivative lines are exposure on top of the 100% of money. The earlier 3.05% REITs and Arbitrage are no longer held in the 30 Nov workbook.",
+   "split_source": "Tata portfolio workbook, 30 Nov 2026. Derivative lines are exposure on top of the 100%.",
    "unhedged_pending": true,
    "stale_sections": {
     "unhedged": "30 Sep 2026",
@@ -2478,7 +2480,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Stored 31 Oct 2026 data. Equity 70.69, Arbitrage 5.91 and Fixed income 23.40 add to 100% (the AMC printed Fixed income 24.61 and a net futures line of -1.2; the net line is not money, so it is taken out). Long derivatives 6.62 and Short derivatives 5.88 are exposure on top of the 100% (index and stock futures and options). To be rebuilt from the workbook when the November file is read.",
+   "split_source": "Stored 31 Oct 2026 data. Equity 70.69, Arbitrage 5.91 and Fixed income 23.40 add to 100% (the AMC printed Fixed income 24.61 and a net futures line of -1.2; the net line is not money, so it is taken out).",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2722,7 +2724,7 @@
      15.58
     ],
     [
-     "Silver",
+     "Commodities",
      3.23
     ],
     [
@@ -2730,20 +2732,12 @@
      0.01
     ],
     [
-     "Gold derivatives (exposure)",
-     5.14
+     "Commodity derivatives (exposure)",
+     6.94
     ],
     [
      "Commodity arbitrage (exposure)",
      3.24
-    ],
-    [
-     "Silver derivatives (exposure)",
-     1.42
-    ],
-    [
-     "Other commodity derivatives (exposure)",
-     0.38
     ]
    ],
    "sector_note": "Share of the fund held in stocks (35.0%), before futures and options hedges",
@@ -2778,7 +2772,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Stored data (split as on 30 Sep 2026, positions 31 Oct 2026). Money lines add to 100%: Fixed income 45.07 (the AMC printed 45.31 including a 3.23 silver holding), Silver 3.23 (silver held, hedged by a short silver future of 3.24), Arbitrage 15.58, REITs 20.29, InvITs 15.82, Equity 0.01. The net futures line of 3 is not money, so it is taken out. Exposure on top: Commodity arbitrage 3.24 (short silver mini against silver held), Gold 5.14, Silver 1.42 and natural gas 0.38 futures. The short Adani Energy future (0.71) is a hedge on a stock held and sits inside Arbitrage. To be rebuilt from the workbook when the November file is read.",
+   "split_source": "Dyna portfolio workbook (split as on 30 Sep 2026, positions as on 31 Oct 2026). Commodities are silver held; Commodity arbitrage is metal hedged by opposite futures.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2883,11 +2877,9 @@
       "name": "Commodity positions",
       "group": "Commodities",
       "match": [
-       "Silver",
        "Commodity arbitrage (exposure)",
-       "Gold derivatives (exposure)",
-       "Silver derivatives (exposure)",
-       "Other commodity derivatives (exposure)"
+       "Commodities",
+       "Commodity derivatives (exposure)"
       ],
       "text": "Silver held plus gold, silver and natural gas futures. Futures need only margin, so they add exposure on top of the 100% of money; the short silver future offsets the silver held.",
       "note": "Stored data, 31 Oct 2026."
@@ -3121,7 +3113,7 @@
     ]
    },
    "factsheet_only": true,
-   "split_source": "Fund size, top positions and risk band as on 30 Oct 2026 (monthly factsheet; last business day of October). Asset split, sectors, holdings count and derivatives as on 30 Sep 2026, pending the full October portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size, top positions and risk band as on 30 Oct 2026 (monthly factsheet; last business day of October). Asset split, sectors, holdings count and derivatives as on 30 Sep 2026, pending the full October portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -3348,7 +3340,7 @@
    "unhedged_count": 15,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
    "factsheet_only": true,
-   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Stocks 83.51% of the fund: 5.90% has calls written on the full holding (Covered calls) and the rest is Equity. Fixed income is the 182-day T-bill 6.39%, repo 9.02% and net current assets 1.08%. Long derivatives 6.10% are long stock futures (ITC, Adani Power, GE Vernova T&D, Godrej Consumer, Amber, Page, part HDFC Bank). Short derivatives 5.96% are short futures on stocks not held (Interglobe, KEI, Max Healthcare) and on Bank Nifty and Nifty Midcap Select index. Long and short derivative lines are exposure on top of the 100% of money. The workbook gives no margin figure for this fund, so margin is still inside Fixed income.",
+   "split_source": "Tata portfolio workbook, 30 Nov 2026. No margin figure is published, so margin stays in Fixed income.",
    "unhedged_pending": true,
    "stale_sections": {
     "unhedged": "30 Sep 2026",
@@ -3577,7 +3569,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Stored 31 Oct 2026 data. Equity 94.01 and Fixed income 5.99 add to 100% (the AMC printed Fixed income 7.88 and a net futures line of -1.89; the net line is not money, so it is taken out and the short futures shown as exposure). Short derivatives (exposure) 1.89 is the short future on L&T Finance. To be rebuilt from the workbook when the November file is read.",
+   "split_source": "Stored 31 Oct 2026 data. Equity 94.01 and Fixed income 5.99 add to 100% (the AMC printed Fixed income 7.88 and a net futures line of -1.89; the net line is not money, so it is taken out and the short futures shown as exposure).",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -3827,7 +3819,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4158,7 +4150,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9 (shown here as Fixed income, excluding TREPS), InvITs 5.9, Covered calls 3.4. The chart adds to 96.2%; Cash and others 3.8 is the balance, which the AMC does not print (mainly TREPS) and is to be checked against the workbook. Positions, sectors and derivatives are as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9 (shown here as Fixed income, excluding TREPS), InvITs 5.9, Covered calls 3.4.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4528,7 +4520,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4791,8 +4783,8 @@
      25.95
     ],
     [
-     "Silver",
-     9.36
+     "Commodities",
+     11.05
     ],
     [
      "Fixed income",
@@ -4801,10 +4793,6 @@
     [
      "Covered calls",
      3.4
-    ],
-    [
-     "Gold",
-     1.69
     ],
     [
      "Long derivatives (exposure)",
@@ -4846,7 +4834,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 51.5, Covered calls 3.4, Debt 8.1 (shown here as Fixed income) and ETCDs 11.05. ETCDs are gold and silver positions taken through commodity derivatives, which behave like holding silver and gold, so they are shown as Silver and Gold: Silver 9.36 is the AMC's Silver ETCD position in its top 10 and Gold 1.69 is the rest of the 11.05. The chart adds to 74.05%; Cash and others 25.95 is the balance, which the AMC does not print (it includes TREPS, margin and other items) and is to be checked against the workbook. Positions, sectors and derivatives are as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures). Commodities 11.05% are gold and silver taken through commodity derivatives.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -4969,8 +4957,7 @@
       "name": "Commodities Long / arbitrage",
       "group": "0–30% of the fund",
       "match": [
-       "Silver",
-       "Gold"
+       "Commodities"
       ],
       "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%.",
       "note": "Exposure to gold and silver derivatives about 11% of the fund."
@@ -5199,7 +5186,7 @@
    "source": "quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
    "stale_sections": {
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
@@ -5555,7 +5542,7 @@
    "as_of": "2026-10-31",
    "source": "Jio BlackRock Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.jioblackrockamc.com/prismsif/statutory-disclosure/disclosures/monthly-portfolio-disclosure",
-   "split_source": "Prism SIF factsheet, 31 Oct 2026 (fund commentary allocation: collar strategies 24.9%, merger arbitrage 8.7%, REITs 5.8%, InvITs 5.3%, fixed income 43.6%). The AMC's buckets add to 88.3%; the other 11.7% is TREPS 9.54%, derivative margin 0.49% and net receivables 1.18%, which earn interest or settle trades and are shown in Fixed income (nothing netted). Portfolio check: NCDs 25.53 + commercial paper 7.24 + T-bills 10.47 + TREPS 9.54 + margin and receivables 1.67 = 54.45%; the 0.85% difference to 55.3% is the AMC's rounding of its collar bucket (24.9% against 25.8% of stock net of options in the portfolio file)",
+   "split_source": "Prism SIF factsheet, 31 Oct 2026 (fund commentary allocation: collar strategies 24.9%, merger arbitrage 8.7%, REITs 5.8%, InvITs 5.3%, fixed income 43.6%).",
    "exposure": {
     "items": [
      [
@@ -5897,7 +5884,7 @@
      }
     ]
    },
-   "split_source": "Rebuilt 9 Dec 2026 from the ITI 31 Oct 2026 portfolio workbook (the latest out). Equity 86.19% of the fund; Fixed income is the 91-day T-bill 4.41% plus net receivables 9.40%, less margin. Margin locked 0.51% is the margin maintained on the two long futures (L&T and Eternal: 114 lakh on 22,470 lakh), taken out of Fixed income. Long derivatives 2.50% are those two futures, on top of the 100% of money."
+   "split_source": "ITI portfolio workbook, 31 Oct 2026. Derivative lines are exposure on top of the 100%."
   },
   "SIF-13": {
    "allocation": [
@@ -6096,7 +6083,7 @@
    "as_of": "2026-11-30",
    "source": "SBI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.sbimf.com/magnumsif-portfolios",
-   "split_source": "Magnum Hybrid invests mainly in covered calls, arbitrage and debt (SBI factsheet objective), so the hedged-equity bucket is shown as Arbitrage and covered calls. It covers stock hedged by futures (5.19% of net assets) and calls written (about 57%). Equity (unhedged) is the unhedged equity part. Portfolio workbook, 30 Nov 2026 Rebuilt 9 Dec 2026: SBI hedged equity of 61.45% is split into Arbitrage 5.19% (SBI's own hedged-through-futures figure) and Covered calls 56.26% (the rest, hedged by written calls; SBI shows call exposure of 57.37% of net assets). Margin locked 1.27% is the margin on the short futures (5,140 lakh on 404,837 lakh), taken out of Fixed income. Bought puts are only 0.77%.",
+   "split_source": "SBI portfolio workbook, 30 Nov 2026. Hedged equity is split into Arbitrage (hedged by futures, 5.19%) and Covered calls (the rest, hedged by written calls).",
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The futures the fund holds are hedges against matching holdings (arbitrage), not directional bets.",
    "unhedged_zero_since": "2026-09-30",
    "strategy_overview": {
@@ -6462,7 +6449,7 @@
      }
     ]
    },
-   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it). Margin locked 2.07% is the margin maintained on the long futures in the SBI 30 Nov 2026 workbook (3,859 lakh on 186,859 lakh). SBI holds it inside its cash and TREPS balance, so it is taken out of Fixed income."
+   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it). Margin locked 2.07% is the margin maintained on the long futures in the SBI 30 Nov 2026 workbook (3,859 lakh on 186,859 lakh)."
   },
   "SIF-34": {
    "allocation": [
@@ -6629,7 +6616,7 @@
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
    "unhedged_zero_since": "2026-09-30",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (81.37% gross, before options). Fixed income is T-bills 9.17% plus short-term debt and net current assets 9.46%. Written calls (-11.75%) and bought puts (+2.59%) are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 11.42% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 81.37% Margin locked 3.36% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (81.37% gross, before options). Fixed income is T-bills 9.17% plus short-term debt and net current assets 9.46%.",
    "exposure": {
     "items": [
      [
@@ -6934,7 +6921,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (67.70% gross). Fixed income is debt holdings 29.91% (bonds, G-secs, T-bills, certificates of deposit, cash and TREPS) plus net current assets 2.39%. Futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 5.41% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 67.7%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); Margin locked 2.04% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (67.70% gross). Fixed income is debt holdings 29.91% (bonds, G-secs, T-bills, certificates of deposit, cash and TREPS) plus net current assets 2.39%.",
    "exposure": {
     "items": [
      [
@@ -7297,8 +7284,8 @@
      2.99
     ],
     [
-     "Gold derivatives (exposure)",
-     2.69
+     "Commodity derivatives (exposure)",
+     2.95
     ],
     [
      "Short derivatives (exposure)",
@@ -7307,10 +7294,6 @@
     [
      "Long derivatives (exposure)",
      0.49
-    ],
-    [
-     "Silver derivatives (exposure)",
-     0.26
     ]
    ],
    "sector_note": "Share of the fund held in stocks (46.0%), before futures and options hedges",
@@ -7363,7 +7346,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it: equity 45.99%, debt 50.54% (T-bills 11.10%, G-secs 6.98%, corporate bonds 11.99%, certificates 0.80%, cash, TREPS and term deposits 17.93%, net current assets and other debt), InvITs 3.47%. Futures, options and gold and silver futures are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 31.67% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 45.99%. Exposure on top of the 100% (31 Oct 2026 positions): Commodity arbitrage 2.99 (gold mini long 2.99 against gold mini short 3.02), Gold derivatives 2.69, Silver derivatives 0.26, Long derivatives 0.49 (ICICI Bank, HDFC Life futures), Short derivatives 0.88 (Bharti Airtel call written, not covered). Margin is not yet separated from Fixed income. Margin locked 3.92% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it. Futures, options and gold and silver futures are shown as exposure, not in the split.",
    "exposure": {
     "items": [
      [
@@ -7513,10 +7496,9 @@
       "group": "Derivatives",
       "match": [
        "Commodity arbitrage (exposure)",
-       "Gold derivatives (exposure)",
-       "Silver derivatives (exposure)",
        "Long derivatives (exposure)",
-       "Short derivatives (exposure)"
+       "Short derivatives (exposure)",
+       "Commodity derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
       "note": "31 Oct 2026."
@@ -7700,7 +7682,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (85.34% gross). Fixed income is T-bills 2.19% plus short-term debt and net current assets 12.46%. Stock futures and options are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 12.32% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 85.34%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); Margin locked 7.69% is the \"Cash Margin - Derivatives\" line the AMC prints in the October 2026 workbook; it is taken out of Fixed income (the AMC's printed debt line includes it).",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (85.34% gross). Fixed income is T-bills 2.19% plus short-term debt and net current assets 12.46%.",
    "exposure": {
     "items": [
      [
@@ -8019,7 +8001,7 @@
    "name": "Apex Hybrid Long-Short Fund",
    "source": "Aditya Birla Sun Life Mutual Fund monthly portfolio disclosure",
    "source_url": "https://apexsif.adityabirlacapital.com/download-resource?tab=portfolio",
-   "split_source": "Apex December 2026 fund pack (AMC's own figures) and the 30 Nov 2026 workbook, reconciled line by line. Equity is 47.21% in all (the AMC's equity line): stocks 43.70% plus the Nippon India Nifty BeES ETF 3.51%. Arbitrage 11.25% is the stock hedged with short futures (workbook: 11.27% of assets hedged through futures). Covered calls 28.55% is the stock under written call options (the AMC does not print this total, so it is the holding weight of every stock with a call written, less the part already hedged by futures; 78 names). Special situations 7.40% is the rest: stocks with no hedge (18 names, 3.89%, including QIP and block-trade positions) and the Nifty ETF (3.51%); the AMC states net equity of 7.50%. Fixed income 51.66% is everything that earns interest: debt 26.70%, TREPS, RBI T-bills and the liquid fund units, net of small payables and margin. REITs and InvITs are shown apart. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Apex December 2026 fund pack (AMC's own figures) and the 30 Nov 2026 workbook, reconciled line by line. Equity is 47.21% in all (the AMC's equity line): stocks 43.70% plus the Nippon India Nifty BeES ETF 3.51%.",
    "exposure": {
     "items": [
      [
@@ -8463,7 +8445,7 @@
      "Apex revised the risk band from 3 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. The first three money lines (Equity 66.59, Fixed income 29.31, Margin locked 4.10) add to 100% of the fund. Long derivatives (16.58, all futures) and short derivatives on stocks not held (1.58, futures) use only margin, not cash, so they are exposure on top of the 100%. Arbitrage (stocks hedged by a future) is about 0.01%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. The first three money lines (Equity 66.59, Fixed income 29.31, Margin locked 4.10) add to 100% of the fund.",
    "exposure": {
     "items": [
      [
@@ -8753,7 +8735,7 @@
      "Apex revised the risk band from 2 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity 77.93, Fixed income 21.20 (T-bills and TREPS less margin, plus net receivable) and Margin locked 0.87 add to 100%. Long derivatives (5.70: futures 4.24 and a long Nifty call option 1.46 at premium) are exposure on top of the 100%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity 77.93, Fixed income 21.20 (T-bills and TREPS less margin, plus net receivable) and Margin locked 0.87 add to 100%.",
    "exposure": {
     "items": [
      [
@@ -8983,7 +8965,7 @@
      }
     ]
    },
-   "split_source": "Rebuilt 9 Dec 2026 from the Arudha 15 Oct 2026 fortnightly portfolio (the latest out). Arbitrage 37.75% is stock held and fully hedged by short futures. Margin locked 9.49% is the margin maintained on those futures (1,711 lakh on 18,021 lakh), taken out of Fixed income, which holds NCDs, certificates of deposit, T-bills and TREPS. The fund holds no unhedged derivatives."
+   "split_source": "Arudha fortnightly portfolio, 15 Oct 2026. The fund holds no unhedged derivatives."
   },
   "SIF-62": {
    "allocation": [
@@ -9321,7 +9303,7 @@
      3.76
     ]
    ],
-   "split_source": "Kotak Infinity SIF factsheet as on 31 Oct 2026 (AMC's own classification, as printed). Fixed income is the AMC's Debt Instruments (debt, money market, PSU bonds and debt fund units). Cash and others is triparty repo and net current assets less the short futures of the covered-call and relative value books. Special situations is directional equity (IPO, OFS, QIP and block trades). Other derivative strategies is relative value trades. Holdings count, sectors and unhedged card follow the portfolio workbook (latest: Sep 2026). Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Kotak Infinity SIF factsheet as on 31 Oct 2026 (AMC's own classification, as printed). Fixed income is the AMC's Debt Instruments (debt, money market, PSU bonds and debt fund units).",
    "top_equity": [
     [
      "Persistent Systems Limited",
@@ -9899,7 +9881,7 @@
     ],
     "benchmark_risk_band": 3
    },
-   "split_source": "Altiva monthly portfolio workbook, 30 Nov 2026, proven against the November fund note. Stocks held 86.59%: of which 8.96% carry written calls (covered calls; the fund note says about 9%) and 77.63% are plain long equity (the note's net equity 90.5% less 12.96% index futures = 77.5%). Fixed income 11.79% = T-bills 4.20% and TREPS 11.45% less net payables 2.24% and less margin 1.62%. Margin locked 1.62% is the margin held on the futures. These four lines add to 100%. Long derivatives (exposure) 12.96% = Nifty, Bank Nifty and Midcap Nifty index futures 12.71% plus Premier Energies and Coforge futures 0.25%; they use only margin and sit on top of the 100%. Sector split and holdings count are still as on 31 Oct 2026.",
+   "split_source": "Altiva monthly portfolio workbook, 30 Nov 2026, proven against the November fund note.",
    "strategy_overview": {
     "as_on": "2026-10-31",
     "source": "Altiva Equity Long-Short Fund October 2026 fund note",
@@ -10336,7 +10318,7 @@
    "as_of": "2026-10-31",
    "source": "Mahindra Manulife Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.mahindramanulife.com/msif/downloads",
-   "split_source": "Mahindra Manulife monthly portfolio as on 31 Oct 2026. Fixed income includes cash and units of Mahindra Manulife Liquid Fund (8.85%), net of the short futures value. Fund allotted 22 Oct 2026, so this is its first, part-month portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Mahindra Manulife monthly portfolio as on 31 Oct 2026. Fixed income includes cash and units of Mahindra Manulife Liquid Fund (8.85%), net of the short futures value. Fund allotted 22 Oct 2026, so this is its first, part-month portfolio.",
    "unhedged_note": "Short futures on stocks the fund does not hold, as % of net assets. Mahindra Manulife itself lists all four as non-hedging positions (total -0.83% of net assets). The fund uses no options.",
    "unhedged_source": "MSIF portfolio workbook, October 2026",
    "scheme_details": {
@@ -10386,7 +10368,7 @@
      2.53
     ]
    ],
-   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Arbitrage 9.55% is stock held and hedged by short futures (Bajaj Finance, Vodafone Idea, Nippon Life, Reliance, part of SBI). Covered calls 27.18% is the rest of the stock, with calls written on the full holding. Commodity arbitrage 12.47% is silver (8.04%) and gold (4.43%) held and hedged by short gold and silver futures of 12.77%. Margin locked 2.53% is the margin on the stock futures (1,279 lakh on 50,561 lakh), taken out of Fixed income, which also holds the Tata money market fund units (15.31%) and repo (19.63%). A tiny Nifty put bought and call written (3,000 units) are premium-only and not shown. Long and short derivative lines would be exposure on top of the 100%; there are none beyond the hedges.",
+   "split_source": "Tata portfolio workbook, 30 Nov 2026. Commodity arbitrage is gold and silver held and hedged by opposite futures.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
@@ -10539,6 +10521,8 @@
   "Commodity arbitrage (exposure)": "A long and a short in the same commodity, such as gold mini against gold, or a silver future against silver held. Price moves largely cancel and the fund aims to earn the gap. Shown as gross exposure on top of the 100% of money.",
   "Other commodity derivatives (exposure)": "Futures on other commodities, such as natural gas or crude oil, bought without paying the full value. Exposure on top of the 100% of money.",
   "Commodity arbitrage": "Gold or silver held by the fund and hedged by opposite short futures, so the fund keeps the small price gap rather than the price move.",
-  "Gold": "Gold held through exchange-traded gold products or gold commodity contracts."
+  "Gold": "Gold held through exchange-traded gold products or gold commodity contracts.",
+  "Commodities": "Gold or silver the fund holds (through exchange-traded funds or commodity contracts) to gain from the price move. If it is hedged by an opposite position, it is shown as Commodity arbitrage instead.",
+  "Commodity derivatives (exposure)": "Gold, silver, crude oil or other commodity futures and options held for the price move. They need only margin, so they add exposure on top of the 100% of money."
  }
 }
