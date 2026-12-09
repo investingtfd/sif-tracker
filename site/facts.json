@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:54:53.872Z",
+ "updated_at": "2026-12-09T13:55:23.310Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -3776,7 +3776,8 @@
      "Average long-short ratio of 40x against 36x in the prior month, in view of a decisive rally in Indian equities.",
      "Unhedged shorting was low and the covered call strategy was deployed.",
      "Portfolio is higher in large caps, then mid and small caps; overweight telecom and FMCG, underweight financial services; turned more constructive on large caps after months of underperformance.",
-     "Average equity deployment about 94%, unhedged long about 89%, short about 4%, net about 85%; month-end beta 0.71."
+     "Average equity deployment about 94%, unhedged long about 89%, short about 4%, net about 85%; month-end beta 0.71.",
+     "Market cap contribution (factsheet chart, % of NAV): large cap 75.86, mid cap 20.71, small cap 1.98."
     ]
    }
   },
@@ -4109,7 +4110,8 @@
      "Combines directional equity with fixed income and yield-generating assets to cushion equity volatility.",
      "Equity: overweight telecom, oil and gas and FMCG, underweight financial services.",
      "Average equity deployment about 65%, unhedged long about 62%, short about 2%, net about 60%; month-end beta 0.47. Shorts were low and a covered call strategy was deployed.",
-     "Debt: YTM 6.60%, modified duration 0.19 year, Macaulay duration 0.20 year, average maturity 0.22 year. Debt excluding TREPS is about 25% of the fund: 44% AAA, 31% sovereign, 25% AA+. InvITs about 6%."
+     "Debt: YTM 6.60%, modified duration 0.19 year, Macaulay duration 0.20 year, average maturity 0.22 year. Debt excluding TREPS is about 25% of the fund: 44% AAA, 31% sovereign, 25% AA+. InvITs about 6%.",
+     "Market cap contribution (factsheet chart, % of NAV): large cap 42.89, mid cap 7.29, small cap 15.23."
     ]
    }
   },
@@ -4422,7 +4424,8 @@
      "Short exposure during the month was very low, based on an expectation of a decisive rally in Indian equities.",
      "Focus stays on under-owned, under-researched and undervalued SMID stocks, with some IPO opportunities; month-end portfolio is skewed to mid caps, then small caps and large caps.",
      "Overweight telecom, FMCG and metals; underweight financial services; high active share versus the benchmark.",
-     "Average equity deployment about 96%, average unhedged long about 96%, short under 1%, net about 96%; month-end beta 0.6."
+     "Average equity deployment about 96%, average unhedged long about 96%, short under 1%, net about 96%; month-end beta 0.6.",
+     "Market cap contribution (factsheet chart, % of NAV): large cap 20.04, mid cap 49.11, small cap 26.86."
     ]
    }
   },
@@ -4736,7 +4739,8 @@
      "Designed to move across equity (growth), debt (relative stability) and commodities (inflation play); managed dynamically on high-frequency analytics.",
      "Equity: overweight telecom and FMCG, underweight financial services; large cap exposure is highest, followed by small cap and mid cap.",
      "Average equity deployment about 61%, unhedged long about 58%, short about 3%, net about 55%; month-end beta 0.33.",
-     "Exposure to gold and silver derivatives about 11% and debt about 8%."
+     "Exposure to gold and silver derivatives about 11% and debt about 8%.",
+     "Market cap contribution (factsheet chart, % of NAV): large cap 35.98, mid cap 5.92, small cap 12.97."
     ]
    }
   },
@@ -5043,7 +5047,9 @@
     "points": [
      "Markets are cyclical and sectors lead at different times; the fund goes long on sectors expected to outperform and short on those expected to draw down.",
      "During the month a long bias was largely maintained, with exposure to healthcare, telecom, oil and gas and FMCG.",
-     "Average equity deployment about 81%, unhedged long about 75%, short about 0%, net about 75%; month-end beta 0.56. Some positions were hedged, which lowers the unhedged long figure."
+     "Average equity deployment about 81%, unhedged long about 75%, short about 0%, net about 75%; month-end beta 0.56. Some positions were hedged, which lowers the unhedged long figure.",
+     "Market cap contribution (factsheet chart, % of NAV): large cap 49.26, mid cap 27.2, small cap 11.69.",
+     "Sector weights (factsheet chart, % of NAV against the benchmark index weight): Telecom 35 (index 4), Healthcare 21 (7), Metals 16 (4), Oil and gas 9 (7)."
     ]
    }
   },
