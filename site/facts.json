@@ -220,7 +220,7 @@
      4
     ],
     [
-     "Others",
+     "Cash and others",
      4
     ],
     [
@@ -926,7 +926,7 @@
    ],
    "split": [
     [
-     "Equity strategies",
+     "Equity",
      37.51
     ],
     [
@@ -934,7 +934,7 @@
      31.83
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      30.66
     ],
     [
@@ -983,7 +983,7 @@
       "name": "Collar strategy",
       "group": "Equity-linked strategies",
       "match": [
-       "Equity strategies"
+       "Equity"
       ],
       "text": "Stock held with options protection, aiming to keep participation in the upside while limiting the downside.",
       "note": "Averaged about 44% of the portfolio in September; about 36% at month-end."
@@ -992,7 +992,7 @@
       "name": "Arbitrage",
       "group": "Equity-linked strategies",
       "match": [
-       "Arbitrage (hedged equity)"
+       "Arbitrage"
       ],
       "text": "Arbitrage opportunities in the market.",
       "note": "Averaged about 20% in September; about 25% at month-end."
@@ -2066,11 +2066,11 @@
      44
     ],
     [
-     "Equity (unhedged)",
+     "Equity",
      41.12
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      11.89
     ],
     [
@@ -2214,7 +2214,7 @@
       "name": "Equity",
       "group": "Investment strategy",
       "match": [
-       "Equity (unhedged)"
+       "Equity"
       ],
       "text": "Equity and equity-related instruments, including REITs.",
       "note": "Cash equity including REITs was 57.5% of net assets at October month-end; net equity exposure 58.8%."
@@ -2232,7 +2232,7 @@
       "name": "Derivatives, long and short",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage (hedged equity)"
+       "Arbitrage"
       ],
       "text": "Long and short derivative positions in equity and debt.",
       "note": "Long derivatives 8.4% and short derivatives -7.1% of net assets; gross equity exposure 73.0%."
@@ -2396,20 +2396,24 @@
    ],
    "split": [
     [
-     "Equity (unhedged)",
+     "Equity",
      70.69
     ],
     [
-     "Fixed income",
-     24.61
-    ],
-    [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      5.91
     ],
     [
-     "Futures (net)",
-     -1.2
+     "Fixed income",
+     23.4
+    ],
+    [
+     "Long derivatives (exposure)",
+     6.62
+    ],
+    [
+     "Short derivatives (exposure)",
+     5.88
     ]
    ],
    "sector_note": "Share of the fund held in stocks (76.4%), before futures and options hedges",
@@ -2454,7 +2458,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Stored 31 Oct 2026 data. Equity 70.69, Arbitrage 5.91 and Fixed income 23.40 add to 100% (the AMC printed Fixed income 24.61 and a net futures line of -1.2; the net line is not money, so it is taken out). Long derivatives 6.62 and Short derivatives 5.88 are exposure on top of the 100% (index and stock futures and options). To be rebuilt from the workbook when the November file is read.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2511,7 +2515,7 @@
       "name": "Listed equity",
       "group": "Investment strategy",
       "match": [
-       "Equity (unhedged)"
+       "Equity"
       ],
       "text": "Investment in listed equity and equity-related instruments, using structural, cyclical and tactical opportunities.",
       "note": "Largest October additions: Kotak Mahindra Bank (+0.75 points) and Bharti Airtel (+0.50). Largest reductions: IIFL Finance (-0.85) and Jyoti CNC Automation (-0.63)."
@@ -2520,11 +2524,20 @@
       "name": "Hedging and shorting",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage (hedged equity)",
-       "Futures (net)"
+       "Arbitrage"
       ],
       "text": "Limited short exposure in equity through derivative instruments, and the option to hedge the equity book.",
       "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
+     },
+     {
+      "name": "Derivative positions",
+      "group": "Derivatives",
+      "match": [
+       "Long derivatives (exposure)",
+       "Short derivatives (exposure)"
+      ],
+      "text": "Futures and options bought or sold without paying the full value in cash. They add exposure on top of the 100% of money.",
+      "note": "31 Oct 2026: long 6.62%, short 5.88%."
      }
     ]
    }
@@ -2665,7 +2678,7 @@
    "split": [
     [
      "Fixed income",
-     45.31
+     45.07
     ],
     [
      "REITs",
@@ -2676,16 +2689,32 @@
      15.82
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      15.58
     ],
     [
-     "Futures (net)",
-     3
+     "Silver",
+     3.23
     ],
     [
-     "Equity (unhedged)",
+     "Equity",
      0.01
+    ],
+    [
+     "Commodity arbitrage (exposure)",
+     3.24
+    ],
+    [
+     "Gold derivatives (exposure)",
+     5.14
+    ],
+    [
+     "Silver derivatives (exposure)",
+     1.42
+    ],
+    [
+     "Other commodity derivatives (exposure)",
+     0.38
     ]
    ],
    "sector_note": "Share of the fund held in stocks (35.0%), before futures and options hedges",
@@ -2720,7 +2749,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Stored data (split as on 30 Sep 2026, positions 31 Oct 2026). Money lines add to 100%: Fixed income 45.07 (the AMC printed 45.31 including a 3.23 silver holding), Silver 3.23 (silver held, hedged by a short silver future of 3.24), Arbitrage 15.58, REITs 20.29, InvITs 15.82, Equity 0.01. The net futures line of 3 is not money, so it is taken out. Exposure on top: Commodity arbitrage 3.24 (short silver mini against silver held), Gold 5.14, Silver 1.42 and natural gas 0.38 futures. The short Adani Energy future (0.71) is a hedge on a stock held and sits inside Arbitrage. To be rebuilt from the workbook when the November file is read.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2815,19 +2844,24 @@
       "name": "Equity and derivative strategies",
       "group": "Asset classes",
       "match": [
-       "Arbitrage (hedged equity)",
-       "Futures (net)",
-       "Equity (unhedged)"
+       "Arbitrage",
+       "Equity"
       ],
       "text": "Equity, and equity and debt derivatives, including limited short exposure on permitted instruments.",
       "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
      },
      {
-      "name": "Commodity derivatives",
-      "group": "Asset classes",
-      "match": [],
-      "text": "Commodity derivatives, including limited short exposure.",
-      "note": "A silver futures position was reduced by 0.89 points in October."
+      "name": "Commodity positions",
+      "group": "Commodities",
+      "match": [
+       "Silver",
+       "Commodity arbitrage (exposure)",
+       "Gold derivatives (exposure)",
+       "Silver derivatives (exposure)",
+       "Other commodity derivatives (exposure)"
+      ],
+      "text": "Silver held plus gold, silver and natural gas futures. Futures need only margin, so they add exposure on top of the 100% of money; the short silver future offsets the silver held.",
+      "note": "Stored data, 31 Oct 2026."
      }
     ]
    }
@@ -3219,7 +3253,7 @@
    ],
    "split": [
     [
-     "Equity (unhedged)",
+     "Equity",
      77.86
     ],
     [
@@ -3227,7 +3261,7 @@
      15.41
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      6.84
     ],
     [
@@ -3324,7 +3358,7 @@
       "name": "Equity",
       "group": "Investment strategy",
       "match": [
-       "Equity (unhedged)"
+       "Equity"
       ],
       "text": "Listed equity and equity-related instruments.",
       "note": "Cash equity including REITs was 84.3% of net assets at October month-end; net equity exposure 88.1%."
@@ -3342,7 +3376,7 @@
       "name": "Derivatives, long and short",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage (hedged equity)"
+       "Arbitrage"
       ],
       "text": "Long and short equity derivatives.",
       "note": "Long derivatives 9.2% and short derivatives -5.4%; gross equity exposure 98.9%."
@@ -3477,11 +3511,11 @@
     ],
     [
      "Fixed income",
-     7.88
+     5.99
     ],
     [
-     "Futures (net)",
-     -1.89
+     "Short derivatives (exposure)",
+     1.89
     ]
    ],
    "unhedged": [
@@ -3505,7 +3539,7 @@
     "unhedged": "30 Sep 2026",
     "sectors": "30 Sep 2026"
    },
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio",
+   "split_source": "Stored 31 Oct 2026 data. Equity 94.01 and Fixed income 5.99 add to 100% (the AMC printed Fixed income 7.88 and a net futures line of -1.89; the net line is not money, so it is taken out and the short futures shown as exposure). Short derivatives (exposure) 1.89 is the short future on L&T Finance. To be rebuilt from the workbook when the November file is read.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -3560,11 +3594,18 @@
      {
       "name": "Hedging and shorting",
       "group": "Investment strategy",
-      "match": [
-       "Futures (net)"
-      ],
+      "match": [],
       "text": "Limited short exposure in equity through derivatives, on stocks other than large caps.",
       "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
+     },
+     {
+      "name": "Derivative positions",
+      "group": "Derivatives",
+      "match": [
+       "Short derivatives (exposure)"
+      ],
+      "text": "Futures sold without paying the full value in cash. They add short exposure on top of the 100% of money.",
+      "note": "31 Oct 2026: short futures 1.89%."
      }
     ]
    }
@@ -5055,7 +5096,7 @@
    "sectors": [],
    "split": [
     [
-     "Equity (unhedged)",
+     "Equity",
      47.84
     ],
     [
@@ -5063,7 +5104,7 @@
      29.72
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      22.44
     ],
     [
@@ -5173,8 +5214,8 @@
       "name": "All cap cash equity / equity arbitrage",
       "group": "65–100% of the fund",
       "match": [
-       "Equity (unhedged)",
-       "Arbitrage (hedged equity)"
+       "Equity",
+       "Arbitrage"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
       "note": "Largely a long bias; exposure towards healthcare, telecom, oil and gas and FMCG."
@@ -5963,7 +6004,7 @@
      27.9
     ],
     [
-     "Equity (unhedged)",
+     "Equity",
      6.17
     ],
     [
@@ -5996,7 +6037,7 @@
       "name": "Equity",
       "group": "Investment strategy",
       "match": [
-       "Equity (unhedged)"
+       "Equity"
       ],
       "text": "Equity shares, held predominantly alongside debt.",
       "note": "Equity shares were 66.98% of net assets at 30 Oct, before derivative hedges."
@@ -7150,12 +7191,24 @@
      3.47
     ],
     [
+     "Commodity arbitrage (exposure)",
+     2.99
+    ],
+    [
+     "Gold derivatives (exposure)",
+     2.69
+    ],
+    [
+     "Silver derivatives (exposure)",
+     0.26
+    ],
+    [
      "Long derivatives (exposure)",
-     6.42
+     0.49
     ],
     [
      "Short derivatives (exposure)",
-     3.91
+     0.88
     ]
    ],
    "sector_note": "Share of the fund held in stocks (46.0%), before futures and options hedges",
@@ -7208,7 +7261,7 @@
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
    "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it: equity 45.99%, debt 50.54% (T-bills 11.10%, G-secs 6.98%, corporate bonds 11.99%, certificates 0.80%, cash, TREPS and term deposits 17.93%, net current assets and other debt), InvITs 3.47%. Futures, options and gold and silver futures are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 31.67% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 45.99%. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it: equity 45.99%, debt 50.54% (T-bills 11.10%, G-secs 6.98%, corporate bonds 11.99%, certificates 0.80%, cash, TREPS and term deposits 17.93%, net current assets and other debt), InvITs 3.47%. Futures, options and gold and silver futures are shown as exposure, not in the split. Covered calls is the part of the equity held that has a call written against it: the AMC's covered-call table in the October workbook gives, for each stock, the share of the holding covered; that share times the stock's weight is summed (capped at 100% per stock) = 31.67% of net assets. Equity is the rest of the shares held. Nothing is netted: the AMC's equity shares line is 45.99%. Exposure on top of the 100% (31 Oct 2026 positions): Commodity arbitrage 2.99 (gold mini long 2.99 against gold mini short 3.02), Gold derivatives 2.69, Silver derivatives 0.26, Long derivatives 0.49 (ICICI Bank, HDFC Life futures), Short derivatives 0.88 (Bharti Airtel call written, not covered). Margin is not yet separated from Fixed income.",
    "exposure": {
     "items": [
      [
@@ -7356,11 +7409,14 @@
       "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
+       "Commodity arbitrage (exposure)",
+       "Gold derivatives (exposure)",
+       "Silver derivatives (exposure)",
        "Long derivatives (exposure)",
        "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 6.42%, short 3.91% of the fund."
+      "note": "31 Oct 2026."
      }
     ]
    },
@@ -8769,7 +8825,7 @@
      62.25
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      37.75
     ]
    ],
@@ -8802,8 +8858,8 @@
       "name": "Equity with derivative hedges",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage (hedged equity)",
-       "Equity (unhedged)"
+       "Arbitrage",
+       "Equity"
       ],
       "text": "Equity securities, with limited short exposure in equity and debt through derivatives.",
       "note": ""
@@ -9864,11 +9920,11 @@
    "sector_note": "Share of the fund held in stocks (73.1%), before futures hedges",
    "split": [
     [
-     "Equity (unhedged)",
+     "Equity",
      65.2
     ],
     [
-     "Arbitrage (hedged equity)",
+     "Arbitrage",
      8.2
     ],
     [
@@ -10144,7 +10200,7 @@
      25
     ],
     [
-     "Cash future arbitrage",
+     "Arbitrage",
      11.5
     ],
     [
@@ -10241,7 +10297,7 @@
       "name": "Cash-future arbitrage",
       "group": "Portfolio summary",
       "match": [
-       "Cash future arbitrage"
+       "Arbitrage"
       ],
       "text": "Shares bought in the cash market with the matching future sold.",
       "note": "11.5% of net assets. A small commodities arbitrage position (-0.3%) is also listed."
@@ -10288,6 +10344,11 @@
   "Short futures (exposure)": "Futures the fund has sold on stocks it does not hold. These are bets on a fall, not hedges. They use only margin, so this is exposure on top of the 100% of money.",
   "Long derivatives (exposure)": "Futures and options the fund has bought and is not using as a hedge. The fund pays only margin or a premium, not the full value, so this is market exposure on top of the 100% of money.",
   "Short derivatives (exposure)": "Futures the fund has sold that are not matched by shares it holds. These are bets on a fall, not hedges. Only margin is paid, so this is exposure on top of the 100% of money.",
-  "Long options (exposure)": "Options the fund has bought, such as a Nifty call. It pays a premium, not the full value, so this is market exposure on top of the 100% of money. Shown at premium value, so the real exposure is larger."
+  "Long options (exposure)": "Options the fund has bought, such as a Nifty call. It pays a premium, not the full value, so this is market exposure on top of the 100% of money. Shown at premium value, so the real exposure is larger.",
+  "Silver": "Silver the fund holds, usually through a silver ETF. Silver is neither equity nor debt, so it is shown on its own line.",
+  "Gold derivatives (exposure)": "Gold futures the fund has bought. It pays only margin, so this is gold exposure on top of the 100% of money.",
+  "Silver derivatives (exposure)": "Silver futures the fund has bought. It pays only margin, so this is silver exposure on top of the 100% of money.",
+  "Commodity arbitrage (exposure)": "A long and a short in the same commodity, such as gold mini against gold, or a silver future against silver held. Price moves largely cancel and the fund aims to earn the gap. Shown as gross exposure on top of the 100% of money.",
+  "Other commodity derivatives (exposure)": "Futures on other commodities, such as natural gas or crude oil, bought without paying the full value. Exposure on top of the 100% of money."
  }
 }
