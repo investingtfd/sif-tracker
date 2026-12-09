@@ -1,5 +1,31 @@
 # SIF Tracker daily run log
 
+## 2026-12-09 14:30 Lisbon time (live follow-up with Ashish, qsif factsheet)
+Result: 5 funds updated from the qsif December 2026 factsheet (data as on 30 Nov 2026), which Ashish emailed to himself because qsif.com would not open in the browser pane. facts.json committed and verified (37 funds, none lost, no risk_band went to null, no Mutual fund units line).
+
+**Updates found and made**
+- qsif Equity Ex-Top 100 SIF-25: factsheet, 30 Nov, Rs 1,425 cr (was 1,264); risk band 4 (benchmark 3)
+- qsif Active Asset Allocator SIF-93: factsheet, 30 Nov, Rs 1,296 cr (was 1,099); risk band 3 (benchmark 5)
+- qsif Equity Long-Short SIF-3: factsheet, 30 Nov, Rs 1,224 cr (was 1,098); risk band 3 (benchmark 3)
+- qsif Hybrid SIF-7: factsheet, 30 Nov, Rs 1,021 cr (was 843); risk band 3 (benchmark 2); YTM 6.60%, modified duration 0.19, rating mix AAA 44 / Sovereign 31 / AA+ 25
+- qsif Sector Rotation SIF-117: factsheet, 30 Nov, Rs 125 cr (was 72); risk band 3 (benchmark 3)
+Written for each: size, top holdings (equity and InvIT rows only), risk bands read from the gauge images, performance, scheme_details as_on and benchmark band, strategy_overview refreshed, commentary, average-exposure card, unhedged_factsheet, stale_sections (positions and sectors still 30 Sep 2026, the last qsif workbook).
+
+**Updates available but not made, or only partly made**
+- qsif November workbook (published every two months): not read, qsif.com would not open in the browser pane. The five funds stay factsheet_only. Will retry automatically next run.
+- qsif top_debt and top_shorts are still the earlier file's lists (the factsheet shows only a top-10 mix, not a debt or short list). monthly_returns not written (factsheet gives no monthly table).
+- iSIF SIF-34, 35, 124, 126: the 30 Nov workbook is out and a covered-call split was rebuilt (Equity 55.49 / Fixed income 25.50 / Covered calls 19.01 for SIF-34, and similar), but NOT committed: Ashish wants the workbook and the PDF factsheet loaded together so October stays in sync, and the November factsheet is not out (404 at the usual address). Will retry automatically next run.
+- Apex SIF-80: waiting for the November factsheet.
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | qsif.com would not open | qsif, 5 funds | browser pane refused the page twice; factsheet came by email | Needs Ashish: open qsif.com once in the browser pane, or email the November workbook; the next run reads it |
+| 2 | iSIF November factsheet not out | iSIF 4 funds | 404 at the usual address | Will retry automatically next run |
+
+Strategy-split check (Step 3g): not run. Key-details check (Step 3h): qsif done as above. Risk-band check (L20): qsif read from the factsheet gauges (5 of 5 funds, no band changed; benchmark bands newly recorded).
+Factsheet display check (Step 3i): SIF-3, 7, 25, 93, 117 each have unhedged_factsheet, exposure and stale_sections written; the live page was not opened to confirm.
+
 ## 2026-12-09 08:55 Lisbon time (partial sweep, see Result)
 Result: nothing changed in facts.json. Run-log entry only. This run did NOT complete the full sweep (L15/L35): it surveyed the AMC pages below and stopped before loading anything, because the loader splits would have undone the hand-reconciled splits (L15, L25, L34).
 Checklist: 7 of 40 funds on the 30 Nov target; full 6-part checklist (L32) not run this time.
@@ -2630,50 +2656,3 @@ No AMC was re-opened: every fund is already on the target month (30 Sep 2026) lo
 
 Industry AUM (AMFI): as on 30 Sep 2026
 Strategy-split check (Step 3g): not run today; no AMC could have a newer month yet, existing splits unchanged (SIF-13 already labelled Arbitrage and covered calls).
-
-## 2026-10-25 11:54 Lisbon time
-Result: nothing changed. facts.json was not touched (all 34 entries already on 30 Sep 2026; sweep found no fixes needed).
-
-**Updates found and made**
-- None
-
-**Updates available but not made, or only partly made**
-- Arthaya SIF-114: unionmf.com/arthayasif still would not open in the browser pane (tab never loaded), so no official workbook was read. Retried every run.
-- Titanium Active Asset Allocator SIF-169: new fund, first portfolio is for 31 Oct 2026; will be added in November.
-
-### Data completeness
-Up to date: 34 of 35 SIF funds (97%) have data as on 30 Sep 2026
-of which 33 from the full Excel portfolio and 1 from factsheet/third-party sources only (Arthaya SIF-114; full portfolio still to come)
-
-| Fund | AMC | Data as on | Why |
-|---|---|---|---|
-| Titanium Active Asset Allocator Long-Short Fund (SIF-169) | Tata | not in tracker yet | new fund, first portfolio not out yet (due for 31 Oct 2026) |
-
-### Fails and fixes
-| # | What failed | AMC / fund | Why, in plain words | Resolution (proposed) |
-|---|---|---|---|---|
-| 1 | Site would not open | Arthaya SIF-114 (Union MF) | unionmf.com/arthayasif fails to load in the browser pane (same as 19, 23, 24 Oct) | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads there, the next run reads it |
-
-### AMC by AMC
-| AMC | Funds | Data as on | Done | Page opened | Newest Excel found | Newest factsheet found | Action | Movement today |
-|---|---|---|---|---|---|---|---|---|
-| Altiva / Edelweiss | SIF-11, 122, 161 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| RedHex / HSBC | SIF-128 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| WSIF / Wealth Company | SIF-105, 111 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Titanium / Tata | SIF-102, 29 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Platinum / Mirae | SIF-136 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Sapphire / Franklin | SIF-96 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| DynaSIF / 360 ONE | SIF-55, 87, 143 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Summit / Invesco | SIF-150 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| qsif / quant | SIF-3, 7, 25, 93, 117 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Prism / Jio BlackRock | SIF-138 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Diviniti / ITI | SIF-21 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Magnum / SBI | SIF-13, 157 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| iSIF / ICICI Pru | SIF-34, 35, 124, 126 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Apex / Aditya Birla | SIF-80, 154, 156 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Arudha / Bandhan | SIF-40, 62 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Infinity / Kotak | SIF-146 | 30 Sep 2026 | 🟩 100% | not re-opened, already at target month | 30 Sep 2026 (loaded) | n/a | nothing new | none |
-| Arthaya / Union MF | SIF-114 | 30 Sep 2026 (third-party/factsheet figures) | 🟧 50% | blocked (navigation failed) | not read | not read | skipped: site would not open | none |
-
-Industry AUM (AMFI): as on 2026-09-30
-Strategy-split check (Step 3g): not run today, nothing loaded; AMCs still to check (RedHex, Arudha, Apex 154/156, Arthaya, Altiva 122/161) carry over.
