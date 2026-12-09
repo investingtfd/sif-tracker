@@ -930,15 +930,19 @@
    "split": [
     [
      "Equity",
-     37.51
-    ],
-    [
-     "Fixed income",
-     31.83
+     37.53
     ],
     [
      "Arbitrage",
-     30.66
+     30.64
+    ],
+    [
+     "Fixed income",
+     23.35
+    ],
+    [
+     "Margin locked",
+     8.48
     ],
     [
      "Long derivatives (exposure)",
@@ -976,7 +980,7 @@
    "as_of": "2026-10-31",
    "source": "Mirae Asset Mutual Fund monthly portfolio disclosure",
    "source_url": "https://platinumsif.miraeassetmf.co.in/forms-downloads/regulatory/portfolio",
-   "split_source": "Platinum SIF monthly portfolio as on 31 Oct 2026. Equity strategies is all equity not netted by futures (collar, special situations and other strategies); the AMC strategy split is not carried forward from an earlier month until the October factsheet is read. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Rebuilt 9 Dec 2026 from the Mirae 31 Oct 2026 portfolio workbook (the latest out; November is not published yet). Arbitrage 30.64% is stock held and hedged by short futures. Equity 37.53% is the remaining stock; call options are written on part of it, but the workbook gives only contract counts, so the covered share cannot be proved and it stays in Equity. Margin locked 8.48% is the margin maintained on the futures (3,385 lakh on 39,907 lakh), taken out of Fixed income. Long derivatives 4.00% are long Bank Nifty, Nifty, Eternal and Hindalco futures, on top of the 100% of money.",
    "strategy_overview": {
     "as_on": "2026-09-30",
     "source": "Platinum SIF factsheet, September 2026 data (fund manager commentary)",
@@ -1001,17 +1005,11 @@
       "note": "Averaged about 20% in September; about 25% at month-end."
      },
      {
-      "name": "Tactical trades and special situations",
-      "group": "Equity-linked strategies",
-      "match": [],
-      "text": "Tactical trades and special situations; the manager stays selective because spreads have compressed.",
-      "note": "Averaged about 6% in September; about 7% at month-end."
-     },
-     {
       "name": "Debt",
       "group": "Fixed income",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Government securities, treasury bills and high-quality corporate bonds for stability, liquidity and yield.",
       "note": "Averaged about 29% in September; about 30% at month-end. Yield 6.52%, modified duration 1.57 years."
@@ -1023,7 +1021,7 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 4.00%, short 0.00% of the fund."
+      "note": "Latest portfolio: long 4.00%, short 0.00% of the fund."
      }
     ]
    }
@@ -5760,7 +5758,11 @@
     ],
     [
      "Fixed income",
-     13.83
+     13.32
+    ],
+    [
+     "Margin locked",
+     0.51
     ],
     [
      "Long derivatives (exposure)",
@@ -5803,17 +5805,11 @@
       "note": "Net equity allocation 71.09% in September; no. of scrips 58."
      },
      {
-      "name": "Short strategy",
-      "group": "Investment strategy",
-      "match": [],
-      "text": "Limited short exposure in equity through derivative instruments.",
-      "note": ""
-     },
-     {
       "name": "Debt and cash",
       "group": "Investment strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt and cash equivalents.",
       "note": "Government securities 4.01%, TREPS and cash 24.90% in September."
@@ -5825,11 +5821,11 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 2.50%, short 0.00% of the fund."
+      "note": "Latest portfolio: long 2.50%, short 0.00% of the fund."
      }
     ]
    },
-   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund."
+   "split_source": "Rebuilt 9 Dec 2026 from the ITI 31 Oct 2026 portfolio workbook (the latest out). Equity 86.19% of the fund; Fixed income is the 91-day T-bill 4.41% plus net receivables 9.40%, less margin. Margin locked 0.51% is the margin maintained on the two long futures (L&T and Eternal: 114 lakh on 22,470 lakh), taken out of Fixed income. Long derivatives 2.50% are those two futures, on top of the 100% of money."
   },
   "SIF-13": {
    "allocation": [
@@ -8867,11 +8863,15 @@
    "split": [
     [
      "Fixed income",
-     62.25
+     52.76
     ],
     [
      "Arbitrage",
      37.75
+    ],
+    [
+     "Margin locked",
+     9.49
     ]
    ],
    "unhedged": [],
@@ -8894,7 +8894,8 @@
       "name": "Debt",
       "group": "Investment strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt securities.",
       "note": ""
@@ -8903,15 +8904,14 @@
       "name": "Equity with derivative hedges",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage",
-       "Equity"
+       "Arbitrage"
       ],
       "text": "Equity securities, with limited short exposure in equity and debt through derivatives.",
       "note": ""
      }
     ]
    },
-   "split_source": "Fortnightly portfolio statement as on 15 Oct 2026; the monthly 31 Oct 2026 file is not out yet"
+   "split_source": "Rebuilt 9 Dec 2026 from the Arudha 15 Oct 2026 fortnightly portfolio (the latest out). Arbitrage 37.75% is stock held and fully hedged by short futures. Margin locked 9.49% is the margin maintained on those futures (1,711 lakh on 18,021 lakh), taken out of Fixed income, which holds NCDs, certificates of deposit, T-bills and TREPS. The fund holds no unhedged derivatives."
   },
   "SIF-62": {
    "allocation": [
