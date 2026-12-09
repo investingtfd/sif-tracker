@@ -7857,7 +7857,11 @@
     ],
     [
      "Fixed income",
-     33.41
+     29.31
+    ],
+    [
+     "Margin locked",
+     4.1
     ]
    ],
    "sectors": [
@@ -7975,6 +7979,15 @@
       ],
       "text": "Money held in T-bills and TREPS while the fund manages equity exposure.",
       "note": "The AMC lists RBI T-bills 31.15% and TREPS 25.80% as the other holdings in October."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Fixed income",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Cash set aside with the exchange as margin for the futures positions. It stays locked while the positions are open.",
+      "note": "About 4.1% of the fund at 30 Nov 2026."
      }
     ]
    },
@@ -7987,7 +8000,7 @@
      "Apex revised the risk band from 3 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity is listed stocks. Fixed income is T-bills and TREPS less derivative margin and net payables. Futures sit on top as exposure. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is out",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity is listed stocks (66.59). Margin locked is the margin held against futures (4.10, inside the T-bills and TREPS line). Fixed income is T-bills and TREPS less that margin, net of payables (29.31). Futures sit on top as exposure. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
    "exposure": {
     "items": [
      [
@@ -7996,23 +8009,23 @@
       "eq"
      ],
      [
-      "Unhedged long futures",
+      "Long futures",
       16.58,
-      "eq"
+      "lg"
      ],
      [
-      "Short futures on stocks not held",
+      "Naked shorts (stocks not held)",
       -1.58,
       "sh"
      ],
      [
-      "Hedges against holdings",
+      "Hedged against holdings (arbitrage)",
       -0.01,
       "hd"
      ]
     ],
-    "net": 81.58,
-    "note": "Computed from Apex's 30 Nov 2026 portfolio workbook: stocks 66.59%, long futures 16.58%, shorts on stocks not held 1.58%. Apex's own factsheet net equity figure for November is not out yet."
+    "net": null,
+    "note": "Computed from Apex's 30 Nov 2026 portfolio workbook as % of the fund. Futures use only margin, not cash: 17 long futures 16.58%, two short futures (Bharat Forge, KPIT) 1.58% on stocks the fund does not hold, so they are naked shorts, not arbitrage. Shown separately, with no net figure."
    }
   },
   "SIF-154": {
@@ -9908,6 +9921,7 @@
   "Collar strategies": "Shares the fund holds that are protected by a put option it buys, with the cost offset by a call option it sells. This keeps both gains and losses within a narrow band, so the stock is held for a defined return rather than for open market risk.",
   "Net equity (incl. long futures)": "The fund's equity exposure after hedges, counting long index and stock futures as equity.",
   "Derivatives and other strategies": "Covered calls and other option-income strategies that sit on top of the equity portfolio, as the AMC reports them.",
-  "Cash future arbitrage": "Buying shares and selling their futures to lock in the price gap, a low-risk return that does not depend on market direction."
+  "Cash future arbitrage": "Buying shares and selling their futures to lock in the price gap, a low-risk return that does not depend on market direction.",
+  "Margin locked": "Cash kept aside as margin for futures positions. It earns interest but cannot be used while the positions are open."
  }
 }
