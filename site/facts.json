@@ -2065,28 +2065,28 @@
    ],
    "split": [
     [
-     "Fixed income",
-     44
-    ],
-    [
      "Equity",
-     41.12
+     54.04
     ],
     [
-     "Arbitrage",
-     11.89
+     "Fixed income",
+     39.68
     ],
     [
-     "REITs",
-     3.05
+     "Covered calls",
+     4.27
     ],
     [
-     "Long derivatives (exposure)",
-     10.34
+     "Margin locked",
+     2.01
     ],
     [
      "Short derivatives (exposure)",
-     3.56
+     6.41
+    ],
+    [
+     "Long derivatives (exposure)",
+     4.82
     ]
    ],
    "sector_note": "Share of the fund held in stocks (52.9%), before futures and options hedges",
@@ -2126,7 +2126,7 @@
    "unhedged_count": 16,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Stocks 58.31% of the fund: 4.27% has calls written on the full holding (Covered calls) and the rest is Equity. Fixed income is government securities 5.24%, NCDs 19.18%, T-bill 4.36%, repo 10.59% and net current assets 2.32%, less margin. Margin locked 2.01% is the margin maintained on the stock futures (1,145 lakh on 56,876 lakh). Long derivatives 4.82% are long stock futures (Cummins, HCL Tech, Adani Power, Sagility, Page, Siemens Energy). Short derivatives 6.41% are short futures on DLF, Hyundai, Tech Mahindra, Muthoot, Polycab and the Nifty Midcap Select index. Long and short derivative lines are exposure on top of the 100% of money. The earlier 3.05% REITs and Arbitrage are no longer held in the 30 Nov workbook.",
    "unhedged_pending": true,
    "stale_sections": {
     "unhedged": "30 Sep 2026",
@@ -2226,28 +2226,11 @@
       "name": "Debt and money market",
       "group": "Investment strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt and money market instruments.",
       "note": "Government securities 3.8%, bonds and debentures 20.9%, money market 9.5%, repo 4.9% at October month-end."
-     },
-     {
-      "name": "Derivatives, long and short",
-      "group": "Investment strategy",
-      "match": [
-       "Arbitrage"
-      ],
-      "text": "Long and short derivative positions in equity and debt.",
-      "note": "Long derivatives 8.4% and short derivatives -7.1% of net assets; gross equity exposure 73.0%."
-     },
-     {
-      "name": "REITs",
-      "group": "Investment strategy",
-      "match": [
-       "REITs"
-      ],
-      "text": "Real estate investment trusts held alongside the equity book.",
-      "note": ""
      },
      {
       "name": "Derivative positions",
@@ -2257,7 +2240,16 @@
        "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 10.34%, short 3.56% of the fund."
+      "note": "As on 2026-11-30: long 4.82%, short 6.41% of the fund."
+     },
+     {
+      "name": "Covered calls",
+      "group": "Investment strategy",
+      "match": [
+       "Covered calls"
+      ],
+      "text": "Stocks held with call options sold against them to earn premium.",
+      "note": ""
      }
     ]
    }
@@ -3257,23 +3249,23 @@
    "split": [
     [
      "Equity",
-     77.86
+     77.61
     ],
     [
      "Fixed income",
-     15.41
+     16.49
     ],
     [
-     "Arbitrage",
-     6.84
+     "Covered calls",
+     5.9
     ],
     [
      "Long derivatives (exposure)",
-     6.96
+     6.1
     ],
     [
      "Short derivatives (exposure)",
-     4.76
+     5.96
     ]
    ],
    "sector_note": "Share of the fund held in stocks (84.6%), before futures and options hedges",
@@ -3313,7 +3305,7 @@
    "unhedged_count": 15,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
    "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Stocks 83.51% of the fund: 5.90% has calls written on the full holding (Covered calls) and the rest is Equity. Fixed income is the 182-day T-bill 6.39%, repo 9.02% and net current assets 1.08%. Long derivatives 6.10% are long stock futures (ITC, Adani Power, GE Vernova T&D, Godrej Consumer, Amber, Page, part HDFC Bank). Short derivatives 5.96% are short futures on stocks not held (Interglobe, KEI, Max Healthcare) and on Bank Nifty and Nifty Midcap Select index. Long and short derivative lines are exposure on top of the 100% of money. The workbook gives no margin figure for this fund, so margin is still inside Fixed income.",
    "unhedged_pending": true,
    "stale_sections": {
     "unhedged": "30 Sep 2026",
@@ -3376,15 +3368,6 @@
       "note": "Money market instruments 11.7% at October month-end."
      },
      {
-      "name": "Derivatives, long and short",
-      "group": "Investment strategy",
-      "match": [
-       "Arbitrage"
-      ],
-      "text": "Long and short equity derivatives.",
-      "note": "Long derivatives 9.2% and short derivatives -5.4%; gross equity exposure 98.9%."
-     },
-     {
       "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
@@ -3392,7 +3375,16 @@
        "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 6.96%, short 4.76% of the fund."
+      "note": "As on 2026-11-30: long 6.10%, short 5.96% of the fund."
+     },
+     {
+      "name": "Covered calls",
+      "group": "Investment strategy",
+      "match": [
+       "Covered calls"
+      ],
+      "text": "Stocks held with call options sold against them to earn premium.",
+      "note": ""
      }
     ]
    }
@@ -10290,22 +10282,30 @@
    "split": [
     [
      "Fixed income",
-     52.5
+     39.76
     ],
     [
      "Covered calls",
-     25
+     27.18
+    ],
+    [
+     "Commodity arbitrage",
+     12.47
     ],
     [
      "Arbitrage",
-     11.5
+     9.55
     ],
     [
      "InvITs",
-     10
+     8.51
+    ],
+    [
+     "Margin locked",
+     2.53
     ]
    ],
-   "split_source": "Tata Titanium SIF factsheet portfolio summary as on 31 Oct 2026 (AMC's own classification). Commodities arbitrage (-0.3%) is not shown. First portfolio workbook is not out yet",
+   "split_source": "Rebuilt 9 Dec 2026 from the Titanium 30 Nov 2026 portfolio workbook. Arbitrage 9.55% is stock held and hedged by short futures (Bajaj Finance, Vodafone Idea, Nippon Life, Reliance, part of SBI). Covered calls 27.18% is the rest of the stock, with calls written on the full holding. Commodity arbitrage 12.47% is silver (8.04%) and gold (4.43%) held and hedged by short gold and silver futures of 12.77%. Margin locked 2.53% is the margin on the stock futures (1,279 lakh on 50,561 lakh), taken out of Fixed income, which also holds the Tata money market fund units (15.31%) and repo (19.63%). A tiny Nifty put bought and call written (3,000 units) are premium-only and not shown. Long and short derivative lines would be exposure on top of the 100%; there are none beyond the hedges.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
@@ -10376,7 +10376,8 @@
       "name": "Fixed income",
       "group": "Portfolio summary",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt and money market instruments, repo and cash, as grouped in Tata’s portfolio summary.",
       "note": "52.5% of net assets. Yield to maturity 7.20%, modified duration 0.43 years."
@@ -10407,6 +10408,15 @@
       ],
       "text": "Infrastructure investment trusts.",
       "note": "About 10% of net assets."
+     },
+     {
+      "name": "Commodity arbitrage",
+      "group": "Portfolio summary",
+      "match": [
+       "Commodity arbitrage"
+      ],
+      "text": "Gold and silver held and hedged by opposite futures.",
+      "note": ""
      }
     ]
    }
@@ -10446,6 +10456,7 @@
   "Gold derivatives (exposure)": "Gold futures the fund has bought. It pays only margin, so this is gold exposure on top of the 100% of money.",
   "Silver derivatives (exposure)": "Silver futures the fund has bought. It pays only margin, so this is silver exposure on top of the 100% of money.",
   "Commodity arbitrage (exposure)": "A long and a short in the same commodity, such as gold mini against gold, or a silver future against silver held. Price moves largely cancel and the fund aims to earn the gap. Shown as gross exposure on top of the 100% of money.",
-  "Other commodity derivatives (exposure)": "Futures on other commodities, such as natural gas or crude oil, bought without paying the full value. Exposure on top of the 100% of money."
+  "Other commodity derivatives (exposure)": "Futures on other commodities, such as natural gas or crude oil, bought without paying the full value. Exposure on top of the 100% of money.",
+  "Commodity arbitrage": "Gold or silver held by the fund and hedged by opposite short futures, so the fund keeps the small price gap rather than the price move."
  }
 }
