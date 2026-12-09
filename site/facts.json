@@ -9873,8 +9873,13 @@
    "exposure": {
     "items": [
      [
-      "Equity held",
-      86.59,
+      "Equity held (not covered)",
+      77.63,
+      "eq"
+     ],
+     [
+      "Equity covered by written calls",
+      8.96,
       "eq"
      ],
      [
@@ -9884,7 +9889,7 @@
      ]
     ],
     "net": 90.5,
-    "note": "From the 30 Nov 2026 workbook: stocks held 86.59% (8.96% of the fund is covered by written calls) plus index and stock futures 12.96%. The AMC's own net equity is about 91% because the written calls reduce the market exposure. Futures use only margin, not cash."
+    "note": "From the 30 Nov 2026 workbook: stocks held 86.59%, of which 8.96% of the fund is covered by written calls, plus index and stock futures 12.96%. The AMC's own net equity is about 91% because the written calls reduce the market exposure. Futures use only margin, not cash."
    }
   },
   "SIF-114": {
