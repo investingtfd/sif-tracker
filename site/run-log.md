@@ -1,5 +1,32 @@
 # SIF Tracker daily run log
 
+## 2026-12-09 evening (deep sweep of every AMC, with Ashish)
+Result: 13 of 40 funds (33%) are on 30 Nov 2026. Four AMCs are held on purpose until their factsheet PDF is out, so November stays in sync with October.
+
+**Updates made after the 14:30 entry**
+- Apex SIF-154 risk band 2 to 5 and SIF-156 band 3 to 5 (AMC notice of 7 Dec 2026); commentary updated
+- Apex Hybrid SIF-80: full 30 Nov load (Excel and factsheet), split by the L26 recipe with the L34 covered-call proof
+- qsif SIF-93: Silver and Gold now shown as separate buckets (Silver 9.36, Gold 1.69); ETCDs treated as silver and gold exposure
+- qsif chart images read for all five funds; only SIF-93 and SIF-7 have allocation pies
+
+**Held (data ready, waiting for the factsheet PDF)**
+- iSIF SIF-34, 35, 124, 126 (Nov factsheet returns 404)
+- Mahindra Manulife SIF-174 (Nov workbook read through the non-US box)
+- Kotak SIF-146 (Nov workbook IHLS30nov.xlsx out; factsheet is October)
+- Jio Prism SIF-138 (Nov workbook out; factsheet is October)
+- Edelweiss Altiva SIF-122 (30 Nov workbook exists; not yet read, factsheet October)
+
+**Blocked or not found**
+- Arthaya: unionmf.com refused the pane. qsif workbook: qsif.com refused the pane
+- Franklin: Nov xls link returns 404 on their side
+- AlphaGrep Eminence SIF-183 and Sundaram Select SIF-190: no portfolio yet. SIF-192 unidentified
+- Nothing newer than what is loaded: WSIF (30 Sep), Tata, ITI, Invesco, Mirae, HSBC, SBI, 360 ONE (rechecked, Excel Sep and factsheet Oct), Arudha (Sep)
+
+**To check**
+- WordPress page 896 glossary needs entries for Silver, Gold and ETCDs (needs Ashish signed in)
+- SIF-93 and SIF-7 "Cash and others" balance against the workbook
+- SIF-25, 3, 117 splits still 30 Sep (factsheet has no allocation pie)
+
 ## 2026-12-09 14:30 Lisbon time (live follow-up with Ashish, qsif factsheet)
 Result: 5 funds updated from the qsif December 2026 factsheet (data as on 30 Nov 2026), which Ashish emailed to himself because qsif.com would not open in the browser pane. facts.json committed and verified (37 funds, none lost, no risk_band went to null, no Mutual fund units line).
 
