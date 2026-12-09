@@ -224,12 +224,12 @@
      2.18
     ],
     [
-     "Long derivatives (exposure)",
-     0.78
-    ],
-    [
      "Short derivatives (exposure)",
      4.97
+    ],
+    [
+     "Long derivatives (exposure)",
+     0.78
     ]
    ],
    "sector_note": "Share of the fund held in stocks (39.3%), before futures and options hedges",
@@ -2403,12 +2403,12 @@
      70.69
     ],
     [
-     "Arbitrage",
-     5.91
-    ],
-    [
      "Fixed income",
      23.4
+    ],
+    [
+     "Arbitrage",
+     5.91
     ],
     [
      "Long derivatives (exposure)",
@@ -2704,12 +2704,12 @@
      0.01
     ],
     [
-     "Commodity arbitrage (exposure)",
-     3.24
-    ],
-    [
      "Gold derivatives (exposure)",
      5.14
+    ],
+    [
+     "Commodity arbitrage (exposure)",
+     3.24
     ],
     [
      "Silver derivatives (exposure)",
@@ -3739,12 +3739,12 @@
      29.89
     ],
     [
-     "Long derivatives (exposure)",
-     5.99
-    ],
-    [
      "Short derivatives (exposure)",
      6.99
+    ],
+    [
+     "Long derivatives (exposure)",
+     5.99
     ]
    ],
    "unhedged": [
@@ -4062,12 +4062,12 @@
      5.9
     ],
     [
-     "Covered calls",
-     3.4
-    ],
-    [
      "Cash and others",
      3.8
+    ],
+    [
+     "Covered calls",
+     3.4
     ],
     [
      "Long derivatives (exposure)",
@@ -4725,24 +4725,24 @@
      51.5
     ],
     [
+     "Cash and others",
+     25.95
+    ],
+    [
      "Silver",
      9.36
-    ],
-    [
-     "Gold",
-     1.69
-    ],
-    [
-     "Covered calls",
-     3.4
     ],
     [
      "Fixed income",
      8.1
     ],
     [
-     "Cash and others",
-     25.95
+     "Covered calls",
+     3.4
+    ],
+    [
+     "Gold",
+     1.69
     ],
     [
      "Long derivatives (exposure)",
@@ -5999,24 +5999,32 @@
    ],
    "split": [
     [
-     "Arbitrage and covered calls",
-     61.45
+     "Covered calls",
+     56.26
     ],
     [
      "Fixed income",
-     27.9
+     26.63
     ],
     [
      "Equity",
      6.17
     ],
     [
-     "REITs",
-     0.79
+     "Arbitrage",
+     5.19
     ],
     [
      "InvITs",
      3.69
+    ],
+    [
+     "Margin locked",
+     1.27
+    ],
+    [
+     "REITs",
+     0.79
     ]
    ],
    "sector_note": "Share of the fund held in stocks (68.1%), before futures and options hedges",
@@ -6028,7 +6036,7 @@
    "as_of": "2026-11-30",
    "source": "SBI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.sbimf.com/magnumsif-portfolios",
-   "split_source": "Magnum Hybrid invests mainly in covered calls, arbitrage and debt (SBI factsheet objective), so the hedged-equity bucket is shown as Arbitrage and covered calls. It covers stock hedged by futures (5.19% of net assets) and calls written (about 57%). Equity (unhedged) is the unhedged equity part. Portfolio workbook, 30 Nov 2026",
+   "split_source": "Magnum Hybrid invests mainly in covered calls, arbitrage and debt (SBI factsheet objective), so the hedged-equity bucket is shown as Arbitrage and covered calls. It covers stock hedged by futures (5.19% of net assets) and calls written (about 57%). Equity (unhedged) is the unhedged equity part. Portfolio workbook, 30 Nov 2026 Rebuilt 9 Dec 2026: SBI hedged equity of 61.45% is split into Arbitrage 5.19% (SBI's own hedged-through-futures figure) and Covered calls 56.26% (the rest, hedged by written calls; SBI shows call exposure of 57.37% of net assets). Margin locked 1.27% is the margin on the short futures (5,140 lakh on 404,837 lakh), taken out of Fixed income. Bought puts are only 0.77%.",
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The futures the fund holds are hedges against matching holdings (arbitrage), not directional bets.",
    "unhedged_zero_since": "2026-09-30",
    "strategy_overview": {
@@ -6049,7 +6057,8 @@
       "name": "Arbitrage and covered calls",
       "group": "Investment strategy",
       "match": [
-       "Arbitrage and covered calls"
+       "Arbitrage",
+       "Covered calls"
       ],
       "text": "Limited short exposure in equity and debt through derivatives.",
       "note": ""
@@ -6058,7 +6067,8 @@
       "name": "Debt",
       "group": "Investment strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Debt securities.",
       "note": "NCDs 15.75%, T-bills 6.34%, government securities 2.53%, cash and others 3.86%."
@@ -6266,7 +6276,11 @@
     ],
     [
      "Fixed income",
-     16.24
+     14.17
+    ],
+    [
+     "Margin locked",
+     2.07
     ],
     [
      "Long derivatives (exposure)",
@@ -6334,7 +6348,8 @@
       "name": "Debt and T-bills",
       "group": "Investment strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Short-term T-bills and debt.",
       "note": "91-day T-bills were among the top 10 holdings in October."
@@ -6387,7 +6402,7 @@
      }
     ]
    },
-   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund."
+   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it). Margin locked 2.07% is the margin maintained on the long futures in the SBI 30 Nov 2026 workbook (3,859 lakh on 186,859 lakh). SBI holds it inside its cash and TREPS balance, so it is taken out of Fixed income."
   },
   "SIF-34": {
    "allocation": [
@@ -6527,12 +6542,12 @@
      69.95
     ],
     [
-     "Covered calls",
-     11.42
-    ],
-    [
      "Fixed income",
      15.27
+    ],
+    [
+     "Covered calls",
+     11.42
     ],
     [
      "Margin locked",
@@ -6813,12 +6828,12 @@
      62.29
     ],
     [
-     "Covered calls",
-     5.41
-    ],
-    [
      "Fixed income",
      30.26
+    ],
+    [
+     "Covered calls",
+     5.41
     ],
     [
      "Margin locked",
@@ -7192,20 +7207,20 @@
      46.62
     ],
     [
-     "Equity",
-     14.32
-    ],
-    [
      "Covered calls",
      31.67
     ],
     [
-     "InvITs",
-     3.47
+     "Equity",
+     14.32
     ],
     [
      "Margin locked",
      3.92
+    ],
+    [
+     "InvITs",
+     3.47
     ],
     [
      "Commodity arbitrage (exposure)",
@@ -7216,16 +7231,16 @@
      2.69
     ],
     [
-     "Silver derivatives (exposure)",
-     0.26
+     "Short derivatives (exposure)",
+     0.88
     ],
     [
      "Long derivatives (exposure)",
      0.49
     ],
     [
-     "Short derivatives (exposure)",
-     0.88
+     "Silver derivatives (exposure)",
+     0.26
     ]
    ],
    "sector_note": "Share of the fund held in stocks (46.0%), before futures and options hedges",
@@ -7583,12 +7598,12 @@
      12.32
     ],
     [
-     "Fixed income",
-     6.97
-    ],
-    [
      "Margin locked",
      7.69
+    ],
+    [
+     "Fixed income",
+     6.97
     ],
     [
      "Long derivatives (exposure)",
@@ -9060,12 +9075,12 @@
      1.62
     ],
     [
-     "Long derivatives (exposure)",
-     0.72
-    ],
-    [
      "Short derivatives (exposure)",
      6.98
+    ],
+    [
+     "Long derivatives (exposure)",
+     0.72
     ]
    ],
    "unhedged": [
@@ -9702,12 +9717,12 @@
      77.63
     ],
     [
-     "Covered calls",
-     8.96
-    ],
-    [
      "Fixed income",
      11.79
+    ],
+    [
+     "Covered calls",
+     8.96
     ],
     [
      "Margin locked",
@@ -9986,12 +10001,12 @@
      65.2
     ],
     [
-     "Arbitrage",
-     8.2
-    ],
-    [
      "Fixed income",
      26.7
+    ],
+    [
+     "Arbitrage",
+     8.2
     ]
    ],
    "split_source": "Holdings as published by the AMC (30 Sep 2026) and reproduced by SIFPrime; the list may not be complete. Asset mix from SIF360. Fund size is the AUM shown by SIF360 on 20 Oct 2026.",
