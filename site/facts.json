@@ -8136,15 +8136,15 @@
      29.31
     ],
     [
-     "Long futures (exposure)",
-     16.58
-    ],
-    [
      "Margin locked",
      4.1
     ],
     [
-     "Short futures (exposure)",
+     "Long derivatives (exposure)",
+     16.58
+    ],
+    [
+     "Short derivatives (exposure)",
      1.58
     ]
    ],
@@ -8274,11 +8274,11 @@
       "note": "About 4.1% of the fund at 30 Nov 2026."
      },
      {
-      "name": "Futures positions",
+      "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
-       "Long futures (exposure)",
-       "Short futures (exposure)"
+       "Long derivatives (exposure)",
+       "Short derivatives (exposure)"
       ],
       "text": "Futures bought or sold without paying the full value in cash. The fund puts up only margin, so these add market exposure on top of the 100% of money.",
       "note": "30 Nov 2026: long futures 16.58%, short futures on stocks not held 1.58%."
@@ -8294,7 +8294,7 @@
      "Apex revised the risk band from 3 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. The first three money lines (Equity 66.59, Fixed income 29.31, Margin locked 4.10) add to 100% of the fund. Long futures (16.58) and short futures on stocks not held (1.58) use only margin, not cash, so they are exposure on top of the 100%. Arbitrage (stocks hedged by a future) is about 0.01%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. The first three money lines (Equity 66.59, Fixed income 29.31, Margin locked 4.10) add to 100% of the fund. Long derivatives (16.58, all futures) and short derivatives on stocks not held (1.58, futures) use only margin, not cash, so they are exposure on top of the 100%. Arbitrage (stocks hedged by a future) is about 0.01%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
    "exposure": {
     "items": [
      [
@@ -8431,16 +8431,12 @@
      21.2
     ],
     [
-     "Long futures (exposure)",
-     4.24
-    ],
-    [
      "Margin locked",
      0.87
     ],
     [
-     "Long options (exposure)",
-     1.46
+     "Long derivatives (exposure)",
+     5.7
     ]
    ],
    "sectors": [
@@ -8572,8 +8568,7 @@
       "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
-       "Long futures (exposure)",
-       "Long options (exposure)"
+       "Long derivatives (exposure)"
       ],
       "text": "Futures and a Nifty call option bought without paying the full value in cash, adding market exposure on top of the 100% of money.",
       "note": "30 Nov 2026: long futures 4.24%, long Nifty call option 1.46%."
@@ -8589,7 +8584,7 @@
      "Apex revised the risk band from 2 to 5 on 7 Dec 2026, based on the 30 Nov 2026 monthly portfolio."
     ]
    },
-   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity 77.93, Fixed income 21.20 (T-bills and TREPS less margin, plus net receivable) and Margin locked 0.87 add to 100%. Long futures (4.24) and the long Nifty option (1.46) are exposure on top of the 100%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
+   "split_source": "Apex monthly portfolio workbook, 30 Nov 2026. Equity 77.93, Fixed income 21.20 (T-bills and TREPS less margin, plus net receivable) and Margin locked 0.87 add to 100%. Long derivatives (5.70: futures 4.24 and a long Nifty call option 1.46 at premium) are exposure on top of the 100%. Strategy commentary and key details are as on 31 Oct 2026 until the November factsheet is read.",
    "exposure": {
     "items": [
      [
