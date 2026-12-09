@@ -6573,8 +6573,13 @@
    "exposure": {
     "items": [
      [
-      "Equity held",
-      81.37,
+      "Equity held (not covered)",
+      69.95,
+      "eq"
+     ],
+     [
+      "Equity covered by written calls",
+      11.42,
       "eq"
      ],
      [
@@ -6873,8 +6878,13 @@
    "exposure": {
     "items": [
      [
-      "Equity held",
-      67.7,
+      "Equity held (not covered)",
+      62.29,
+      "eq"
+     ],
+     [
+      "Equity covered by written calls",
+      5.41,
       "eq"
      ],
      [
@@ -7634,8 +7644,13 @@
    "exposure": {
     "items": [
      [
-      "Equity held",
-      85.34,
+      "Equity held (not covered)",
+      73.02,
+      "eq"
+     ],
+     [
+      "Equity covered by written calls",
+      12.32,
       "eq"
      ],
      [
