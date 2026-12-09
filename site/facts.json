@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T14:04:39.016Z",
+ "updated_at": "2026-12-09T14:09:17.962Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -7387,233 +7387,229 @@
   "SIF-80": {
    "allocation": [
     [
-     "fi",
-     51.32
-    ],
-    [
-     "mf",
-     10.07
-    ],
-    [
      "eq",
-     37.05
+     47.21
     ],
     [
      "reit",
-     0.97
+     0.71
     ],
     [
      "invit",
-     0.59
+     0.43
+    ],
+    [
+     "fi",
+     51.38
     ],
     [
      "fut",
-     -8.95
+     -11.08
     ],
     [
      "opt",
-     -0.46
+     -0.65
     ]
    ],
-   "net_assets_cr": 614.86,
+   "net_assets_cr": 844.89,
    "top_equity": [
     [
      "UPL Ltd.",
      "Fertilizers & Agrochemicals",
-     2.83
+     4.11
+    ],
+    [
+     "Bajaj Finance Ltd.",
+     "Finance",
+     2.98
     ],
     [
      "Persistent Systems Ltd.",
      "IT - Software",
-     2.6
+     2.02
     ],
     [
      "Reliance Industries Ltd.",
      "Petroleum Products",
-     2.07
+     1.79
     ],
     [
      "ICICI Bank Ltd.",
      "Banks",
-     1.88
-    ],
-    [
-     "Patanjali Foods Ltd.",
-     "Agricultural Food & other Products",
-     1.63
-    ],
-    [
-     "Sagility Ltd.",
-     "IT - Services",
-     1.61
+     1.65
     ],
     [
      "HDFC Bank Ltd.",
      "Banks",
+     1.51
+    ],
+    [
+     "Patanjali Foods Ltd.",
+     "Agricultural Food & other Products",
      1.28
+    ],
+    [
+     "Piramal Pharma Ltd.",
+     "Pharmaceuticals & Biotechnology",
+     1.27
+    ],
+    [
+     "Axis Bank Ltd.",
+     "Banks",
+     1.14
     ],
     [
      "ITC Ltd.",
      "Diversified FMCG",
-     1.24
-    ],
-    [
-     "Swiggy Ltd.",
-     "Retailing",
-     1.16
-    ],
-    [
-     "Bharti Airtel Ltd.",
-     "Telecom - Services",
-     0.93
+     1.06
     ]
    ],
    "top_debt": [
     [
+     "Canara Bank (02/03/2027)",
+     "CRISIL A1+",
+     8.71
+    ],
+    [
      "91 DAY T-BILL 14.01.27",
      "Sovereign",
-     4.02
+     2.94
     ],
     [
      "8.05% TATA Capital Ltd. (07/09/2029)",
      "CRISIL AAA",
-     4.01
+     2.92
+    ],
+    [
+     "7.48% National Bank for Agriculture and Rural Development (15/09/2028)",
+     "CRISIL AAA",
+     2.91
     ],
     [
      "7.38% REC Ltd. (28/02/2029)",
      "ICRA AAA",
-     3.99
-    ],
-    [
-     "7.70% Bajaj Finance Ltd. (20/09/2029)",
-     "CRISIL AAA",
-     3.96
-    ],
-    [
-     "6.85% National Bank for Agriculture and Rural Development (19/01/2029)",
-     "ICRA AAA",
-     3.95
+     2.9
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 41.35,
-   "equity_net_pct": 7.9,
-   "holdings_count": 109,
+   "equity_gross_pct": 47.21,
+   "equity_net_pct": 7.5,
+   "holdings_count": 123,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 61.42,
+   "derivative_gross_exposure_cr": 102.32,
    "derivative_basis": "futures",
    "risk_band": 1,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
-     7.25
+     8.04
     ],
     [
-     "IT - Software",
-     5.12
+     "Finance",
+     4.97
     ],
     [
      "Fertilizers & Agrochemicals",
-     2.83
+     4.62
     ],
     [
-     "Retailing",
-     2.46
+     "IT - Software",
+     3.92
     ],
     [
-     "Petroleum Products",
-     2.07
+     "Pharmaceuticals & Biotechnology",
+     3.23
     ],
     [
      "Other sectors",
-     17.9
+     19.33
     ]
    ],
    "split": [
     [
      "Fixed income",
-     57.1
+     51.66
     ],
     [
      "Covered calls",
-     24.92
+     28.55
     ],
     [
      "Arbitrage",
-     9.24
+     11.25
     ],
     [
      "Special situations",
-     7.19
+     7.4
     ],
     [
      "REITs",
-     0.96
+     0.71
     ],
     [
      "InvITs",
-     0.59
+     0.43
     ]
    ],
    "unhedged": [
     [
-     "Indian Renewable Energy Dev. Agency Ltd. (futures)",
+     "Kaynes Technology India Ltd. (futures)",
      "",
-     0.29
+     0.19
     ],
     [
-     "Nifty (options)",
+     "Nifty Index (options)",
      "",
-     0.1
+     0.11
     ],
     [
-     "Midcap Nifty (options)",
+     "Midcap Nifty Index (options)",
      "",
-     0.07
+     0.05
     ],
     [
-     "Mazagon Dock Shipbuilders Ltd. (options)",
-     "",
-     0.001
+     "PB Fintech Ltd. (options)",
+     "Financial Technology (Fintech)",
+     0.02
     ]
    ],
    "unhedged_count": 4,
-   "unhedged_long": 0.47,
+   "unhedged_long": 0.36,
    "unhedged_short": 0,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
-   "nav_regular_growth": 10.7419,
-   "as_of": "2026-10-31",
+   "nav_regular_growth": 11.0121,
+   "as_of": "2026-11-30",
    "name": "Apex Hybrid Long-Short Fund",
    "source": "Aditya Birla Sun Life Mutual Fund monthly portfolio disclosure",
    "source_url": "https://apexsif.adityabirlacapital.com/download-resource?tab=portfolio",
-   "split_source": "Apex SIF factsheet and monthly workbook, 30/31 Oct 2026, reconciled line by line. Equity is 41.35% in all. Arbitrage 9.24% is the stock hedged with short futures, as the workbook states. Covered calls 24.92% is the stock under written options (the AMC does not print this total, so it is the equity the options cover). Special situations 7.19% is the rest of the equity: unhedged IPO, pre-IPO and block-trade stocks (about 2.9%) and the Nifty ETF (4.28%). Fixed income 57.10% is everything that earns interest: AAA debt 20.72%, liquid fund units 5.78%, TREPS 24.60% and RBI T-bills 6.45%, less small net payables (Apex's factsheet calls TREPS and T-bills cash)",
+   "split_source": "Apex December 2026 fund pack (AMC's own figures) and the 30 Nov 2026 workbook, reconciled line by line. Equity is 47.21% in all (the AMC's equity line): stocks 43.70% plus the Nippon India Nifty BeES ETF 3.51%. Arbitrage 11.25% is the stock hedged with short futures (workbook: 11.27% of assets hedged through futures). Covered calls 28.55% is the stock under written call options (the AMC does not print this total, so it is the holding weight of every stock with a call written, less the part already hedged by futures; 78 names). Special situations 7.40% is the rest: stocks with no hedge (18 names, 3.89%, including QIP and block-trade positions) and the Nifty ETF (3.51%); the AMC states net equity of 7.50%. Fixed income 51.66% is everything that earns interest: debt 26.70%, TREPS, RBI T-bills and the liquid fund units, net of small payables and margin. REITs and InvITs are shown apart",
    "exposure": {
     "items": [
      [
       "Equity held",
-      41.35,
+      47.21,
       "eq"
      ],
      [
       "Hedged by arbitrage futures and covered calls",
-      -33.45,
+      -39.8,
       "hd"
      ]
     ],
-    "net": 7.9,
-    "note": "Arbitrage (9.2%) and covered calls (24.9%) are hedged equity. Open equity is about 7.9% as the AMC states: special situations and the Nifty ETF. REITs and InvITs not counted."
+    "net": 7.5,
+    "note": "Arbitrage (11.25%) and covered calls (28.55%) are hedged equity. Open equity is about 7.5% as the AMC states: special situations and the Nifty ETF. REITs and InvITs not counted."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Apex Hybrid Long-Short Fund factsheet, October 2026 (data as on 30 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026) and Nov 2026 monthly workbook",
     "inception_date": "2026-03-25",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
     "benchmark_short": "NIFTY 50 Hybrid Composite Debt 50:50",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth, IDCW (Payout & Reinvestment)",
-    "nav_regular": 10.74,
-    "ber_regular_pct": 1.41,
+    "nav_regular": 11.01,
+    "ber_regular_pct": 1.38,
     "exit_load": "0.50% if units are redeemed/switched out on or before 90 days from the date of allotment; Nil if redeemed/switched out after 90 days.",
     "exit_load_short": "0.50% if sold within 90 days, nil after",
     "min_application": "Rs. 10 lakh and in multiples of Re. 1 thereafter, subject to the minimum investment threshold guidelines as per the SIF framework",
@@ -7639,43 +7635,46 @@
     "benchmark_risk_band": 2
    },
    "performance": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
-    "note": "Regular plan, growth. Simple annualised returns, as stated by the AMC.",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": 13.73,
-      "benchmark_pct": -2.83
+      "fund_pct": 18.03,
+      "benchmark_pct": 12.92
      },
      {
       "period": "Since inception",
-      "fund_pct": 12.37,
-      "benchmark_pct": 0.17
+      "fund_pct": 14.78,
+      "benchmark_pct": 10.59
      }
     ]
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 8.43,
-    "modified_duration_yr": 2.02,
-    "avg_maturity_yr": 2.37,
-    "macaulay_duration_yr": 2.19,
-    "note": "YTM excludes TREPs and T-bills"
+    "as_on": "2026-11-30",
+    "ytm_pct": 8.23,
+    "modified_duration_yr": 1.36,
+    "avg_maturity_yr": 1.59,
+    "macaulay_duration_yr": 1.47,
+    "note": "YTM excludes TREPS and T-bills"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
-    "basis": "Rated debt holdings (20.72% of the fund; excludes TREPS, T-bills and liquid fund units), rebased to 100%",
+    "as_on": "2026-11-30",
+    "basis": "Share of rated debt holdings (about 27% of the fund; excludes TREPS, T-bills and liquid fund units), rebased to 100",
     "items": [
      [
       "AAA",
-      100
+      67.4
+     ],
+     [
+      "A1+",
+      32.6
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Apex Hybrid Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026) and Nov 2026 monthly workbook",
     "tagline": "Core allocation to arbitrage and fixed income gives stability, with equity exposure to provide growth and lower net equity risk.",
     "buckets": [
      {
@@ -7684,8 +7683,7 @@
       "match": [
        "Arbitrage"
       ],
-      "text": "Stock held in cash and sold in futures at the same time, so price risk is hedged.",
-      "note": "9.24% in October: seven stocks hedged with short futures (UPL, Persistent, Patanjali Foods, Reliance, ICICI Bank, ITC, Sun Pharma)."
+      "text": "Stock held in cash and sold in futures at the same time, so price risk is hedged."
      },
      {
       "name": "Covered calls",
@@ -7693,8 +7691,7 @@
       "match": [
        "Covered calls"
       ],
-      "text": "Stock held and options written against it to earn premium and cushion falls.",
-      "note": "About 25% in October, across roughly 60 stocks that carry written options."
+      "text": "Stock held and options written against it to earn premium and cushion falls."
      },
      {
       "name": "Special situations",
@@ -7703,7 +7700,7 @@
        "Special situations"
       ],
       "text": "IPOs, buy-backs, open offers and block trades, plus a passive Nifty basket used as a return enhancer.",
-      "note": "7.19% in October, of which 4.28% is a Nifty ETF bought late in the month on the fund’s contra-allocation signal. Opportunities were thin; several block trades were hedged with futures."
+      "note": "Selective participation in QIPs and block trades contributed positively in November."
      },
      {
       "name": "Fixed income",
@@ -7712,7 +7709,7 @@
        "Fixed income"
       ],
       "text": "Debt, money market and cash-like instruments that earn interest: bonds not below AA with duration of at most 3 years, a liquid fund, TREPS and T-bills.",
-      "note": "57.10% in October: AAA debt 20.72% (REC, NABARD, TATA Capital, Bajaj Finance, PFC, SIDBI), liquid fund 5.78%, TREPS 24.60%, RBI T-bills 6.45%. Duration kept conservative after the RBI raised rates, which helped as yields rose."
+      "note": "Conservative duration (modified duration 1.36 years) given possible upside risk to rates and yields."
      },
      {
       "name": "REITs",
@@ -7720,8 +7717,7 @@
       "match": [
        "REITs"
       ],
-      "text": "Real estate investment trust units.",
-      "note": "0.96% in October."
+      "text": "Real estate investment trust units."
      },
      {
       "name": "InvITs",
@@ -7729,21 +7725,19 @@
       "match": [
        "InvITs"
       ],
-      "text": "Infrastructure investment trust units.",
-      "note": "0.59% in October."
+      "text": "Infrastructure investment trust units."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "Apex SIF factsheet, October 2026, Fund Manager Commentary",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026) and Nov 2026 monthly workbook",
     "points": [
-     "October was a month of wide divergence: Nifty rose 1.91%, IT stocks gained about 17% while midcaps fell about 4%. The portfolio returned 0.32% for the month, with the focus on capital preservation.",
-     "Global uncertainty rose (higher crude, rising US Treasury yields) and the RBI raised policy rates. The fund kept a conservative duration in its fixed income book, which helped as bond yields rose.",
-     "Special situations were thin this month. The fund took part selectively in IPOs and block trades, hedging several block trades with futures at the same time to remove most market risk.",
-     "Annualised volatility stayed low at about 3.2%.",
-     "Late in the month the fund’s quantitative framework gave a rare contra-allocation signal, and about 5% of assets went into a Nifty ETF, modestly raising market participation.",
-     "Outlook: the fund will stay focused on preserving capital and controlled risk, and deploy selectively into IPOs, QIPs, block trades and other event-driven opportunities as they appear."
+     "Nifty rose about 13% in November on strong foreign inflows (about Rs 1.54 lakh crore), but gains were concentrated in select large caps; midcap and smallcap indices rose 9.9% and 6.5%.",
+     "The fund returned 2.62% in the month, capturing about 20% of the market upside; effective market exposure (net delta) averaged close to 20%.",
+     "Implied volatility and the VIX rose alongside the market, a less favourable setting for taking risk.",
+     "Fixed income kept a conservative duration in view of possible upside risks to rates and yields.",
+     "Selective QIP and block-trade participation (special situations) added to returns; the AMC expects range-bound markets with a modest upward bias into year end."
     ]
    }
   },
