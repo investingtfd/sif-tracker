@@ -196,40 +196,40 @@
    ],
    "split": [
     [
-     "Arbitrage and covered calls",
-     39
-    ],
-    [
      "Fixed income",
-     43
+     48.13
     ],
     [
-     "Other derivative strategies",
-     6
+     "Covered calls",
+     33.85
+    ],
+    [
+     "Margin locked",
+     5.14
+    ],
+    [
+     "Special situations",
+     4.73
+    ],
+    [
+     "Arbitrage",
+     3.78
     ],
     [
      "REITs",
-     2.2
+     2.19
     ],
     [
      "InvITs",
      2.18
     ],
     [
-     "Special situations",
-     4
-    ],
-    [
-     "Cash and others",
-     4
-    ],
-    [
      "Long derivatives (exposure)",
-     0.77
+     0.78
     ],
     [
      "Short derivatives (exposure)",
-     3.02
+     4.97
     ]
    ],
    "sector_note": "Share of the fund held in stocks (39.3%), before futures and options hedges",
@@ -260,8 +260,8 @@
      -0.19
     ]
    ],
-   "unhedged_long": 0.77,
-   "unhedged_short": 3.02,
+   "unhedged_long": 0.78,
+   "unhedged_short": 4.97,
    "unhedged_count": 18,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets, at full market exposure. A call written against a holding or a long future is treated as covering it; written puts count as long. Futures and options on the same name are netted.",
    "name": "Altiva Hybrid Long-Short Fund",
@@ -270,7 +270,7 @@
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "top_equity_basis": "unhedged",
    "factcheck": "2026-10-14: written options netted with futures and holdings at notional; top holdings and derivative tile unhedged only",
-   "split_source": "AMC-style classification as shown in the Edelweiss Altiva factsheet as on 30 Nov 2026. Special situations means IPO, OFS and QIP. Fund size, split, debt quality and returns are as on 30 Nov 2026; top holdings, sector split, holdings count and unhedged card are as on 31 Oct 2026, pending the full portfolio. Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund.",
+   "split_source": "Altiva monthly portfolio workbook, 30 Nov 2026, split by the stock-by-stock method. Stocks 42.36%: Arbitrage 3.78% (shares with a short future on the same stock), Covered calls 33.85% (shares with calls written on them, capped at the holding), Special situations 4.73% (the rest). Altiva's November factsheet prints Arbitrage and covered calls about 39% and Special situations about 4%; the workbook gives 37.63% and 4.73%, so the two agree within about 1.4 points. REITs 2.19%, InvITs 2.18%. Margin locked 5.14% is the margin held on the futures (taken out of Fixed income); Fixed income 48.13% is debt, T-bills, TREPS and accrued interest less margin, payables and the derivatives' mark to market. These seven lines add to 100%. The factsheet's separate \"Other derivative strategies 6%\" (option income strategies such as written puts) is not shown as a line because the workbook cannot prove it. Long and short derivative lines are exposure on top of the 100%. Top holdings and sector split are still as on 31 Oct 2026.",
    "scheme_details": {
     "as_on": "2026-11-30",
     "source": "Altiva Hybrid Long-Short Fund November 2026 fund note",
@@ -474,17 +474,27 @@
     "items": [
      [
       "Equity held",
-      43.84,
+      42.36,
       "eq"
      ],
      [
       "Hedged by arbitrage futures and covered calls",
-      -40.84,
+      -37.63,
       "hd"
+     ],
+     [
+      "Long futures",
+      0.78,
+      "lg"
+     ],
+     [
+      "Short derivatives not matched to shares held",
+      -4.97,
+      "sh"
      ]
     ],
-    "net": 3,
-    "note": "Most equity held sits in the arbitrage and covered-call book (43% of the fund), where each stock is hedged by a future or a call written. Open equity risk is mainly Special situations (about 3%). REITs and InvITs (4.7%) are not counted here."
+    "net": 0.54,
+    "note": "From the Altiva 30 Nov 2026 workbook. Stocks held are 42.36% of the fund. Of that, 3.78% is hedged by a short future on the same stock (arbitrage) and 33.85% has calls written on it (covered calls); the rest, 4.73%, is open (special situations). Short derivatives of 4.97% are calls written above the shares held (2.94%) and short futures beyond the holding, including a Nifty index future used as a hedge (2.03%). Written puts are not counted here."
    },
    "strategy_overview": {
     "as_on": "2026-10-31",
@@ -495,7 +505,8 @@
       "name": "Cash-future arbitrage and covered calls",
       "group": "Core strategy",
       "match": [
-       "Arbitrage and covered calls"
+       "Arbitrage",
+       "Covered calls"
       ],
       "text": "Arbitrage strategies aiming to capture low-risk returns: a stock is bought and its future sold to lock in a small price gap, and calls are written on shares already held to earn premium.",
       "note": "Carry strategies rose to about 43% of the fund in October. Cash-future arbitrage increased modestly, and covered calls and puts remain a significant part of the portfolio."
@@ -504,7 +515,8 @@
       "name": "Fixed income",
       "group": "Core strategy",
       "match": [
-       "Fixed income"
+       "Fixed income",
+       "Margin locked"
       ],
       "text": "Quality debt instruments aiming to generate accrual income and potential price appreciation. Includes T-bills and cash.",
       "note": "Allocation was broadly stable. Blended yield improved to about 8.6% and duration fell to about 1.3 years, a deliberately short profile. Surplus cash sits in T-bills and TREPS."
@@ -517,15 +529,6 @@
       ],
       "text": "One-off events such as IPOs, open offers, buybacks, mergers or demergers, QIPs and index inclusion or exclusion.",
       "note": "Open offers, QIPs, block deals and selective IPOs stayed active during October."
-     },
-     {
-      "name": "Derivative strategies",
-      "group": "Enhanced drivers",
-      "match": [
-       "Other derivative strategies"
-      ],
-      "text": "Long-short equity positions, straddles, strangles, put-call parity and similar strategies.",
-      "note": "Straddle and strangle positions moderated to about 9%, used selectively where volatility offered attractive risk-reward."
      },
      {
       "name": "REITs and InvITs",
