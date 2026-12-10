@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:04:18.225Z",
+ "updated_at": "2026-12-10T08:09:17.715Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -10486,6 +10486,153 @@
      }
     ]
    }
+  },
+  "SIF-190": {
+   "name": "Select Equity Ex-Top 100 Long-Short Fund",
+   "as_of": "2026-11-30",
+   "source": "Sundaram Mutual Fund monthly portfolio disclosure",
+   "source_url": "https://www.sundarammutual.com/selectsif/downloads",
+   "net_assets_cr": 320.37,
+   "holdings_count": 27,
+   "turnover_ratio": 0.516,
+   "nav_regular_growth": 10.3052,
+   "allocation": [
+    [
+     "eq",
+     58.32
+    ],
+    [
+     "fut",
+     36.87
+    ],
+    [
+     "fi",
+     30.68
+    ]
+   ],
+   "equity_gross_pct": 58.32,
+   "equity_net_pct": 95.19,
+   "derivative_gross_exposure_cr": 118.11,
+   "derivative_basis": "futures",
+   "top_equity": [
+    [
+     "One 97 Communications Ltd",
+     "Financial Technology (Fintech)",
+     3.67
+    ],
+    [
+     "TD Power Systems Ltd",
+     "Electrical Equipment",
+     3.47
+    ],
+    [
+     "Hitachi Energy India Ltd",
+     "Electrical Equipment",
+     3.41
+    ],
+    [
+     "GE Vernova T and D India Ltd",
+     "Electrical Equipment",
+     3.4
+    ],
+    [
+     "MTAR Technologies Ltd",
+     "Electrical Equipment",
+     3.34
+    ],
+    [
+     "Apar Industries Ltd",
+     "Electrical Equipment",
+     3.18
+    ],
+    [
+     "Sobha Ltd",
+     "Realty",
+     2.31
+    ],
+    [
+     "OnEMI Technology Solutions LTD",
+     "Finance",
+     2.27
+    ],
+    [
+     "Indegene Limited",
+     "Healthcare Services",
+     2.1
+    ],
+    [
+     "Angel One Ltd",
+     "Capital Markets",
+     2.09
+    ]
+   ],
+   "top_debt": [],
+   "top_shorts": [],
+   "sectors": [
+    [
+     "Electrical Equipment",
+     16.8
+    ],
+    [
+     "Retailing",
+     7.35
+    ],
+    [
+     "Healthcare Services",
+     5.94
+    ],
+    [
+     "Capital Markets",
+     4.04
+    ],
+    [
+     "Banks",
+     3.7
+    ],
+    [
+     "Other sectors",
+     20.49
+    ]
+   ],
+   "sector_note": "Share of the fund held in stocks (58.32%), before index futures",
+   "split": [
+    [
+     "Equity",
+     58.32
+    ],
+    [
+     "Fixed income",
+     30.68
+    ],
+    [
+     "Margin locked",
+     11
+    ],
+    [
+     "Long derivatives (exposure)",
+     36.87
+    ]
+   ],
+   "split_source": "Sundaram November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = TREPS and net current assets after taking out the derivative notional and margin; Margin locked = margin money for derivatives. Index futures are shown on top of the 100%.",
+   "unhedged": [
+    [
+     "MIDCPNIFTY Dec 2026 (index futures)",
+     "Index",
+     19.38
+    ],
+    [
+     "BANK NIFTY Dec 2026 (index futures)",
+     "Index",
+     17.49
+    ]
+   ],
+   "unhedged_long": 36.87,
+   "unhedged_short": 0,
+   "unhedged_count": 2,
+   "unhedged_note": "Index futures the fund holds as non-hedging positions (long), as % of net assets, per the AMC (36.87% other than hedged through futures). The fund holds no hedging futures and no options positions.",
+   "unhedged_source": "Sundaram portfolio workbook, November 2026",
+   "risk_band": null,
+   "factsheet_note": "New fund: first monthly portfolio. Risk band, key details and strategy text follow when the factsheet is out."
   }
  },
  "split_definitions": {
