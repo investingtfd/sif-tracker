@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:18:51.105Z",
+ "updated_at": "2026-12-10T22:27:53.497Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -3727,19 +3727,11 @@
    "split": [
     [
      "Equity",
-     70.12
+     67.86
     ],
     [
-     "Fixed income",
-     29.89
-    ],
-    [
-     "Short derivatives (exposure)",
-     6.99
-    ],
-    [
-     "Long derivatives (exposure)",
-     5.99
+     "Fixed income and cash",
+     32.13
     ]
    ],
    "unhedged": [
@@ -3777,7 +3769,7 @@
    "as_of": "2026-11-30",
    "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
+   "split_source": "qsif portfolio file as on 30 Nov 2026, % of NAV (the factsheet prints no asset chart for this fund). Equity = shares 67.42 plus 0.44 units of the qsif Sector Rotation fund. Fixed income and cash = money market 6.48 plus TREPS 31.53 less net payables 5.88. Futures need only margin, so they are not in this split; they are on the exposure and unhedged cards.",
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
@@ -3885,19 +3877,16 @@
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income and cash"
       ],
       "text": "Cash, T-bills and government securities kept as margin."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
-      "match": [
-       "Long derivatives (exposure)",
-       "Short derivatives (exposure)"
-      ],
+      "match": [],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 5.99%, short 6.99% of the fund."
+      "note": "As on 30 Nov 2026 (portfolio file): long stock futures 25.26%; shorts 5.85% of the fund."
      }
     ]
    },
@@ -3913,7 +3902,28 @@
     ]
    },
    "sector_note": "Share of the fund held in stocks (67.4%), before futures and options hedges",
-   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026",
+   "exposure": {
+    "items": [
+     [
+      "Shares held",
+      67.42,
+      "eq"
+     ],
+     [
+      "Long stock futures",
+      25.26,
+      "eq"
+     ],
+     [
+      "Short stock futures",
+      -5.85,
+      "sh"
+     ]
+    ],
+    "net": 86.83,
+    "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average: net exposure about 85%, short about 4%, beta 0.71."
+   }
   },
   "SIF-7": {
    "allocation": [
@@ -4044,28 +4054,16 @@
      62
     ],
     [
-     "Fixed income",
-     24.9
-    ],
-    [
      "InvITs",
      5.9
-    ],
-    [
-     "Cash and others",
-     3.8
     ],
     [
      "Covered calls",
      3.4
     ],
     [
-     "Long derivatives (exposure)",
-     6.06
-    ],
-    [
-     "Short derivatives (exposure)",
-     2.2
+     "Fixed income and cash",
+     28.7
     ]
    ],
    "unhedged": [
@@ -4098,7 +4096,7 @@
    "as_of": "2026-11-30",
    "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9 (shown here as Fixed income, excluding TREPS), InvITs 5.9, Covered calls 3.4.",
+   "split_source": "qsif December 2026 factsheet Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9, InvITs 5.9, Covercall 3.4. The chart leaves out cash, so Fixed income and cash = Debt 24.9 plus the remaining 3.8. Equity includes long stock futures (18.33% of NAV) and one REIT (1.03%); short futures (3.59%) sit on the exposure and unhedged cards.",
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
@@ -4201,19 +4199,16 @@
       "name": "Debt incl. unhedged debt derivatives and money market",
       "group": "25–65% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income and cash"
       ],
       "text": "Debt and money market holdings; derivatives on the debt side are allowed."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
-      "match": [
-       "Long derivatives (exposure)",
-       "Short derivatives (exposure)"
-      ],
+      "match": [],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 6.06%, short 2.20% of the fund."
+      "note": "As on 30 Nov 2026 (portfolio file): long stock futures 18.33%; shorts 3.59% of the fund."
      },
      {
       "name": "InvITs",
@@ -4227,9 +4222,7 @@
      {
       "name": "Cash and others",
       "group": "35–65% of the fund",
-      "match": [
-       "Cash and others"
-      ],
+      "match": [],
       "text": "Cash, margin and other small balances.",
       "note": ""
      }
@@ -4273,7 +4266,28 @@
     ]
    },
    "sector_note": "Share of the fund held in stocks (42.4%), before futures and options hedges",
-   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026",
+   "exposure": {
+    "items": [
+     [
+      "Shares held",
+      42.44,
+      "eq"
+     ],
+     [
+      "Long stock futures",
+      18.33,
+      "eq"
+     ],
+     [
+      "Short stock futures",
+      -3.59,
+      "sh"
+     ]
+    ],
+    "net": 57.18,
+    "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average: net exposure about 60%, short about 2%, beta 0.47."
+   }
   },
   "SIF-25": {
    "allocation": [
@@ -4389,19 +4403,11 @@
    "split": [
     [
      "Equity",
-     67
+     73.1
     ],
     [
-     "Fixed income",
-     33
-    ],
-    [
-     "Long derivatives (exposure)",
-     14.41
-    ],
-    [
-     "Short derivatives (exposure)",
-     7.11
+     "Fixed income and cash",
+     26.9
     ]
    ],
    "unhedged": [
@@ -4439,7 +4445,7 @@
    "as_of": "2026-11-30",
    "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
+   "split_source": "qsif portfolio file as on 30 Nov 2026, % of NAV (the factsheet prints no asset chart for this fund). Fixed income and cash = money market 6.00 plus TREPS 18.18 plus other receivables 2.72. Futures need only margin, so they are not in this split; they are on the exposure and unhedged cards.",
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
@@ -4553,19 +4559,16 @@
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income and cash"
       ],
       "text": "Cash, T-bills and government securities kept as margin."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
-      "match": [
-       "Long derivatives (exposure)",
-       "Short derivatives (exposure)"
-      ],
+      "match": [],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 14.41%, short 7.11% of the fund."
+      "note": "As on 30 Nov 2026 (portfolio file): long stock futures 17%; shorts 5.90% of the fund."
      }
     ]
    },
@@ -4580,7 +4583,28 @@
      "Market cap contribution (factsheet chart, % of NAV): large cap 20.04, mid cap 49.11, small cap 26.86."
     ]
    },
-   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026",
+   "exposure": {
+    "items": [
+     [
+      "Shares held",
+      73.1,
+      "eq"
+     ],
+     [
+      "Long stock futures",
+      17,
+      "eq"
+     ],
+     [
+      "Short stock futures",
+      -5.9,
+      "sh"
+     ]
+    ],
+    "net": 84.2,
+    "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average was higher: net exposure about 96%, short under 1%, so the 5.9% short here is a month-end position."
+   }
   },
   "SIF-93": {
    "allocation": [
@@ -4689,7 +4713,7 @@
     ]
    ],
    "equity_gross_pct": 37.26,
-   "equity_net_pct": 60.61,
+   "equity_net_pct": 49.14,
    "holdings_count": 34,
    "turnover_ratio": 4.89,
    "derivative_gross_exposure_cr": 377.24,
@@ -4703,28 +4727,20 @@
      51.5
     ],
     [
-     "Cash and others",
-     25.95
+     "Silver futures",
+     9
     ],
     [
-     "Commodities",
-     11.05
-    ],
-    [
-     "Fixed income",
-     8.1
+     "Gold futures",
+     2.05
     ],
     [
      "Covered calls",
      3.4
     ],
     [
-     "Long derivatives (exposure)",
-     5.06
-    ],
-    [
-     "Short derivatives (exposure)",
-     4.5
+     "Fixed income and cash",
+     34.05
     ]
    ],
    "unhedged": [
@@ -4777,7 +4793,7 @@
    "as_of": "2026-11-30",
    "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures). Commodities 11.05% are gold and silver taken through commodity derivatives.",
+   "split_source": "qsif December 2026 factsheet Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 51.5, Commodities 11.05, Covercall 3.4, Debt 8.1. The chart leaves out cash, so Fixed income and cash = Debt 8.1 plus the remaining 25.95 (T-bills and TREPS, which earn interest). Commodities split into silver and gold in the 30 Nov workbook's weights (silver 9.36, gold 2.14 of NAV). Equity includes long stock futures; short futures (2.87%) are not in the chart and sit on the exposure and unhedged cards.",
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
@@ -4875,7 +4891,7 @@
       "name": "Debt / debt unhedged derivatives (Long)",
       "group": "0–65% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income and cash"
       ],
       "text": "Debt and money market holdings; derivatives on the debt side are allowed.",
       "note": "Debt exposure about 8% of the fund."
@@ -4896,7 +4912,8 @@
       "name": "Commodities Long / arbitrage",
       "group": "0–30% of the fund",
       "match": [
-       "Commodities"
+       "Silver futures",
+       "Gold futures"
       ],
       "text": "Commodity exposure through exchange-traded commodity derivatives; a single commodity is limited to 10%.",
       "note": "Exposure to gold and silver derivatives about 11% of the fund."
@@ -4904,20 +4921,15 @@
      {
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
-      "match": [
-       "Cash and others"
-      ],
+      "match": [],
       "text": "Cash, T-bills and government securities kept as margin."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
-      "match": [
-       "Long derivatives (exposure)",
-       "Short derivatives (exposure)"
-      ],
+      "match": [],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 5.06%, short 4.50% of the fund."
+      "note": "As on 30 Nov 2026 (portfolio file): long stock futures 14.75%; shorts 2.87% of the fund."
      }
     ]
    },
@@ -4933,7 +4945,28 @@
     ]
    },
    "sector_note": "Share of the fund held in stocks (37.3%), before futures and options hedges",
-   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026",
+   "exposure": {
+    "items": [
+     [
+      "Shares held",
+      37.26,
+      "eq"
+     ],
+     [
+      "Long stock futures",
+      14.75,
+      "eq"
+     ],
+     [
+      "Short stock futures",
+      -2.87,
+      "sh"
+     ]
+    ],
+    "net": 49.14,
+    "note": "Month-end positions from the 30 Nov 2026 portfolio file. Silver and gold futures add another 11.5% outside equity. The AMC's November average: net exposure about 55%, short about 3%, beta 0.33."
+   }
   },
   "SIF-117": {
    "allocation": [
@@ -5049,19 +5082,15 @@
    "split": [
     [
      "Equity",
-     47.84
+     63.06
     ],
     [
-     "Fixed income",
-     29.72
+     "Arbitrage (hedged equity)",
+     6.08
     ],
     [
-     "Arbitrage",
-     22.44
-    ],
-    [
-     "Long derivatives (exposure)",
-     9.96
+     "Fixed income and cash",
+     30.86
     ]
    ],
    "sector_note": "Share of the fund held in stocks (69.1%), before futures and options hedges",
@@ -5095,7 +5124,7 @@
    "as_of": "2026-11-30",
    "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
+   "split_source": "qsif portfolio file as on 30 Nov 2026, % of NAV (the factsheet prints no asset chart for this fund). Arbitrage (hedged equity) is the stock hedged by short futures (Biocon 6.08%, the AMC's own hedged total). Fixed income and cash = money market 5.39 plus TREPS 22.52 plus other receivables 2.95. Other futures need only margin, so they are on the exposure and unhedged cards.",
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 Total Return Index",
@@ -5172,7 +5201,7 @@
       "group": "65–100% of the fund",
       "match": [
        "Equity",
-       "Arbitrage"
+       "Arbitrage (hedged equity)"
       ],
       "text": "Core holdings: stocks held outright, or held and hedged through equity arbitrage.",
       "note": "Largely a long bias; exposure towards healthcare, telecom, oil and gas and FMCG."
@@ -5199,18 +5228,16 @@
       "name": "Margins (Cash, T-bills, G-secs)",
       "group": "0–15% of the fund",
       "match": [
-       "Fixed income"
+       "Fixed income and cash"
       ],
       "text": "Cash, T-bills and government securities kept as margin."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
-      "match": [
-       "Long derivatives (exposure)"
-      ],
+      "match": [],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 9.96%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026 (portfolio file): long futures 19%; shorts 6.08% of the fund."
      }
     ]
    },
@@ -5225,7 +5252,28 @@
      "Sector weights (factsheet chart, % of NAV against the benchmark index weight): Telecom 35 (index 4), Healthcare 21 (7), Metals 16 (4), Oil and gas 9 (7)."
     ]
    },
-   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026",
+   "exposure": {
+    "items": [
+     [
+      "Shares held",
+      69.14,
+      "eq"
+     ],
+     [
+      "Long futures",
+      19,
+      "eq"
+     ],
+     [
+      "Hedged by short Biocon futures",
+      -6.08,
+      "hd"
+     ]
+    ],
+    "net": 82.06,
+    "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average: net exposure about 75%, no short, beta 0.56."
+   }
   },
   "SIF-138": {
    "allocation": [
