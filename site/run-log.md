@@ -1,5 +1,32 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 15:52 Lisbon time (catch-up)
+Result: 2 funds updated from the November Excel; facts.json committed and verified (38 funds, no risk_band lost, no Mutual fund units line). 29 of 38 funds in facts.json (29 of 40 counting the two not yet tracked) are now on 30 Nov 2026.
+
+**Updates found and made**
+- Diviniti SIF-21 (Rs 239.12 cr): 30 Nov workbook. Equity 91.11 / Fixed income 8.89, unhedged long 8.16 (AMC non-hedging futures total 8.15, agrees), short 0.
+- Platinum SIF-136 (Rs 420.78 cr): 30 Nov workbook. Equity 42.26 / Arbitrage 27.04 / Fixed income 30.7, unhedged long 3.79.
+
+**Updates available but not made, or only partly made**
+- Platinum SIF-136 and Diviniti SIF-21: key details, strategy overview and returns are still October (November factsheets not read in this pass). Platinum's split uses the Oct layout with the workbook's November figures.
+
+**Fails and fixes**
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Not re-opened | 360 ONE SIF-55, 87, 143 | Factsheet/workbook links not visible in the page HTML this pass | Will retry automatically next run |
+| 2 | Not re-opened | Altiva SIF-122, Prism SIF-138, Arthaya SIF-114, SIF-174 | Not reached in this catch-up | Will retry automatically next run (Prism month selector issue from 10:10 remains) |
+| 3 | Not yet published | Arudha SIF-40, SIF-62 | Newest monthly files on the site are still 30 Sep 2026 | Will retry automatically next run |
+
+### AMC by AMC (catch-up, AMCs checked only)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement |
+|---|---|---|---|---|---|---|---|---|
+| Diviniti / ITI | SIF-21 | 30 Nov 2026 | 🟩 100% | yes | 30 Nov 2026 | not checked | loaded from Excel | 0% -> 100% |
+| Platinum / Mirae | SIF-136 | 30 Nov 2026 | 🟩 100% | yes | 30 Nov 2026 | not checked | loaded from Excel | 0% -> 100% |
+| Arudha | SIF-40, 62 | 15 Oct / 31 Oct 2026 | 🟥 0% | yes | 30 Sep 2026 | not checked | nothing new | none |
+| 360 ONE | SIF-55, 87, 143 | 31 Oct 2026 | 🟧 50% | yes | not found | not found | skipped: links not found | none |
+
+other AMCs: unchanged since the earlier run today
+
 ## 2026-12-10 10:10 Lisbon time (second follow-up, the funds Ashish asked me to retry)
 Result: 4 more funds updated; facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line). 27 of 38 funds in facts.json are now on 30 Nov 2026 (28 of 40 counting the two not yet tracked).
 
