@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:55:11.402Z",
+ "updated_at": "2026-12-10T22:18:51.105Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -3609,43 +3609,36 @@
    "allocation": [
     [
      "eq",
-     70.12
+     67.42
     ],
     [
      "fut",
-     -1
+     19.42
+    ],
+    [
+     "opt",
+     -0.03
     ],
     [
      "fi",
-     29.89
+     32.14
+    ],
+    [
+     "mf",
+     0.44
     ]
    ],
-   "net_assets_cr": 1224,
+   "net_assets_cr": 1224.48,
    "top_equity": [
     [
      "ITC Limited",
      "",
-     9.8
+     9.83
     ],
     [
      "Jio Platforms Limited",
      "",
      9.61
-    ],
-    [
-     "Reliance Industries Limited",
-     "",
-     8.93
-    ],
-    [
-     "Jio Financial Services Limited",
-     "",
-     8.76
-    ],
-    [
-     "Bharti Airtel Limited",
-     "",
-     8.44
     ],
     [
      "Indus Towers Limited",
@@ -3658,65 +3651,75 @@
      5.95
     ],
     [
-     "Ashok Leyland Limited",
-     "",
-     5.85
-    ],
-    [
      "Adani Green Energy Limited",
      "",
      4.8
     ],
     [
-     "National Stock Exchange Of India Limited",
+     "National Stock Exchange of India Limited",
      "",
      4.49
+    ],
+    [
+     "Bajaj Finance Limited",
+     "",
+     4.25
+    ],
+    [
+     "Jindal Steel Limited",
+     "",
+     3.8
+    ],
+    [
+     "Tata Consultancy Services Limited",
+     "",
+     3.51
+    ],
+    [
+     "Lupin Limited",
+     "",
+     2.94
     ]
    ],
    "top_debt": [
     [
-     "91 Days Treasury Bill 24-Dec-2026",
+     "91 Days Treasury Bill 04-Feb-2027",
      "SOV",
      0.73
     ],
     [
-     "91 Days Treasury Bill 10-Dec-2026",
+     "91 Days Treasury Bill 11-Feb-2027",
      "SOV",
-     0.68
+     0.73
     ],
     [
-     "91 Days Treasury Bill 17-Dec-2026",
+     "91 Days Treasury Bill 18-Feb-2027",
      "SOV",
-     0.68
+     0.73
     ],
     [
-     "91 Days Treasury Bill 27-Nov-2026",
+     "91 Days Treasury Bill 25-Feb-2027",
      "SOV",
-     0.63
+     0.72
     ],
     [
-     "91 Days Treasury Bill 03-Dec-2026",
+     "91 Days Treasury Bill 14-Jan-2027",
      "SOV",
-     0.63
+     0.65
     ]
    ],
    "top_shorts": [
     [
-     "Laurus Labs Ltd.",
+     "Ashok Leyland Ltd.",
      "",
-     -5.49
-    ],
-    [
-     "Nestle India Ltd.",
-     "",
-     -1.5
+     -5.85
     ]
    ],
-   "equity_gross_pct": 69.61,
-   "equity_net_pct": 68.61,
-   "holdings_count": 41,
-   "turnover_ratio": 1.17,
-   "derivative_gross_exposure_cr": 132.1,
+   "equity_gross_pct": 67.42,
+   "equity_net_pct": 86.81,
+   "holdings_count": 35,
+   "turnover_ratio": 13.06,
+   "derivative_gross_exposure_cr": 380.97,
    "derivative_basis": "futures",
    "risk_band": 3,
    "benchmark_risk_band": 3,
@@ -3741,45 +3744,40 @@
    ],
    "unhedged": [
     [
-     "Laurus Labs Ltd. (futures)",
-     "Pharmaceuticals & Biotechnology",
-     -5.49
+     "Reliance Industries Ltd. (futures)",
+     "Petroleum Products",
+     8.93
     ],
     [
-     "Glenmark Pharmaceuticals Ltd. (futures)",
-     "Pharmaceuticals & Biotechnology",
-     2.33
+     "Jio Financial Services Ltd. (futures)",
+     "Finance",
+     8.76
+    ],
+    [
+     "Bharti Airtel Ltd. (futures)",
+     "Telecom - Services",
+     6.31
+    ],
+    [
+     "Ashok Leyland Ltd. (futures)",
+     "Agricultural, Commercial & Construction Vehicles",
+     -5.85
     ],
     [
      "Info Edge (India) Ltd. (futures)",
      "Retailing",
-     1.52
-    ],
-    [
-     "Nestle India Ltd. (futures)",
-     "Food Products",
-     -1.5
-    ],
-    [
-     "LTM Ltd. (futures)",
-     "IT - Software",
-     1.14
+     1.26
     ]
    ],
-   "unhedged_long": 5.99,
-   "unhedged_short": 6.99,
-   "unhedged_count": 6,
-   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 94%, average unhedged long exposure about 89%, average short exposure about 4%, average net exposure about 85%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 25.27,
+   "unhedged_short": 5.85,
+   "unhedged_count": 5,
+   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Equity Long-Short Fund",
    "as_of": "2026-11-30",
-   "source": "quant Mutual Fund monthly portfolio disclosure",
+   "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "factsheet_only": true,
    "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
@@ -3903,32 +3901,6 @@
      }
     ]
    },
-   "exposure": {
-    "items": [
-     [
-      "Average unhedged long exposure",
-      89,
-      "eq"
-     ],
-     [
-      "Average short exposure",
-      -4,
-      "sh"
-     ]
-    ],
-    "net": 85,
-    "note": "November average from the AMC factsheet: equity deployed about 94% (long plus short), beta 0.71. Month-end positions follow when the full portfolio is published."
-   },
-   "unhedged_pending": true,
-   "unhedged_factsheet": {
-    "as_on": "2026-11-30",
-    "long_pct": 89,
-    "short_pct": 4,
-    "net_pct": 85,
-    "deployment_pct": 94,
-    "beta": 0.71,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 89%, short about 4%, net about 85% of the fund, portfolio beta 0.71."
-   },
    "commentary": {
     "as_on": "2026-11-30",
     "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
@@ -3939,52 +3911,48 @@
      "Average equity deployment about 94%, unhedged long about 89%, short about 4%, net about 85%; month-end beta 0.71.",
      "Market cap contribution (factsheet chart, % of NAV): large cap 75.86, mid cap 20.71, small cap 1.98."
     ]
-   }
+   },
+   "sector_note": "Share of the fund held in stocks (67.4%), before futures and options hedges",
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
   },
   "SIF-7": {
    "allocation": [
     [
      "eq",
-     33.92
+     42.44
     ],
     [
      "reit",
-     1.64
+     1.03
     ],
     [
      "fut",
-     3.86
+     14.74
+    ],
+    [
+     "opt",
+     -0.03
     ],
     [
      "fi",
-     54.93
+     50.67
     ],
     [
      "invit",
-     9.51
+     5.86
     ]
    ],
-   "net_assets_cr": 1021,
+   "net_assets_cr": 1021.26,
    "top_equity": [
     [
      "ITC Limited",
      "",
-     9.55
-    ],
-    [
-     "Reliance Industries Limited",
-     "",
-     8.86
+     9.57
     ],
     [
      "Jio Platforms Limited",
      "",
      8.31
-    ],
-    [
-     "Jio Financial Services Limited",
-     "",
-     7.92
     ],
     [
      "Indus Towers Limited",
@@ -3997,45 +3965,75 @@
      4.23
     ],
     [
-     "Ashok Leyland Limited",
+     "ESDS Software Solution Limited",
      "",
-     3.59
+     3.12
+    ],
+    [
+     "Moneyview Limited",
+     "",
+     2.87
+    ],
+    [
+     "Fusion CX Limited",
+     "",
+     2.2
+    ],
+    [
+     "SFC Environmental Technologies Limited",
+     "",
+     2.16
+    ],
+    [
+     "Gujarat Themis Biosyn Ltd",
+     "",
+     1.88
+    ],
+    [
+     "Welspun Enterprises Limited",
+     "",
+     1.46
     ]
    ],
    "top_debt": [
     [
-     "Capri Global Capital Ltd (CP)",
-     "AA+",
-     7.54
+     "Capri Global Capital Ltd CP 28-Jan-2027",
+     "A1+",
+     6.27
     ],
     [
-     "ICICI Bank Ltd (CD)",
-     "AAA",
-     6.92
+     "ICICI Bank Ltd CD 19-Mar-2027",
+     "A1+",
+     5.74
     ],
     [
-     "91 Days Treasury Bill",
-     "Sovereign",
-     4.7
+     "91 Days Treasury Bill 31-Dec-2026",
+     "SOV",
+     3.9
+    ],
+    [
+     "NABARD CD 04-Feb-2027",
+     "A1+",
+     3.38
+    ],
+    [
+     "182 Days Treasury Bill 11-Mar-2027",
+     "SOV",
+     0.96
     ]
    ],
    "top_shorts": [
     [
-     "Nestle India Ltd.",
+     "Ashok Leyland Ltd.",
      "",
-     -1.48
-    ],
-    [
-     "Laurus Labs Ltd.",
-     "",
-     -0.72
+     -3.59
     ]
    ],
-   "equity_gross_pct": 33.92,
-   "equity_net_pct": 37.78,
-   "holdings_count": 33,
-   "turnover_ratio": 0,
-   "derivative_gross_exposure_cr": 54.73,
+   "equity_gross_pct": 42.44,
+   "equity_net_pct": 57.15,
+   "holdings_count": 36,
+   "turnover_ratio": 8.92,
+   "derivative_gross_exposure_cr": 223.94,
    "derivative_basis": "futures",
    "risk_band": 3,
    "benchmark_risk_band": 2,
@@ -4072,45 +4070,35 @@
    ],
    "unhedged": [
     [
-     "Multi Commodity Exchange of India Ltd. (futures)",
-     "Capital Markets",
-     2.49
+     "Reliance Industries Ltd. (futures)",
+     "Petroleum Products",
+     8.86
     ],
     [
-     "Coal India Ltd. (futures)",
-     "Consumable Fuels",
-     2.45
+     "Jio Financial Services Ltd. (futures)",
+     "Finance",
+     7.92
     ],
     [
-     "Nestle India Ltd. (futures)",
-     "Food Products",
-     -1.48
+     "Ashok Leyland Ltd. (futures)",
+     "Agricultural, Commercial & Construction Vehicles",
+     -3.59
     ],
     [
-     "Glenmark Pharmaceuticals Ltd. (futures)",
+     "Lupin Ltd. (futures)",
      "Pharmaceuticals & Biotechnology",
-     1.12
-    ],
-    [
-     "Laurus Labs Ltd. (futures)",
-     "Pharmaceuticals & Biotechnology",
-     -0.72
+     1.55
     ]
    ],
-   "unhedged_long": 6.06,
-   "unhedged_short": 2.2,
-   "unhedged_count": 5,
-   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 65%, average unhedged long exposure about 62%, average short exposure about 2%, average net exposure about 60%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 18.33,
+   "unhedged_short": 3.59,
+   "unhedged_count": 4,
+   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Hybrid Long-Short Fund",
    "as_of": "2026-11-30",
-   "source": "quant Mutual Fund monthly portfolio disclosure",
+   "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "factsheet_only": true,
    "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures): Equity 62.0, Debt 24.9 (shown here as Fixed income, excluding TREPS), InvITs 5.9, Covered calls 3.4.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
@@ -4247,32 +4235,6 @@
      }
     ]
    },
-   "exposure": {
-    "items": [
-     [
-      "Average unhedged long exposure",
-      62,
-      "eq"
-     ],
-     [
-      "Average short exposure",
-      -2,
-      "sh"
-     ]
-    ],
-    "net": 60,
-    "note": "November average from the AMC factsheet: equity deployed about 65% (long plus short), beta 0.47. Month-end positions follow when the full portfolio is published."
-   },
-   "unhedged_pending": true,
-   "unhedged_factsheet": {
-    "as_on": "2026-11-30",
-    "long_pct": 62,
-    "short_pct": 2,
-    "net_pct": 60,
-    "deployment_pct": 65,
-    "beta": 0.47,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 62%, short about 2%, net about 60% of the fund, portfolio beta 0.47."
-   },
    "debt_quants": {
     "as_on": "2026-11-30",
     "ytm_pct": 6.6,
@@ -4309,24 +4271,26 @@
      "Debt: YTM 6.60%, modified duration 0.19 year, Macaulay duration 0.20 year, average maturity 0.22 year. Debt excluding TREPS is about 25% of the fund: 44% AAA, 31% sovereign, 25% AA+. InvITs about 6%.",
      "Market cap contribution (factsheet chart, % of NAV): large cap 42.89, mid cap 7.29, small cap 15.23."
     ]
-   }
+   },
+   "sector_note": "Share of the fund held in stocks (42.4%), before futures and options hedges",
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
   },
   "SIF-25": {
    "allocation": [
     [
      "eq",
-     67
+     73.1
     ],
     [
      "fut",
-     7.3
+     11.11
     ],
     [
      "fi",
-     33
+     26.9
     ]
    ],
-   "net_assets_cr": 1425,
+   "net_assets_cr": 1425.41,
    "top_equity": [
     [
      "Indus Towers Limited",
@@ -4339,34 +4303,19 @@
      6.18
     ],
     [
-     "Ashok Leyland Limited",
-     "",
-     5.9
-    ],
-    [
-     "One 97 Communications Limited",
-     "",
-     5.47
-    ],
-    [
-     "Steel Authority Of India Ltd",
-     "",
-     5.31
-    ],
-    [
      "Jio Platforms Limited",
      "",
      4.96
     ],
     [
-     "Dabur India Limited",
-     "",
-     4.18
-    ],
-    [
      "JSW Infrastructure Limited",
      "",
      4.16
+    ],
+    [
+     "Steel Authority of India Ltd",
+     "",
+     3.95
     ],
     [
      "Sona BLW Precision Forgings Limited",
@@ -4377,47 +4326,62 @@
      "Zetwerk Manufacturing Business Limited",
      "",
      3.65
+    ],
+    [
+     "Colgate-Palmolive (India) Ltd",
+     "",
+     3.61
+    ],
+    [
+     "Gujarat Themis Biosyn Ltd",
+     "",
+     3.51
+    ],
+    [
+     "Glaxosmithkline Pharmaceuticals Ltd",
+     "",
+     3.14
     ]
    ],
    "top_debt": [
     [
-     "91 Days Treasury Bill 24-Dec-2026",
+     "91 Days Treasury Bill 18-Feb-2027",
      "SOV",
-     0.71
+     0.73
     ],
     [
-     "91 Days Treasury Bill 17-Dec-2026",
+     "91 Days Treasury Bill 25-Feb-2027",
      "SOV",
-     0.62
+     0.72
     ],
     [
-     "91 Days Treasury Bill 10-Dec-2026",
+     "91 Days Treasury Bill 04-Feb-2027",
      "SOV",
-     0.58
+     0.69
     ],
     [
-     "91 Days Treasury Bill 03-Dec-2026",
+     "91 Days Treasury Bill 11-Feb-2027",
      "SOV",
-     0.49
+     0.69
     ],
     [
-     "91 Days Treasury Bill 19-Nov-2026",
+     "91 Days Treasury Bill 28-Jan-2027",
      "SOV",
-     0.45
+     0.65
     ]
    ],
    "top_shorts": [
     [
-     "Laurus Labs Ltd.",
+     "Ashok Leyland Ltd.",
      "",
-     -7.11
+     -5.9
     ]
    ],
-   "equity_gross_pct": 67,
-   "equity_net_pct": 74.3,
-   "holdings_count": 47,
-   "turnover_ratio": 1.08,
-   "derivative_gross_exposure_cr": 238.9,
+   "equity_gross_pct": 73.1,
+   "equity_net_pct": 84.21,
+   "holdings_count": 52,
+   "turnover_ratio": 9.75,
+   "derivative_gross_exposure_cr": 326.53,
    "derivative_basis": "futures",
    "risk_band": 4,
    "benchmark_risk_band": 3,
@@ -4442,45 +4406,40 @@
    ],
    "unhedged": [
     [
-     "Laurus Labs Ltd. (futures)",
+     "Ashok Leyland Ltd. (futures)",
+     "Agricultural, Commercial & Construction Vehicles",
+     -5.9
+    ],
+    [
+     "Dabur India Ltd. (futures)",
+     "Personal Products",
+     4.18
+    ],
+    [
+     "One 97 Communications Ltd. (futures)",
+     "Financial Technology (Fintech)",
+     3.72
+    ],
+    [
+     "Jio Financial Services Ltd. (futures)",
+     "Finance",
+     2.77
+    ],
+    [
+     "Lupin Ltd. (futures)",
      "Pharmaceuticals & Biotechnology",
-     -7.11
-    ],
-    [
-     "Glenmark Pharmaceuticals Ltd. (futures)",
-     "Pharmaceuticals & Biotechnology",
-     3.51
-    ],
-    [
-     "Coal India Ltd. (futures)",
-     "Consumable Fuels",
-     2.74
-    ],
-    [
-     "Multi Commodity Exchange of India Ltd. (futures)",
-     "Capital Markets",
-     2.62
-    ],
-    [
-     "LTM Ltd. (futures)",
-     "IT - Software",
-     2.49
+     1.97
     ]
    ],
-   "unhedged_long": 14.41,
-   "unhedged_short": 7.11,
-   "unhedged_count": 7,
-   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 96%, average unhedged long exposure about 96%, average short exposure under 1%, average net exposure about 96%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 17.01,
+   "unhedged_short": 5.9,
+   "unhedged_count": 9,
+   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Equity Ex-Top 100 Long-Short Fund",
    "as_of": "2026-11-30",
-   "source": "quant Mutual Fund monthly portfolio disclosure",
+   "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "factsheet_only": true,
    "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 TRI",
@@ -4610,27 +4569,6 @@
      }
     ]
    },
-   "exposure": {
-    "items": [
-     [
-      "Average unhedged long exposure",
-      96,
-      "eq"
-     ]
-    ],
-    "net": 96,
-    "note": "November average from the AMC factsheet: equity deployed about 96% (long plus short), beta 0.6. Month-end positions follow when the full portfolio is published."
-   },
-   "unhedged_pending": true,
-   "unhedged_factsheet": {
-    "as_on": "2026-11-30",
-    "long_pct": 96,
-    "short_pct": 0,
-    "net_pct": 96,
-    "deployment_pct": 96,
-    "beta": 0.6,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 96%, short under 1%, net about 96% of the fund, portfolio beta 0.6."
-   },
    "commentary": {
     "as_on": "2026-11-30",
     "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
@@ -4641,29 +4579,34 @@
      "Average equity deployment about 96%, average unhedged long about 96%, short under 1%, net about 96%; month-end beta 0.6.",
      "Market cap contribution (factsheet chart, % of NAV): large cap 20.04, mid cap 49.11, small cap 26.86."
     ]
-   }
+   },
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
   },
   "SIF-93": {
    "allocation": [
     [
      "eq",
-     35.9
+     37.26
     ],
     [
      "fut",
-     0.56
+     23.38
+    ],
+    [
+     "opt",
+     -0.03
     ],
     [
      "fi",
-     64.1
+     62.74
     ]
    ],
-   "net_assets_cr": 1296,
+   "net_assets_cr": 1295.62,
    "top_equity": [
     [
      "ITC Limited",
      "",
-     9.56
+     9.59
     ],
     [
      "Indus Towers Limited",
@@ -4676,55 +4619,80 @@
      6
     ],
     [
-     "Reliance Industries Limited",
+     "ESDS Software Solution Limited",
      "",
-     4.22
+     2.45
     ],
     [
-     "Jio Financial Services Limited",
+     "LIC Housing Finance Ltd",
      "",
-     3.64
+     2.4
     ],
     [
-     "Bharti Airtel Limited",
+     "Zetwerk Manufacturing Business Limited",
      "",
-     3.07
+     2.27
     ],
     [
-     "Ashok Leyland Limited",
+     "Gujarat Themis Biosyn Ltd",
      "",
-     2.87
+     1.93
     ],
     [
-     "One 97 Communications Limited",
+     "Fusion CX Limited",
      "",
-     2.65
+     1.81
+    ],
+    [
+     "Aequs Ltd",
+     "",
+     1.68
+    ],
+    [
+     "ICICI Prudential AMC Ltd",
+     "",
+     0.86
     ]
    ],
    "top_debt": [
     [
-     "Capri Global Capital Ltd (CP)",
-     "AA+",
-     3.11
+     "Capri Global Capital Ltd CP 28-Jan-2027",
+     "A1+",
+     2.66
+    ],
+    [
+     "91 Days Treasury Bill 25-Feb-2027",
+     "SOV",
+     0.71
+    ],
+    [
+     "91 Days Treasury Bill 04-Feb-2027",
+     "SOV",
+     0.69
+    ],
+    [
+     "91 Days Treasury Bill 11-Feb-2027",
+     "SOV",
+     0.69
+    ],
+    [
+     "91 Days Treasury Bill 18-Feb-2027",
+     "SOV",
+     0.69
     ]
    ],
    "top_shorts": [
     [
-     "Laurus Labs Ltd.",
+     "Ashok Leyland Ltd.",
      "",
-     -3.02
-    ],
-    [
-     "Nestle India Ltd.",
-     "",
-     -1.49
+     -2.87
     ]
    ],
-   "equity_gross_pct": 35.9,
-   "equity_net_pct": 36.46,
-   "holdings_count": 38,
-   "turnover_ratio": 1.01,
-   "derivative_gross_exposure_cr": 86.97,
+   "equity_gross_pct": 37.26,
+   "equity_net_pct": 60.61,
+   "holdings_count": 34,
+   "turnover_ratio": 4.89,
+   "derivative_gross_exposure_cr": 377.24,
    "derivative_basis": "futures",
    "risk_band": 3,
    "benchmark_risk_band": 5,
@@ -4761,40 +4729,55 @@
    ],
    "unhedged": [
     [
-     "Laurus Labs Ltd. (futures)",
-     "Pharmaceuticals & Biotechnology",
-     -3.02
+     "Silver futures (SILVER ETCD 05 Mar 2027)",
+     "Commodity",
+     9.36
     ],
     [
-     "Multi Commodity Exchange of India Ltd. (futures)",
-     "Capital Markets",
-     2.54
+     "Reliance Industries Ltd. (futures)",
+     "Petroleum Products",
+     4.22
     ],
     [
-     "Coal India Ltd. (futures)",
-     "Consumable Fuels",
-     2.52
+     "Jio Financial Services Ltd. (futures)",
+     "Finance",
+     3.64
     ],
     [
-     "Nestle India Ltd. (futures)",
-     "Food Products",
-     -1.49
+     "Bharti Airtel Ltd. (futures)",
+     "Telecom - Services",
+     3.07
+    ],
+    [
+     "Ashok Leyland Ltd. (futures)",
+     "Agricultural, Commercial & Construction Vehicles",
+     -2.87
+    ],
+    [
+     "One 97 Communications Ltd. (futures)",
+     "Financial Technology (Fintech)",
+     2.65
+    ],
+    [
+     "Gold futures (GOLD .995 ETCD 05 Feb 2027)",
+     "Commodity",
+     2.14
+    ],
+    [
+     "Jindal Steel Ltd. (futures)",
+     "Ferrous Metals",
+     1.17
     ]
    ],
-   "unhedged_long": 5.06,
-   "unhedged_short": 4.5,
-   "unhedged_count": 4,
-   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 61%, average unhedged long exposure about 58%, average short exposure about 3%, average net exposure about 55%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 26.25,
+   "unhedged_short": 2.87,
+   "unhedged_count": 8,
+   "unhedged_note": "Futures the fund is not using to hedge a holding, as % of net assets, from the 30 Nov 2026 file: six long futures (silver and gold commodity futures 11.50%, four stock futures 14.75%) and one short future on Ashok Leyland (2.87%). Total 29.12% against the AMC's own printed figure of 29.11%. Calls written on ITC (0.03%) are immaterial.",
    "name": "qsif Active Asset Allocator Long-Short Fund",
    "as_of": "2026-11-30",
-   "source": "quant Mutual Fund monthly portfolio disclosure",
+   "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "factsheet_only": true,
    "split_source": "qsif December 2026 factsheet, Asset Allocation chart as on 30 Nov 2026 (the AMC's own figures). Commodities 11.05% are gold and silver taken through commodity derivatives.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
@@ -4938,32 +4921,6 @@
      }
     ]
    },
-   "exposure": {
-    "items": [
-     [
-      "Average unhedged long exposure",
-      58,
-      "eq"
-     ],
-     [
-      "Average short exposure",
-      -3,
-      "sh"
-     ]
-    ],
-    "net": 55,
-    "note": "November average from the AMC factsheet: equity deployed about 61% (long plus short), beta 0.33. Month-end positions follow when the full portfolio is published."
-   },
-   "unhedged_pending": true,
-   "unhedged_factsheet": {
-    "as_on": "2026-11-30",
-    "long_pct": 58,
-    "short_pct": 3,
-    "net_pct": 55,
-    "deployment_pct": 61,
-    "beta": 0.33,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 58%, short about 3%, net about 55% of the fund, portfolio beta 0.33."
-   },
    "commentary": {
     "as_on": "2026-11-30",
     "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
@@ -4974,30 +4931,27 @@
      "Exposure to gold and silver derivatives about 11% and debt about 8%.",
      "Market cap contribution (factsheet chart, % of NAV): large cap 35.98, mid cap 5.92, small cap 12.97."
     ]
-   }
+   },
+   "sector_note": "Share of the fund held in stocks (37.3%), before futures and options hedges",
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
   },
   "SIF-117": {
    "allocation": [
     [
      "eq",
-     70.28
+     69.14
     ],
     [
      "fut",
-     -12.48
+     12.92
     ],
     [
      "fi",
-     29.72
+     30.86
     ]
    ],
-   "net_assets_cr": 125,
+   "net_assets_cr": 125.27,
    "top_equity": [
-    [
-     "Lupin Limited",
-     "",
-     9.69
-    ],
     [
      "Jio Platforms Limited",
      "",
@@ -5009,19 +4963,14 @@
      9.43
     ],
     [
-     "Jindal Steel Limited",
+     "Lupin Limited",
      "",
-     9.24
+     9.33
     ],
     [
      "HFCL Limited",
      "",
      9.21
-    ],
-    [
-     "Glenmark Pharmaceuticals Ltd",
-     "",
-     8.94
     ],
     [
      "Bharti Airtel Limited",
@@ -5034,6 +4983,11 @@
      7.63
     ],
     [
+     "Biocon Ltd",
+     "",
+     6.23
+    ],
+    [
      "JSW Steel Limited",
      "",
      4.78
@@ -5042,62 +4996,52 @@
      "Gujarat Themis Biosyn Ltd",
      "",
      2.48
+    ],
+    [
+     "Glenmark Pharmaceuticals Ltd",
+     "",
+     1.88
     ]
    ],
    "top_debt": [
     [
      "91 Days Treasury Bill 24-Dec-2026",
      "SOV",
-     1.59
-    ],
-    [
-     "91 Days Treasury Bill 29-Oct-2026",
-     "SOV",
      0.8
     ],
     [
-     "91 Days Treasury Bill 19-Nov-2026",
+     "91 Days Treasury Bill 04-Feb-2027",
      "SOV",
-     0.8
+     0.79
     ],
     [
-     "91 Days Treasury Bill 27-Nov-2026",
+     "91 Days Treasury Bill 18-Feb-2027",
      "SOV",
-     0.8
+     0.71
     ],
     [
-     "91 Days Treasury Bill 03-Dec-2026",
+     "91 Days Treasury Bill 25-Feb-2027",
      "SOV",
-     0.8
+     0.71
+    ],
+    [
+     "91 Days Treasury Bill 11-Feb-2027",
+     "SOV",
+     0.63
     ]
    ],
    "top_shorts": [
     [
-     "Bharti Airtel Ltd.",
-     "",
-     -6.76
-    ],
-    [
-     "Sun Pharmaceutical Industries Ltd.",
-     "",
-     -5.68
-    ],
-    [
-     "Lupin Ltd.",
-     "",
-     -5.18
-    ],
-    [
      "Biocon Ltd.",
      "",
-     -4.82
+     -6.08
     ]
    ],
-   "equity_gross_pct": 70.28,
-   "equity_net_pct": 57.8,
-   "holdings_count": 29,
-   "turnover_ratio": 1.2,
-   "derivative_gross_exposure_cr": 20.12,
+   "equity_gross_pct": 69.14,
+   "equity_net_pct": 82.06,
+   "holdings_count": 27,
+   "turnover_ratio": 6.38,
+   "derivative_gross_exposure_cr": 31.42,
    "derivative_basis": "futures",
    "risk_band": 3,
    "benchmark_risk_band": 3,
@@ -5120,33 +5064,38 @@
      9.96
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (70.3%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (69.1%), before futures and options hedges",
    "unhedged": [
     [
-     "Coal India Ltd. (futures)",
-     "Consumable Fuels",
-     5.65
+     "Jindal Steel Ltd. (futures)",
+     "Ferrous Metals",
+     9.24
     ],
     [
-     "Aurobindo Pharma Ltd. (futures)",
+     "Glenmark Pharmaceuticals Ltd. (futures)",
      "Pharmaceuticals & Biotechnology",
-     4.31
+     7.07
+    ],
+    [
+     "Steel Authority of India Ltd. (futures)",
+     "Ferrous Metals",
+     2.34
+    ],
+    [
+     "Lupin Ltd. (futures)",
+     "Pharmaceuticals & Biotechnology",
+     0.36
     ]
    ],
-   "unhedged_long": 9.96,
+   "unhedged_long": 19,
    "unhedged_short": 0,
-   "unhedged_count": 2,
-   "unhedged_note": "In November 2026 the factsheet states average equity deployment (long + short) about 81%, average unhedged long exposure about 75%, average short exposure about 0%, average net exposure about 75%. The positions listed are from the 30 Sep 2026 file. Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_count": 4,
+   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "qsif Sector Rotation Long-Short Fund",
    "as_of": "2026-11-30",
-   "source": "quant Mutual Fund monthly portfolio disclosure",
+   "source": "Quant Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.qsif.com/statutory-disclosures",
-   "factsheet_only": true,
    "split_source": "Fund size and top positions as on 30 Nov 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
    "performance": {
     "as_on": "2026-11-30",
     "benchmark": "NIFTY 500 Total Return Index",
@@ -5265,27 +5214,6 @@
      }
     ]
    },
-   "exposure": {
-    "items": [
-     [
-      "Average unhedged long exposure",
-      75,
-      "eq"
-     ]
-    ],
-    "net": 75,
-    "note": "November average from the AMC factsheet: equity deployed about 81% (long plus short), beta 0.56. Month-end positions follow when the full portfolio is published."
-   },
-   "unhedged_pending": true,
-   "unhedged_factsheet": {
-    "as_on": "2026-11-30",
-    "long_pct": 75,
-    "short_pct": 0,
-    "net_pct": 75,
-    "deployment_pct": 81,
-    "beta": 0.56,
-    "text": "quant publishes the position-level file every two months, so we do not show last month’s positions as if they were current. The November factsheet gives the average: unhedged long about 75%, short about 0%, net about 75% of the fund, portfolio beta 0.56."
-   },
    "commentary": {
     "as_on": "2026-11-30",
     "source": "qsif December 2026 factsheet (data as on 30 Nov 2026)",
@@ -5296,7 +5224,8 @@
      "Market cap contribution (factsheet chart, % of NAV): large cap 49.26, mid cap 27.2, small cap 11.69.",
      "Sector weights (factsheet chart, % of NAV against the benchmark index weight): Telecom 35 (index 4), Healthcare 21 (7), Metals 16 (4), Oil and gas 9 (7)."
     ]
-   }
+   },
+   "unhedged_source": "qsif portfolio workbook, 30 Nov 2026"
   },
   "SIF-138": {
    "allocation": [
