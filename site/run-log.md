@@ -1,5 +1,22 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 22:18 Lisbon time (qsif Excel loaded at Ashish's request)
+Result: 5 funds updated (qsif); facts.json committed and verified (38 funds, no set risk_band went null).
+
+**Updates found and made**
+- qsif SIF-3 (Rs 1,224.48 cr), SIF-7 (Rs 1,021.26 cr), SIF-25 (Rs 1,425.41 cr), SIF-93 (Rs 1,295.62 cr), SIF-117 (Rs 125.27 cr): 30 Nov 2026 fund-wise Excel loaded (the November list on qsif.com/statutory-disclosures). Holdings, top 10, holdings count, derivatives and the unhedged cards now come from the workbook; factsheet_only, stale_sections, unhedged_factsheet and the factsheet exposure card removed. Sizes agree with the factsheet figures.
+- Unhedged cards checked against the AMC's printed non-hedging total: SIF-3 25.27+5.85 = 31.12 (AMC 31.12), SIF-7 18.33+3.59 = 21.92 (AMC 21.92), SIF-25 17.01+5.90 = 22.91 (AMC 22.91), SIF-117 19.0 (AMC 19), SIF-93 hand-built from the rows: long 26.25 (silver and gold futures 11.50, four stock futures 14.75) + short 2.87 (Ashok Leyland) = 29.12 (AMC 29.11); TU.finalize cannot read commodity futures.
+
+**Updates available but not made, or only partly made**
+- Asset split, strategy overview, key details, performance, risk bands and commentary were kept from the 30 Nov factsheet (AMC's own printed buckets, L15). The workbook's own equity/arbitrage figures differ from the factsheet buckets (for example SIF-117: arbitrage 6.08 in the workbook against 22.44 in the factsheet table; SIF-3 equity 67.4 against 70.1), because the factsheet counts hedged and collared stock differently. Reconciliation by hedge type is not done yet.
+- qsif workbook has no industries, so sectors are [].
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Split not reconciled to the Excel (L25) | qsif SIF-3, 7, 25, 93, 117 | Factsheet buckets and workbook figures differ by definition; no line-by-line check yet | Will retry automatically next run |
+| 2 | TU.finalize cannot read commodity futures | qsif SIF-93 | Adapter limitation | Fixed in this run: card built by hand and checked against 29.11 |
+
 ## 2026-12-10 15:55 Lisbon time (catch-up)
 Result: 3 funds updated (DynaSIF); facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line).
 
