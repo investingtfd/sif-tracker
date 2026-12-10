@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T14:09:17.962Z",
+ "updated_at": "2026-12-10T08:04:18.225Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -6455,188 +6455,188 @@
    "allocation": [
     [
      "eq",
-     81.37
+     74.5
     ],
     [
      "opt",
-     -8.17
+     -10.41
     ],
     [
      "fi",
-     27.79
+     35.91
     ],
     [
      "fut",
      0
     ]
    ],
-   "net_assets_cr": 2650.34,
+   "net_assets_cr": 2878.62,
    "top_equity": [
     [
      "Info Edge (India) Ltd.",
      "Retailing",
-     4.22
+     3.96
     ],
     [
      "SBI Cards & Payment Services Ltd.",
      "Finance",
-     2.88
+     2.89
     ],
     [
-     "UPL Ltd.",
-     "Fertilizers & Agrochemicals",
-     2.36
-    ],
-    [
-     "Swiggy Ltd",
-     "Retailing",
-     2.33
-    ],
-    [
-     "Bharti Hexacom Ltd.",
-     "Telecom - Services",
-     2.27
-    ],
-    [
-     "Avenue Supermarts Ltd.",
-     "Retailing",
-     2.2
-    ],
-    [
-     "Premier Energies Ltd.",
-     "Electrical Equipment",
-     2
-    ],
-    [
-     "Hindustan Petroleum Corporation Ltd.",
-     "Petroleum Products",
-     1.96
+     "Kirloskar Oil Engines Ltd.",
+     "Industrial Products",
+     2.57
     ],
     [
      "Prestige Estates Projects Ltd.",
      "Realty",
-     1.92
+     2.46
     ],
     [
-     "Bharat Heavy Electricals Ltd.",
+     "UPL Ltd.",
+     "Fertilizers & Agrochemicals",
+     2.41
+    ],
+    [
+     "Life Insurance Corporation of India",
+     "Insurance",
+     2.33
+    ],
+    [
+     "Hindustan Petroleum Corporation Ltd.",
+     "Petroleum Products",
+     2.25
+    ],
+    [
+     "Swiggy Ltd",
+     "Retailing",
+     2.17
+    ],
+    [
+     "Premier Energies Ltd.",
      "Electrical Equipment",
-     1.8
+     1.76
+    ],
+    [
+     "Tata Steel Ltd.",
+     "Ferrous Metals",
+     1.73
     ]
    ],
    "top_debt": [
     [
      "91 Days Treasury Bills",
      "SOV",
-     2.25
+     2.08
     ],
     [
      "91 Days Treasury Bills",
      "SOV",
-     1.89
-    ],
-    [
-     "364 Days Treasury Bills",
-     "SOV",
-     1.58
+     2.07
     ],
     [
      "182 Days Treasury Bills",
      "SOV",
-     1.51
+     1.31
     ],
     [
-     "364 Days Treasury Bills",
+     "182 Days Treasury Bills",
      "SOV",
-     0.94
+     1.27
+    ],
+    [
+     "91 Days Treasury Bills",
+     "SOV",
+     1.14
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 81.37,
-   "equity_net_pct": 72.3,
-   "holdings_count": 116,
-   "turnover_ratio": 1.83,
-   "derivative_gross_exposure_cr": 406.02,
+   "equity_gross_pct": 74.5,
+   "equity_net_pct": 50.26,
+   "holdings_count": 123,
+   "turnover_ratio": 2.09,
+   "derivative_gross_exposure_cr": 807.3,
    "derivative_basis": "futures",
    "sectors": [
     [
-     "Retailing",
-     10.59
-    ],
-    [
      "Finance",
-     10.04
+     10.69
     ],
     [
-     "Electrical Equipment",
-     6.12
+     "Retailing",
+     8.83
+    ],
+    [
+     "Industrial Products",
+     6.32
     ],
     [
      "Insurance",
-     5.23
+     5.22
     ],
     [
      "Fertilizers & Agrochemicals",
-     4.57
+     4.37
     ],
     [
      "Other sectors",
-     44.82
+     39.07
     ]
    ],
    "split": [
     [
      "Equity",
-     69.95
-    ],
-    [
-     "Fixed income",
-     15.27
+     55.49
     ],
     [
      "Covered calls",
-     11.42
+     19.01
+    ],
+    [
+     "Fixed income",
+     20.64
     ],
     [
      "Margin locked",
-     3.36
+     4.86
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (81.4%), before futures and options hedges",
-   "nav_regular_growth": 9.74,
-   "as_of": "2026-10-31",
+   "sector_note": "Share of the fund held in stocks (74.5%), before futures and options hedges",
+   "nav_regular_growth": 10.34,
+   "as_of": "2026-11-30",
    "unhedged": [],
    "unhedged_long": 0,
    "unhedged_short": 0,
    "unhedged_count": 0,
-   "unhedged_note": "No unhedged derivative positions as on 31 Oct 2026. The fund uses derivatives only to hedge or earn income (covered calls 11.6% of net assets).",
+   "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The fund uses derivatives only to hedge or earn income (covered calls 19.01% of net assets).",
    "risk_band": 5,
    "benchmark_risk_band": 3,
    "name": "iSIF Equity Ex-Top 100 Long-Short Fund",
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
-   "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
+   "unhedged_source": "iSIF portfolio workbook, November 2026, reviewed for hedges",
    "unhedged_zero_since": "2026-09-30",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (81.37% gross, before options). Fixed income is T-bills 9.17% plus short-term debt and net current assets 9.46%.",
+   "split_source": "iSIF November 2026 workbook and factsheet (30 Nov 2026). Equity = stocks held less the part covered by written calls; Covered calls = holding weight x share of the stock covered by calls written (workbook Derivative sheet); Margin locked = margin maintained on futures and options, taken out of Fixed income. Exposure lines are on top of the 100%.",
    "exposure": {
     "items": [
      [
       "Equity held (not covered)",
-      69.95,
+      55.49,
       "eq"
      ],
      [
       "Equity covered by written calls",
-      11.42,
+      19.01,
       "eq"
      ],
      [
-      "Hedged by written calls and bought puts",
-      -9.07,
+      "Hedged by options and futures",
+      -24.24,
       "hd"
      ]
     ],
-    "net": 72.3,
-    "note": "Net equity of 72.3% is the AMC's own October figure: calls written (-11.75% of NAV) and puts bought (+2.59%) trim the 81.4% held. Mid caps are 44.5% and small caps 26.0% of NAV, large caps 10.8%."
+    "net": 50.26,
+    "note": "Net equity 50.26% on the workbook basis, against 74.5% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 64.09%."
    },
    "scheme_details": {
     "as_on": "2026-10-31",
@@ -6646,8 +6646,8 @@
     "benchmark_short": "Nifty 500 TRI",
     "strategy_type": "Open ended",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 9.74,
-    "ber_regular_pct": 1.69,
+    "nav_regular": 10.34,
+    "ber_regular_pct": 1.68,
     "exit_load": "1% of applicable NAV if the amount is redeemed or switched out within 1 month from allotment; nil after 1 month.",
     "exit_load_short": "1% if sold within 1 month, nil after",
     "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter; Rs. 10,000 for accredited investors",
@@ -6740,208 +6740,204 @@
      "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
      "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
     ]
-   }
+   },
+   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
   },
   "SIF-35": {
    "allocation": [
     [
      "eq",
-     67.7
+     64.56
     ],
     [
      "opt",
-     -2.6
+     -3.15
     ],
     [
      "fi",
-     34.65
+     39.38
     ],
     [
      "fut",
-     1.54
+     0.85
     ]
    ],
-   "net_assets_cr": 1667.06,
+   "net_assets_cr": 2010.09,
    "top_equity": [
     [
      "TVS Motor Company Ltd.",
      "Automobiles",
-     6.47
+     5.9
     ],
     [
      "Mahindra & Mahindra Ltd.",
      "Automobiles",
-     3.09
-    ],
-    [
-     "ICICI Bank Ltd.",
-     "Banks",
-     2.64
+     3.16
     ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     2.6
+     2.72
+    ],
+    [
+     "ICICI Bank Ltd.",
+     "Banks",
+     2.63
     ],
     [
      "Shadowfax Technologies Ltd",
      "Transport Services",
-     2.39
-    ],
-    [
-     "Maruti Suzuki India Ltd.",
-     "Automobiles",
-     2.38
+     2.57
     ],
     [
      "Axis Bank Ltd.",
      "Banks",
-     2.34
-    ],
-    [
-     "Interglobe Aviation Ltd.",
-     "Transport Services",
-     2.16
-    ],
-    [
-     "Tata Motors Ltd.",
-     "Agricultural, Commercial & Construction Vehicles",
-     2.11
+     2.22
     ],
     [
      "State Bank Of India",
      "Banks",
-     1.92
+     1.93
+    ],
+    [
+     "Tata Motors Ltd.",
+     "Agricultural, Commercial & Construction Vehicles",
+     1.9
+    ],
+    [
+     "Interglobe Aviation Ltd.",
+     "Transport Services",
+     1.82
+    ],
+    [
+     "Bajaj Finance Ltd.",
+     "Finance",
+     1.74
     ]
    ],
    "top_debt": [
     [
-     "Government Securities",
-     "SOV",
-     3.19
-    ],
-    [
      "Rural Electrification Corporation Ltd.",
      "CRISIL AAA",
-     3
+     2.5
+    ],
+    [
+     "Government Securities",
+     "SOV",
+     1.94
+    ],
+    [
+     "Persistent Systems Ltd.",
+     "CRISIL AA+",
+     1.65
     ],
     [
      "Piramal Capital & Housing Finance Ltd",
      "ICRA AA+",
-     1.5
+     1.24
     ],
     [
      "Cholamandalam Investment And Finance Company Ltd.",
      "ICRA AA+",
-     1.49
-    ],
-    [
-     "360 One Prime Ltd",
-     "ICRA AA",
-     1.48
+     1.24
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 67.7,
-   "equity_net_pct": 67,
-   "holdings_count": 102,
-   "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 166.61,
+   "equity_gross_pct": 64.56,
+   "equity_net_pct": 62.27,
+   "holdings_count": 103,
+   "turnover_ratio": 1.63,
+   "derivative_gross_exposure_cr": 80.43,
    "derivative_basis": "futures",
    "sectors": [
     [
-     "Automobiles",
-     12.36
+     "Banks",
+     10.91
     ],
     [
-     "Banks",
-     11.02
+     "Automobiles",
+     10.25
     ],
     [
      "Transport Services",
-     4.55
+     4.39
     ],
     [
      "Capital Markets",
-     4.25
+     4.33
     ],
     [
      "Consumer Durables",
-     4.01
+     4.1
     ],
     [
      "Other sectors",
-     31.51
+     30.59
     ]
    ],
    "split": [
     [
      "Equity",
-     62.29
-    ],
-    [
-     "Fixed income",
-     30.26
+     60.43
     ],
     [
      "Covered calls",
-     5.41
+     4.13
+    ],
+    [
+     "Fixed income",
+     34.34
     ],
     [
      "Margin locked",
-     2.04
+     1.1
     ],
     [
      "Long derivatives (exposure)",
-     1.54
+     0.85
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (67.7%), before futures and options hedges",
-   "nav_regular_growth": 10.1362,
-   "as_of": "2026-10-31",
+   "sector_note": "Share of the fund held in stocks (64.6%), before futures and options hedges",
+   "nav_regular_growth": 10.9785,
+   "as_of": "2026-11-30",
    "unhedged": [
     [
      "HDFC Life Insurance Company Ltd (futures)",
      "Insurance",
-     0.9
-    ],
-    [
-     "Nifty Bank (futures)",
-     "Index Futures",
-     0.64
+     0.85
     ]
    ],
-   "unhedged_long": 1.54,
+   "unhedged_long": 0.85,
    "unhedged_short": 0,
-   "unhedged_count": 2,
-   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 5.53% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (2.04% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0.38% of net assets.",
+   "unhedged_count": 1,
+   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 3.15% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (0% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0% of net assets.",
    "risk_band": 5,
    "benchmark_risk_band": 2,
    "name": "iSIF Hybrid Long-Short Fund",
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
-   "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (67.70% gross). Fixed income is debt holdings 29.91% (bonds, G-secs, T-bills, certificates of deposit, cash and TREPS) plus net current assets 2.39%.",
+   "unhedged_source": "iSIF portfolio workbook, November 2026, reviewed for hedges",
+   "split_source": "iSIF November 2026 workbook and factsheet (30 Nov 2026). Equity = stocks held less the part covered by written calls; Covered calls = holding weight x share of the stock covered by calls written (workbook Derivative sheet); Margin locked = margin maintained on futures and options, taken out of Fixed income. Exposure lines are on top of the 100%.",
    "exposure": {
     "items": [
      [
       "Equity held (not covered)",
-      62.29,
+      60.43,
       "eq"
      ],
      [
       "Equity covered by written calls",
-      5.41,
+      4.13,
       "eq"
      ],
      [
-      "Hedged by futures and options",
-      -0.7,
+      "Hedged by options and futures",
+      -2.29,
       "hd"
      ]
     ],
-    "net": 67,
-    "note": "Net equity of 67.0% is the AMC's own October figure, close to the 67.8% held: this fund stays near the top of its 65-75% equity range and hedges only lightly."
+    "net": 62.27,
+    "note": "Net equity 62.27% on the workbook basis, against 64.56% of equity held, as on 30 Nov 2026."
    },
    "scheme_details": {
     "as_on": "2026-10-31",
@@ -6951,8 +6947,8 @@
     "benchmark_short": "CRISIL Hybrid 50+50 Moderate",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 10.1362,
-    "ber_regular_pct": 1.79,
+    "nav_regular": 10.9785,
+    "ber_regular_pct": 1.75,
     "exit_load": "1% of applicable NAV if the amount is redeemed or switched out within 1 month from allotment; nil after 1 month.",
     "exit_load_short": "1% if sold within 1 month, nil after",
     "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter; Rs. 10,000 for accredited investors",
@@ -7094,274 +7090,275 @@
      "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
      "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
     ]
-   }
+   },
+   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
   },
   "SIF-124": {
    "allocation": [
     [
      "eq",
-     45.99
+     43.15
     ],
     [
      "opt",
-     -18.14
+     -25.25
     ],
     [
      "fi",
-     68.68
+     78.83
     ],
     [
      "invit",
-     3.46
+     3.16
     ],
     [
      "fut",
-     0.01
+     -2.4
     ]
    ],
-   "net_assets_cr": 1236.78,
+   "net_assets_cr": 1356.1,
    "top_equity": [
     [
      "HDFC Bank Ltd.",
      "Banks",
-     5.43
+     6.25
     ],
     [
      "Life Insurance Corporation of India",
      "Insurance",
-     4.49
-    ],
-    [
-     "Mahindra & Mahindra Ltd.",
-     "Automobiles",
-     2.91
-    ],
-    [
-     "ITC Ltd.",
-     "Diversified Fmcg",
-     2.22
-    ],
-    [
-     "Capital Infra Trust InvIT",
-     "InvIT",
-     1.69
-    ],
-    [
-     "Reliance Industries Ltd.",
-     "Petroleum Products",
-     1.6
-    ],
-    [
-     "Axis Bank Ltd.",
-     "Banks",
-     1.44
-    ],
-    [
-     "Bharti Airtel Ltd.",
-     "Telecom - Services",
-     1.43
+     4.38
     ],
     [
      "ICICI Bank Ltd.",
      "Banks",
-     1.42
+     3.16
+    ],
+    [
+     "Bharat Electronics Ltd.",
+     "Aerospace & Defense",
+     2.1
     ],
     [
      "Apollo Hospitals Enterprise Ltd.",
      "Healthcare Services",
-     1.37
+     2.01
+    ],
+    [
+     "Tata Steel Ltd.",
+     "Ferrous Metals",
+     1.91
+    ],
+    [
+     "Reliance Industries Ltd.",
+     "Petroleum Products",
+     1.89
+    ],
+    [
+     "Alkem Laboratories Ltd.",
+     "Pharmaceuticals & Biotechnology",
+     1.58
+    ],
+    [
+     "Capital Infra Trust InvIT",
+     "InvIT",
+     1.54
+    ],
+    [
+     "Bajaj Finserv Ltd.",
+     "Finance",
+     1.46
     ]
    ],
    "top_debt": [
     [
      "Government Securities",
      "SOV",
-     4.3
-    ],
-    [
-     "Aadhar Housing Finance Ltd.",
-     "ICRA AA+",
-     2.02
-    ],
-    [
-     "Piramal Capital & Housing Finance Ltd",
-     "ICRA AA+",
-     2.02
+     3.95
     ],
     [
      "182 Days Treasury Bills",
      "SOV",
-     2.02
+     2.84
     ],
     [
      "91 Days Treasury Bills",
      "SOV",
-     2.01
+     2.7
+    ],
+    [
+     "Torrent Power Ltd.",
+     "CRISIL AA+",
+     1.85
+    ],
+    [
+     "Persistent Systems Ltd.",
+     "CRISIL AA+",
+     1.85
     ]
    ],
    "top_shorts": [
     [
      "Gold (Mini).",
      "Gold",
-     -3.02
+     -2.49
     ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     -1.22
+     -1.4
     ],
     [
-     "ITC Ltd.",
-     "Diversified Fmcg",
-     -0.61
+     "Infosys Ltd.",
+     "It - Software",
+     -0.78
     ],
     [
-     "Ultratech Cement Ltd.",
-     "Cement & Cement Products",
-     -0.56
+     "NTPC Ltd.",
+     "Power",
+     -0.76
     ],
     [
-     "Mahindra & Mahindra Ltd.",
-     "Automobiles",
-     -0.53
+     "Reliance Industries Ltd.",
+     "Petroleum Products",
+     -0.74
     ]
    ],
-   "equity_gross_pct": 45.99,
-   "equity_net_pct": 25,
-   "holdings_count": 166,
-   "turnover_ratio": 1.72,
-   "derivative_gross_exposure_cr": 851.78,
+   "equity_gross_pct": 43.15,
+   "equity_net_pct": 11.24,
+   "holdings_count": 146,
+   "turnover_ratio": 2.24,
+   "derivative_gross_exposure_cr": 755.17,
    "derivative_basis": "futures",
    "sectors": [
     [
      "Banks",
-     9.54
+     9.69
     ],
     [
      "Insurance",
-     6.29
-    ],
-    [
-     "Diversified Fmcg",
-     3.54
-    ],
-    [
-     "Automobiles",
-     3.48
+     6.65
     ],
     [
      "Petroleum Products",
-     3.26
+     3.17
+    ],
+    [
+     "It - Software",
+     2.83
+    ],
+    [
+     "Pharmaceuticals & Biotechnology",
+     2.71
     ],
     [
      "Other sectors",
-     19.89
+     18.1
     ]
    ],
    "split": [
     [
-     "Fixed income",
-     46.62
+     "Equity",
+     10.33
     ],
     [
      "Covered calls",
-     31.67
+     32.82
     ],
     [
-     "Equity",
-     14.32
+     "Fixed income",
+     45.7
     ],
     [
      "Margin locked",
-     3.92
+     7.99
     ],
     [
      "InvITs",
-     3.47
+     3.16
     ],
     [
      "Commodity arbitrage (exposure)",
-     2.99
+     1.95
     ],
     [
      "Commodity derivatives (exposure)",
-     2.95
-    ],
-    [
-     "Short derivatives (exposure)",
-     0.88
+     1.97
     ],
     [
      "Long derivatives (exposure)",
-     0.49
+     1.17
+    ],
+    [
+     "Short derivatives (exposure)",
+     1.56
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (46.0%), before futures and options hedges",
-   "nav_regular_growth": 10.1728,
-   "as_of": "2026-10-31",
+   "sector_note": "Share of the fund held in stocks (43.1%), before futures and options hedges",
+   "nav_regular_growth": 10.4803,
+   "as_of": "2026-11-30",
    "unhedged": [
     [
-     "Gold (Mini). (futures)",
-     "Gold",
-     -3.02
-    ],
-    [
-     "Gold (Mini). (futures)",
-     "Gold",
-     2.99
-    ],
-    [
-     "Gold (1 KG-1000 GMS) Commodity December 2026 Future (futures)",
-     "Gold",
-     2.69
-    ],
-    [
-     "Bharti Airtel Ltd. (call written, not covered)",
-     "Telecom - Services",
-     -0.88
-    ],
-    [
-     "ICICI Bank Ltd. (futures)",
-     "Banks",
-     0.32
-    ],
-    [
-     "Silver Future ( 30 KGS ) Commodity Dec 2026 Future  $$ (futures)",
+     "Silver Future ( 30 KGS ) Commodity Mar 2027 Future  $$ (futures)",
      "Silver",
-     0.26
+     1.97
+    ],
+    [
+     "Gold (1 KG-1000 GMS) Commodity Feb 2027 Future (futures)",
+     "Gold",
+     1.95
+    ],
+    [
+     "Oil India Ltd. (futures)",
+     "Oil",
+     0.99
+    ],
+    [
+     "LTM Ltd. (call written, not covered)",
+     "It - Software",
+     -0.84
+    ],
+    [
+     "Oil India Ltd. (call written, not covered)",
+     "Oil",
+     -0.72
     ],
     [
      "HDFC Life Insurance Company Ltd (futures)",
      "Insurance",
-     0.17
+     0.18
     ]
    ],
-   "unhedged_long": 6.42,
-   "unhedged_short": 3.91,
-   "unhedged_count": 7,
-   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 34.53% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (9.03% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0.34% of net assets. Gold futures (long and short) are partly a spread within the same commodity.",
+   "unhedged_long": 5.09,
+   "unhedged_short": 1.56,
+   "unhedged_count": 6,
+   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 32.45% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (5.27% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0.22% of net assets.",
    "risk_band": 2,
    "benchmark_risk_band": 2,
    "name": "iSIF Active Asset Allocator Long-Short Fund",
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
-   "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026, as the AMC prints it. Futures, options and gold and silver futures are shown as exposure, not in the split.",
+   "unhedged_source": "iSIF portfolio workbook, November 2026, reviewed for hedges",
+   "split_source": "iSIF November 2026 workbook and factsheet (30 Nov 2026). Equity = stocks held less the part covered by written calls; Covered calls = holding weight x share of the stock covered by calls written (workbook Derivative sheet); Margin locked = margin maintained on futures and options, taken out of Fixed income. Exposure lines are on top of the 100%.",
    "exposure": {
     "items": [
      [
-      "Equity held",
-      45.99,
+      "Equity held (not covered)",
+      10.33,
       "eq"
      ],
      [
-      "Hedged by futures and options",
-      -20.99,
+      "Equity covered by written calls",
+      32.82,
+      "eq"
+     ],
+     [
+      "Hedged by options and futures",
+      -31.91,
       "hd"
      ]
     ],
-    "net": 25,
-    "note": "Net equity of 25.0% is the AMC's own October figure: stock futures sold and options written hedge more than half of the 46.1% equity held. Gold and silver futures add 2.9% of NAV."
+    "net": 11.24,
+    "note": "Net equity 11.24% on the workbook basis, against 43.15% of equity held, as on 30 Nov 2026."
    },
    "scheme_details": {
     "as_on": "2026-10-31",
@@ -7371,8 +7368,8 @@
     "benchmark_short": "50% Nifty 500 + 40% Debt + 7% Gold + 3% Silver",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 10.1728,
-    "ber_regular_pct": 1.59,
+    "nav_regular": 10.4803,
+    "ber_regular_pct": 1.56,
     "exit_load": "1% of applicable NAV if the amount is redeemed or switched out within 1 month from allotment; nil after 1 month.",
     "exit_load_short": "1% if sold within 1 month, nil after",
     "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter; Rs. 10,000 for accredited investors",
@@ -7515,194 +7512,199 @@
      "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
      "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
     ]
-   }
+   },
+   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
   },
   "SIF-126": {
    "allocation": [
     [
      "eq",
-     85.34
+     85.28
     ],
     [
      "opt",
-     -5.23
+     1.99
     ],
     [
      "fi",
-     19.89
+     12.73
     ],
     [
      "fut",
-     0.75
+     1.19
     ]
    ],
-   "net_assets_cr": 910.24,
+   "net_assets_cr": 1084.23,
    "top_equity": [
-    [
-     "Reliance Industries Ltd.",
-     "Petroleum Products",
-     4.08
-    ],
     [
      "Cummins India Ltd.",
      "Industrial Products",
-     3.89
-    ],
-    [
-     "Mahindra & Mahindra Ltd.",
-     "Automobiles",
-     2.92
-    ],
-    [
-     "Axis Bank Ltd.",
-     "Banks",
-     2.85
-    ],
-    [
-     "Shree Cements Ltd.",
-     "Cement & Cement Products",
-     2.75
-    ],
-    [
-     "Apollo Hospitals Enterprise Ltd.",
-     "Healthcare Services",
-     2.03
-    ],
-    [
-     "ICICI Bank Ltd.",
-     "Banks",
-     2.02
+     3.5
     ],
     [
      "Life Insurance Corporation of India",
      "Insurance",
-     1.89
+     3.4
+    ],
+    [
+     "Reliance Industries Ltd.",
+     "Petroleum Products",
+     3.24
+    ],
+    [
+     "Mahindra & Mahindra Ltd.",
+     "Automobiles",
+     3.02
+    ],
+    [
+     "Axis Bank Ltd.",
+     "Banks",
+     2.73
+    ],
+    [
+     "Shree Cements Ltd.",
+     "Cement & Cement Products",
+     2.63
+    ],
+    [
+     "PDS Ltd",
+     "Textiles & Apparels",
+     1.85
+    ],
+    [
+     "Apollo Hospitals Enterprise Ltd.",
+     "Healthcare Services",
+     1.83
     ],
     [
      "TD Power Systems Ltd.",
      "Electrical Equipment",
-     1.86
+     1.69
     ],
     [
-     "JSW Energy Ltd",
-     "Power",
-     1.74
+     "Varun Beverages Ltd.",
+     "Beverages",
+     1.4
     ]
    ],
    "top_debt": [
     [
      "182 Days Treasury Bills",
      "SOV",
-     1.1
+     1.19
     ],
     [
-     "364 Days Treasury Bills",
+     "182 Days Treasury Bills",
      "SOV",
-     1.1
-    ]
-   ],
-   "top_shorts": [
+     1.09
+    ],
     [
-     "Fortis Healthcare Ltd.",
-     "Healthcare Services",
-     -0.49
+     "91 Days Treasury Bills",
+     "SOV",
+     0.46
+    ],
+    [
+     "91 Days Treasury Bills",
+     "SOV",
+     0.27
     ]
    ],
-   "equity_gross_pct": 85.34,
-   "equity_net_pct": 81.4,
-   "holdings_count": 130,
-   "turnover_ratio": 1.29,
-   "derivative_gross_exposure_cr": 190.13,
+   "top_shorts": [],
+   "equity_gross_pct": 85.28,
+   "equity_net_pct": 78.22,
+   "holdings_count": 117,
+   "turnover_ratio": 1.62,
+   "derivative_gross_exposure_cr": 170.41,
    "derivative_basis": "futures",
    "sectors": [
     [
      "Industrial Products",
-     9.71
+     10.62
     ],
     [
-     "Power",
-     8.36
-    ],
-    [
-     "Petroleum Products",
-     6.17
-    ],
-    [
-     "Banks",
-     5.72
+     "Electrical Equipment",
+     6.1
     ],
     [
      "Healthcare Services",
-     5.42
+     4.94
+    ],
+    [
+     "Cement & Cement Products",
+     4.83
+    ],
+    [
+     "Banks",
+     4.55
     ],
     [
      "Other sectors",
-     49.97
+     54.24
     ]
    ],
    "split": [
     [
      "Equity",
-     73.02
+     79.06
     ],
     [
      "Covered calls",
-     12.32
-    ],
-    [
-     "Margin locked",
-     7.69
+     6.22
     ],
     [
      "Fixed income",
-     6.97
+     12.61
+    ],
+    [
+     "Margin locked",
+     2.11
     ],
     [
      "Long derivatives (exposure)",
-     1.24
+     1.19
     ]
    ],
    "sector_note": "Share of the fund held in stocks (85.3%), before futures and options hedges",
-   "nav_regular_growth": 10.27,
-   "as_of": "2026-10-31",
+   "nav_regular_growth": 10.98,
+   "as_of": "2026-11-30",
    "unhedged": [
     [
      "HDFC Life Insurance Company Ltd (futures)",
      "Insurance",
-     1.24
+     1.19
     ]
    ],
-   "unhedged_long": 1.24,
+   "unhedged_long": 1.19,
    "unhedged_short": 0,
    "unhedged_count": 1,
-   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 12.13% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (3.07% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0.18% of net assets.",
+   "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Not counted: calls written on shares the fund holds (covered calls, 6.2% of net assets), short futures against holdings and puts bought on shares it holds (protection). Also not counted: puts bought on shares or an index it does not hold (4.51% at exposure value): the most the fund can lose on a bought put is the premium, and the AMC puts all its non-hedging options at about 0.16% of net assets.",
    "risk_band": 5,
    "benchmark_risk_band": 3,
    "name": "iSIF Equity Long-Short Fund",
    "source": "ICICI Prudential Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.isif.icicipruamc.com/media-center/downloads",
-   "unhedged_source": "iSIF portfolio workbook, October 2026, reviewed for hedges",
-   "split_source": "iSIF factsheet and monthly workbook, 31 Oct 2026. Equity is the AMC's equity shares line (85.34% gross). Fixed income is T-bills 2.19% plus short-term debt and net current assets 12.46%.",
+   "unhedged_source": "iSIF portfolio workbook, November 2026, reviewed for hedges",
+   "split_source": "iSIF November 2026 workbook and factsheet (30 Nov 2026). Equity = stocks held less the part covered by written calls; Covered calls = holding weight x share of the stock covered by calls written (workbook Derivative sheet); Margin locked = margin maintained on futures and options, taken out of Fixed income. Exposure lines are on top of the 100%.",
    "exposure": {
     "items": [
      [
       "Equity held (not covered)",
-      73.02,
+      79.06,
       "eq"
      ],
      [
       "Equity covered by written calls",
-      12.32,
+      6.22,
       "eq"
      ],
      [
       "Hedged by options and futures",
-      -3.94,
+      -7.06,
       "hd"
      ]
     ],
-    "net": 81.4,
-    "note": "Net equity of 81.4% is the AMC's own October figure, against 85.9% of equity held. Large caps 39.4% gross (34.5% net), mid caps 15.2%, small caps 30.7% of NAV."
+    "net": 78.22,
+    "note": "Net equity 78.22% on the workbook basis, against 85.28% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 88.45%."
    },
    "scheme_details": {
     "as_on": "2026-10-31",
@@ -7712,8 +7714,8 @@
     "benchmark_short": "Nifty 500 TRI",
     "strategy_type": "Open ended",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 10.27,
-    "ber_regular_pct": 1.94,
+    "nav_regular": 10.98,
+    "ber_regular_pct": 1.88,
     "exit_load": "1% of applicable NAV if the amount is redeemed or switched out within 1 month from allotment; nil after 1 month.",
     "exit_load_short": "1% if sold within 1 month, nil after",
     "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter; Rs. 10,000 for accredited investors",
@@ -7796,7 +7798,8 @@
      "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
      "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
     ]
-   }
+   },
+   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
   },
   "SIF-80": {
    "allocation": [
