@@ -1,5 +1,23 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 10:10 Lisbon time (second follow-up, the funds Ashish asked me to retry)
+Result: 4 more funds updated; facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line). 27 of 38 funds in facts.json are now on 30 Nov 2026 (28 of 40 counting the two not yet tracked).
+
+**Updates found and made**
+- Franklin SIF-96 (Rs 235.68 cr): 30 Nov .xls read with SheetJS. Equity 99.24 / Fixed income 0.76. The workbook states no outstanding derivatives, so unhedged is 0/0.
+- Invesco Summit Active Asset Allocator SIF-177 (Rs 343.16 cr): 30 Nov workbook, hand-built split Equity 54.01 / Arbitrage 14.22 / Silver 6.40 / Gold 4.61 / Fixed income 10.74 / Margin locked 10.02 plus Commodity arbitrage exposure 11.01. Risk band still null. November factsheet not out.
+- Tata Titanium Active Asset Allocator SIF-169 (Rs 505.61 cr, PDF 505.6 agrees): AMC portfolio-summary split Fixed income 42.3 / Covered calls 27.1 / Commodity arbitrage 12.5 / Arbitrage 9.6 / InvITs 8.5. Risk band still null (Tata gauge is an image).
+- Kotak Infinity Hybrid SIF-146 (Rs 4,651.15 cr): Excel and factsheet both loaded. Split as printed: Fixed income 45.12 / Covered calls 18.53 / Arbitrage 11.19 / Cash and others 8.37 / Special situations 5.67 / Other derivative strategies 5.24 / REITs 3.06 / InvITs 2.82 plus Long derivatives exposure 5.37. BER 1.63, NAV 10.6299, debt quants and rating mix updated, factsheet_only removed. Open point: workbook non-hedging futures add to 5.37 but the file total says 5.17. Strategy overview, scheme details and risk band are still October.
+
+**Fails (with proposed Resolution)**
+| AMC / fund | What failed | Proposed resolution |
+|---|---|---|
+| Jio Prism SIF-138 | Month selector would not switch to November in the browser pane | Next run: try the portfolio API directly from the page, or ask Ashish for the Nov workbook |
+| AlphaGrep Eminence SIF-183 | Portfolio tab says no portfolio for the selected month | Retry next run |
+| HDFC H-SIF SIF-192 | New AMC, site not located; first month-end is 31 Dec | Find the site before 31 Dec |
+| Edelweiss, SBI Magnum, 360 ONE, qsif, Mahindra, Arthaya | Not re-opened in the follow-ups | Full sweep next run |
+| iSIF, Apex, Kotak commentary | Commentary, key details and risk band still October | Refresh from the Nov / Dec factsheets next run |
+
 ## 2026-12-10 09:40 Lisbon time (follow-up to the 09:15 entry, loads Ashish asked for)
 Result: 6 more funds updated; facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line). Now 24 of 40 funds (60%) are on 30 Nov 2026.
 
