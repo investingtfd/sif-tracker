@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:56:37.299Z",
+ "updated_at": "2026-12-10T15:52:29.272Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -776,212 +776,213 @@
    "allocation": [
     [
      "eq",
-     68.17
+     69.3
     ],
     [
      "fi",
-     31.83
+     30.7
     ],
     [
      "fut",
-     -26.74
+     -23.36
     ]
    ],
-   "net_assets_cr": 399.07,
+   "net_assets_cr": 420.78,
    "top_equity": [
+    [
+     "Bajaj Finance Ltd.",
+     "Finance",
+     5.21
+    ],
     [
      "ICICI Bank Ltd.",
      "Banks",
-     3.97
+     4.54
+    ],
+    [
+     "Infosys Ltd.",
+     "IT - Software",
+     3.05
     ],
     [
      "Reliance Industries Ltd.",
      "Petroleum Products",
-     3.6
-    ],
-    [
-     "Bajaj Finance Ltd.",
-     "Finance",
-     3.46
+     2.99
     ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     2.96
+     2.57
     ],
     [
      "Tata Steel Ltd.",
      "Ferrous Metals",
-     2.52
-    ],
-    [
-     "Adani Ports and Special Economic Zone Ltd.",
-     "Transport Infrastructure",
-     2.16
-    ],
-    [
-     "Tata Consumer Products Ltd.",
-     "Agricultural Food & other Products",
-     2.15
-    ],
-    [
-     "Bharti Airtel Ltd.",
-     "Telecom - Services",
-     2.11
+     2.36
     ],
     [
      "State Bank of India",
      "Banks",
-     2.04
+     2.35
     ],
     [
      "ITC Ltd.",
      "Diversified FMCG",
-     2.03
+     2.26
+    ],
+    [
+     "Tata Consumer Products Ltd.",
+     "Agricultural Food & other Products",
+     2.21
+    ],
+    [
+     "Bharti Airtel Ltd.",
+     "Telecom - Services",
+     2.18
     ]
    ],
    "top_debt": [
     [
      "6.36% Government of India (MD 16/02/2031)",
      "Sovereign",
-     6.07
+     5.79
     ],
     [
      "7.35% Bharti Telecom Ltd. (MD 15/10/2027)",
      "CRISIL AAA",
-     3.71
-    ],
-    [
-     "8.60% Muthoot Finance Ltd. (MD 02/03/2028)",
-     "CRISIL AA+",
-     2.49
+     3.52
     ],
     [
      "364 Days Treasury Bills (MD 17/12/2026)",
      "Sovereign",
-     2.49
+     2.37
+    ],
+    [
+     "8.60% Muthoot Finance Ltd. (MD 02/03/2028)",
+     "CRISIL AA+",
+     2.36
     ],
     [
      "7.60% Poonawalla Fincorp Ltd. (MD 28/05/2027)",
      "CRISIL AAA",
-     1.24
+     1.18
     ]
    ],
    "top_shorts": [
     [
      "Bajaj Finance Ltd.",
      "",
-     -2.22
+     -2.45
     ],
     [
      "ICICI Bank Ltd.",
      "",
-     -2.13
+     -2.4
     ],
     [
      "Tata Steel Ltd.",
      "",
-     -2.02
+     -1.89
     ],
     [
-     "Maruti Suzuki India Ltd.",
+     "JSW Steel Ltd.",
      "",
-     -1.78
+     -1.85
     ],
     [
-     "Cipla Ltd.",
+     "Interglobe Aviation Ltd.",
      "",
      -1.75
     ]
    ],
-   "equity_gross_pct": 68.17,
-   "equity_net_pct": 41.43,
-   "holdings_count": 128,
-   "turnover_ratio": 3.3,
-   "derivative_gross_exposure_cr": 138.6,
+   "equity_gross_pct": 69.3,
+   "equity_net_pct": 45.94,
+   "holdings_count": 132,
+   "turnover_ratio": 3.98,
+   "derivative_gross_exposure_cr": 130.2,
    "derivative_basis": "futures",
    "risk_band": 1,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
-     11.35
+     12.13
     ],
     [
      "Finance",
-     5.93
-    ],
-    [
-     "Automobiles",
-     5.61
+     6.06
     ],
     [
      "Pharmaceuticals & Biotechnology",
-     4.57
+     5.19
     ],
     [
-     "Ferrous Metals",
-     4.33
+     "IT - Software",
+     4.95
+    ],
+    [
+     "Automobiles",
+     4.3
     ],
     [
      "Other sectors",
-     36.39
+     36.68
     ]
    ],
    "split": [
     [
      "Equity",
-     37.53
+     42.26
     ],
     [
      "Arbitrage",
-     30.64
+     27.04
     ],
     [
      "Fixed income",
-     23.35
-    ],
-    [
-     "Margin locked",
-     8.48
+     30.7
     ],
     [
      "Long derivatives (exposure)",
-     4
+     3.79
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (68.2%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (69.3%), before futures and options hedges",
    "unhedged": [
+    [
+     "Tech Mahindra Ltd. (futures)",
+     "IT - Software",
+     2.04
+    ],
     [
      "Bank Nifty Index (futures)",
      "",
-     1.65
+     0.55
     ],
     [
      "Nifty Index (futures)",
      "",
-     1.05
+     0.4
     ],
     [
-     "Eternal Ltd. (futures)",
-     "Retailing",
-     1.04
+     "ITC Ltd. (futures)",
+     "Diversified FMCG",
+     0.36
     ],
     [
-     "Hindalco Industries Ltd. (futures)",
-     "Non - Ferrous Metals",
-     0.25
+     "Laurus Labs Ltd. (futures)",
+     "",
+     0.23
     ]
    ],
-   "unhedged_long": 4,
+   "unhedged_long": 3.79,
    "unhedged_short": 0,
-   "unhedged_count": 4,
-   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets. Bought put options on stocks the fund holds (27 positions) are protection and are left out.",
+   "unhedged_count": 6,
+   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets. Bought put options on stocks the fund holds (28 positions) are protection and are left out.",
    "name": "Platinum Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Mirae Asset Mutual Fund monthly portfolio disclosure",
    "source_url": "https://platinumsif.miraeassetmf.co.in/forms-downloads/regulatory/portfolio",
-   "split_source": "Mirae portfolio workbook, 31 Oct 2026. Calls written on part of the equity are not split out, as only contract counts are given.",
+   "split_source": "Mirae portfolio workbook, 30 Nov 2026 (same layout as 31 Oct). Calls written on part of the equity are not split out, as only contract counts are given.",
    "strategy_overview": {
     "as_on": "2026-09-30",
     "source": "Platinum SIF factsheet, September 2026 data (fund manager commentary)",
@@ -5668,149 +5669,155 @@
    "allocation": [
     [
      "eq",
-     86.17
+     91.11
     ],
     [
      "fi",
-     13.83
+     8.89
     ],
     [
      "fut",
-     2.5
+     8.15
     ]
    ],
-   "net_assets_cr": 224.7,
+   "net_assets_cr": 239.12,
    "top_equity": [
     [
-     "ICICI Bank Limited",
+     "HDFC Bank Limited",
      "Banks",
-     9.62
+     8.65
     ],
     [
      "Reliance Industries Limited",
      "Petroleum Products",
-     8.2
-    ],
-    [
-     "HDFC Bank Limited",
-     "Banks",
-     7.49
+     7.83
     ],
     [
      "Bharti Airtel Limited",
      "Telecom - Services",
-     6.28
+     5.62
     ],
     [
      "State Bank of India",
      "Banks",
-     4.4
+     4.07
     ],
     [
      "Axis Bank Limited",
      "Banks",
-     3.83
+     3.43
     ],
     [
-     "Kotak Mahindra Bank Limited",
+     "Infosys Limited",
+     "IT - Software",
+     2.77
+    ],
+    [
+     "ICICI Bank Limited",
      "Banks",
-     2.11
+     2.6
     ],
     [
-     "BSE Limited",
+     "National Stock Exchange Of India Ltd",
      "Capital Markets",
-     2.06
+     2.46
     ],
     [
      "Tata Consultancy Services Limited",
      "IT - Software",
-     1.91
+     2.23
     ],
     [
-     "Mahindra & Mahindra Limited",
-     "Automobiles",
-     1.85
+     "Tech Mahindra Limited",
+     "IT - Software",
+     2.04
     ]
    ],
    "top_debt": [
     [
      "91 Days Tbill (MD 24/12/2026)",
      "Sovereign",
-     4.41
+     4.17
     ]
    ],
    "top_shorts": [],
-   "equity_gross_pct": 86.17,
-   "equity_net_pct": 88.67,
-   "holdings_count": 60,
+   "equity_gross_pct": 91.11,
+   "equity_net_pct": 99.26,
+   "holdings_count": 95,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 5.61,
+   "derivative_gross_exposure_cr": 19.49,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
      "Banks",
-     29.41
-    ],
-    [
-     "Petroleum Products",
-     8.2
+     23.2
     ],
     [
      "IT - Software",
-     7.98
+     10.03
+    ],
+    [
+     "Petroleum Products",
+     7.83
+    ],
+    [
+     "Pharmaceuticals & Biotechnology",
+     6.9
     ],
     [
      "Telecom - Services",
-     6.37
-    ],
-    [
-     "Healthcare Services",
-     5.28
+     5.62
     ],
     [
      "Other sectors",
-     28.93
+     37.54
     ]
    ],
    "split": [
     [
      "Equity",
-     86.17
+     91.11
     ],
     [
      "Fixed income",
-     13.32
-    ],
-    [
-     "Margin locked",
-     0.51
+     8.89
     ],
     [
      "Long derivatives (exposure)",
-     2.5
+     8.16
     ]
    ],
    "sector_note": "Share of the fund held in stocks (86.17%), before futures and options hedges",
    "unhedged": [
     [
-     "Eternal Limited (futures)",
-     "Retailing",
-     1.6
+     "ICICI Bank Limited (futures)",
+     "Banks",
+     3.4
+    ],
+    [
+     "ITC Limited (futures)",
+     "Diversified FMCG",
+     2.81
     ],
     [
      "Larsen & Toubro Limited (futures)",
      "Construction",
-     0.9
+     1.42
+    ],
+    [
+     "Mahindra & Mahindra Limited (futures)",
+     "Automobiles",
+     0.53
     ]
    ],
-   "unhedged_long": 2.5,
+   "unhedged_long": 8.16,
    "unhedged_short": 0,
-   "unhedged_count": 2,
+   "unhedged_count": 4,
    "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "Diviniti Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "ITI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://sif.itiamc.com/Disclosure?category=PORTFOLIO%20DISCLOSURES",
    "strategy_overview": {
@@ -5848,7 +5855,7 @@
      }
     ]
    },
-   "split_source": "ITI portfolio workbook, 31 Oct 2026. Derivative lines are exposure on top of the 100%."
+   "split_source": "ITI portfolio workbook, 30 Nov 2026. Derivative lines are exposure on top of the 100%."
   },
   "SIF-13": {
    "allocation": [
