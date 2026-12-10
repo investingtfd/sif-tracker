@@ -1,5 +1,28 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 22:28 Lisbon time (qsif split reconciled to Excel and December factsheet, Ashish's request)
+Result: 5 qsif funds corrected (SIF-3, 7, 25, 93, 117); facts.json committed and verified (38 funds, splits add to 99.99-100).
+
+**What was wrong:** the earlier splits mixed three things. SIF-93 and SIF-7 showed the AMC's pie plus a cash line plus "Long/Short derivatives (exposure)" lines taken from older months (SIF-93 long 5.1 / short 4.5 against real month-end 26.25 / 2.87), so the donut added to 109.6. SIF-3, 25 and 117 still carried 30 Sep splits (the split_source said so).
+
+**Reconciliation (Excel against the December factsheet, % of NAV)**
+- SIF-93: AMC pie is four slices (Equity 51.5, ETCDs 11.05, Covercall 3.4, Debt 8.1 = 74.05; cash is not shown). Excel: shares 37.26 + long stock futures 14.75 = 52.01 (pie 51.5); silver 9.36 + gold 2.14 = 11.50 (pie 11.05, factsheet text "11%"); money market 8.09 (pie Debt 8.1); ITC calls written cover about 3.2% (pie 3.4); TREPS 49.81 + net current assets 4.83 sit under the derivative margin. Short: Ashok Leyland future 2.87 only. Differences of 0.2-0.5 are chart rounding and valuation timing.
+- SIF-7: pie Equity 62.0 = shares 42.44 + long futures 18.33 + REIT 1.03 (61.8); Debt 24.9 = debt 0.94 + money market 23.95; InvITs 5.9 = 5.86.
+- SIF-3, 25, 117: the factsheet prints no asset chart, so the split is the Excel's own, funded basis: SIF-3 Equity 67.86 / Fixed income and cash 32.13; SIF-25 73.10 / 26.90; SIF-117 Equity 63.06, Arbitrage (hedged equity) 6.08 (Biocon), Fixed income and cash 30.86.
+
+**Changes**
+- Fixed income and cash are clubbed into one line "Fixed income and cash" in all five (cash, TREPS and T-bills all earn interest).
+- SIF-93: gold and silver long futures are separate split lines (Silver futures 9.00, Gold futures 2.05, the AMC's 11.05 in the Excel's weights) and separate items on the unhedged card.
+- The "Long/Short derivatives (exposure)" lines are removed from every split. Month-end shorts and longs live on the new exposure cards and the unhedged cards: SIF-93 equity net 49.14 (was 60.61, which wrongly included commodities), SIF-7 57.15, SIF-3 86.83, SIF-25 84.20, SIF-117 82.06. The AMC's November average net exposure is quoted in each note.
+- Strategy overview buckets re-matched to the new labels (each label matches one bucket).
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Help marks missing | All five | New labels "Fixed income and cash", "Silver futures", "Gold futures" have no entry in the page 896 glossary | Needs Ashish: sign in to wp-admin so the next run adds them |
+| 2 | Risk bands not re-read | qsif | Gauge is an image; kept 3, 3, 4, 3, 3 | Will retry automatically next run |
+| 3 | SIF-3/25/117 split is the Excel's basis, not an AMC pie | qsif | Factsheet prints no asset chart for these funds | Will retry automatically next run |
+
 ## 2026-12-10 22:18 Lisbon time (qsif Excel loaded at Ashish's request)
 Result: 5 funds updated (qsif); facts.json committed and verified (38 funds, no set risk_band went null).
 
