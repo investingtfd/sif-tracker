@@ -1,5 +1,57 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 15:55 Lisbon time (catch-up)
+Result: 3 funds updated (DynaSIF); facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line).
+
+**Updates found and made**
+- DynaSIF Equity Long-Short SIF-55 (Rs 433.17 cr), Active Asset Allocator SIF-87 (Rs 453.83 cr), Equity Ex-Top 100 SIF-143 (Rs 460.11 cr): 30 Nov 2026 Excel (Dyna_SIF_Monthly_Portfolio_Nov_26_Final.xlsx, now monthly, sheets renamed from DS01-03) loaded, replacing the October factsheet figures. Unhedged cards rebuilt by TU.finalize: SIF-55 long 3.78 / short 4.28 (net -0.50, AMC -0.5%), SIF-143 long 0 / short 1.84 (AMC -1.84%), SIF-87 long 7.07 / short 2.03.
+
+**Updates available but not made, or only partly made**
+- DynaSIF: the November factsheet is not out (newest is 31 Oct), so key details, strategy overview and risk band stay at October and the split is the loader's, not refined to AMC buckets.
+- Edelweiss SIF-122, Prism SIF-138, Arthaya SIF-114, Mahindra SIF-174: see Fails.
+
+### Data completeness
+Up to date: 30 of 38 tracked SIF funds have data as on 30 Nov 2026 (30 of 40 counting the two not yet tracked, 75%); 10 of those are factsheet only.
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-122 | Altiva | 31 Oct 2026 | Not re-opened in this catch-up |
+| SIF-138 | Prism | 31 Oct 2026 | Month selector would not switch to Nov earlier today; not retried |
+| SIF-40 | Arudha | 15 Oct 2026 | Arudha newest monthly file is still 30 Sep (fortnightly 15 Oct posted); no Oct or Nov monthly |
+| SIF-62 | Arudha | 31 Oct 2026 | Same: no newer monthly file on the page |
+| SIF-114 | Arthaya | 30 Sep 2026 | unionmf.com refused to open in the browser pane |
+| SIF-174 | Mahindra | 31 Oct 2026 | Site sits behind a legal-declaration gate; auto-mode refused my click, so not read |
+| SIF-183, SIF-192 | AlphaGrep, HDFC | not in tracker yet | No portfolio found earlier today; not re-checked |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Page would not open | Arthaya SIF-114 | unionmf.com navigation denied or failed | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads, the next run reads it |
+| 2 | Disclaimer click refused | Mahindra SIF-174 | Auto mode blocked ticking the US-person declaration | Needs Ashish: tick the declaration once in the browser pane at mahindramanulife.com/msif/downloads, then the next run reads the workbook |
+| 3 | Unhedged card disagrees with AMC total | DynaSIF SIF-87 | AMC prints non-hedging futures -0.54% but its futures table is empty; card shows gold and silver futures net +5.04 | Will retry automatically next run (review against the factsheet) |
+| 4 | Not re-opened | Edelweiss, Prism | Catch-up pass ran out of time | Will retry automatically next run |
+| 5 | REIT and InvIT split not separated | DynaSIF SIF-87 | TU.trusts returned ticker codes and weights that do not add up | Will retry automatically next run (hand split) |
+
+### AMC by AMC (catch-up: only AMCs checked)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| 360 ONE DynaSIF | 55, 87, 143 | 30 Nov 2026 | 🟩 100% | yes | 30 Nov 2026 | 31 Oct 2026 | loaded from Excel | 50% -> 100% |
+| Arudha | 40, 62 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep 2026 monthly (fortnightly 15 Oct) | Sep 2026 | nothing new | none |
+| Arthaya | 114 | 30 Sep 2026 | 🟥 0% | blocked | n/a | n/a | skipped: page would not open | none |
+| Mahindra | 174 | 31 Oct 2026 | 🟥 0% | opened, gated | not read | not read | skipped: declaration gate | none |
+other AMCs: unchanged since the earlier run today (Edelweiss and Prism not re-opened).
+
+Industry AUM (AMFI): not re-checked in this pass.
+Strategy-split check (Step 3g): not run in this pass.
+Key-details check (Step 3h): not run for the three DynaSIF funds, November factsheet not out.
+
+### Funds changed
+| Fund | Source | as_of | Size (Rs cr) | Risk band | Unhedged long/short | Other |
+|---|---|---|---|---|---|---|
+| SIF-55 | Excel | 2026-10-31 -> 2026-11-30 | 401.25 -> 433.17 | 5 -> 5 | 6.62/5.88 -> 3.78/4.28 | factsheet_only, stale_sections removed |
+| SIF-87 | Excel | 2026-10-31 -> 2026-11-30 | 428.22 -> 453.83 | 2 -> 2 | 6.94/0 -> 7.07/2.03 | factsheet exposure card removed |
+| SIF-143 | Excel | 2026-10-31 -> 2026-11-30 | 401.07 -> 460.11 | 5 -> 5 | 0/1.89 -> 0/1.84 | factsheet_only, stale_sections removed |
+
 ## 2026-12-10 15:52 Lisbon time (catch-up)
 Result: 2 funds updated from the November Excel; facts.json committed and verified (38 funds, no risk_band lost, no Mutual fund units line). 29 of 38 funds in facts.json (29 of 40 counting the two not yet tracked) are now on 30 Nov 2026.
 
