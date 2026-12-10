@@ -9,7 +9,9 @@ A = TOOL / 'assets'; OUT = ROOT / 'site' / 'daily'; OUT.mkdir(parents=True, exis
 NM = TOOL / 'node_modules' / '@fontsource'; L = str(ROOT / 'site')
 d = json.load(open(ROOT / 'site' / 'data.json')); F = json.load(open(ROOT / 'site' / 'facts.json'))['funds']
 
-LOGO = {'SUMMIT SIF': 'logo-summit-sif.png', 'SUMMIT SIF': 'logo-summit-sif.png', 'Altiva SIF': 'logo-altiva-sif.svg', 'Magnum SIF': 'logo-magnum-sif.png', 'qsif SIF': 'logo-quant.png', 'iSIF SIF': 'logo-icici-prudential.png', 'Titanium SIF': 'logo-titanium-sif.webp', 'RedHex SIF': 'logo-hsbc.svg', 'Prism SIF': 'logo-jio-blackrock.svg', 'Platinum SIF': 'logo-platinum-sif.svg', 'Arudha SIF': 'logo-bandhan.png', 'Apex SIF': 'logo-apex-sif.jpg', 'Infinity SIF': 'logo-kotak.svg', 'Sapphire SIF': 'logo-sapphire-sif.png', 'Diviniti SIF': 'logo-iti.png', 'WSIF': 'logo-the-wealth-company.svg', 'DynaSIF SIF': 'logo-360-one.svg', 'Arthaya SIF': 'logo-union.png', 'Mahindra Manulife Mutual Fund': 'logo-mahindra-manulife.svg', 'Sundaram Mutual Fund': 'logo-sundaram.png', 'Eminence SIF': 'logo-alphagrep.png'}
+# Risk bands (AMC-declared) for funds whose facts entry has none yet: SIFscan fund pages, 10 Dec 2026; H-SIF Hybrid per Ashish (13 Nov, riskometer)
+RISK_FALLBACK = {'SIF-169': 2, 'SIF-174': 5, 'SIF-177': 3, 'SIF-183': 2, 'SIF-192': 2}
+LOGO = {'SUMMIT SIF': 'logo-summit-sif.png', 'SUMMIT SIF': 'logo-summit-sif.png', 'Altiva SIF': 'logo-altiva-sif.svg', 'Magnum SIF': 'logo-magnum-sif.png', 'qsif SIF': 'logo-quant.png', 'iSIF SIF': 'logo-icici-prudential.png', 'Titanium SIF': 'logo-titanium-sif.webp', 'RedHex SIF': 'logo-hsbc.svg', 'Prism SIF': 'logo-jio-blackrock.svg', 'Platinum SIF': 'logo-platinum-sif.svg', 'Arudha SIF': 'logo-bandhan.png', 'Apex SIF': 'logo-apex-sif.jpg', 'Infinity SIF': 'logo-kotak.svg', 'Sapphire SIF': 'logo-sapphire-sif.png', 'Diviniti SIF': 'logo-iti.png', 'WSIF': 'logo-the-wealth-company.svg', 'DynaSIF SIF': 'logo-360-one.svg', 'Arthaya SIF': 'logo-union.png', 'Mahindra Manulife Mutual Fund': 'logo-mahindra-manulife.svg', 'Sundaram Mutual Fund': 'logo-sundaram.png', 'Eminence SIF': 'logo-alphagrep.png', 'H-SIF': 'logo-hdfc.png'}
 BRAND = {'Altiva SIF': 'Altiva', 'Magnum SIF': 'Magnum', 'qsif SIF': 'qsif', 'iSIF SIF': 'iSIF', 'Titanium SIF': 'Titanium', 'RedHex SIF': 'RedHex', 'Prism SIF': 'Prism', 'Platinum SIF': 'Platinum', 'Arudha SIF': 'Arudha', 'Apex SIF': 'Apex', 'Infinity SIF': 'Infinity', 'Sapphire SIF': 'Sapphire', 'Diviniti SIF': 'Diviniti', 'WSIF': 'WSIF', 'DynaSIF SIF': 'DynaSIF', 'Arthaya SIF': 'Arthaya', 'SUMMIT SIF': 'Summit', 'Mahindra Manulife Mutual Fund': 'MSIF', 'Sundaram Mutual Fund': 'Sundaram', 'Eminence SIF': 'Eminence'}
 
 def cat(c):
@@ -52,7 +54,7 @@ for s in d['schemes']:
     r['nav'] = sr[-1][1]; r['inc'] = datetime.date.fromisoformat(sr[0][0])
     r['last'] = last; r['days'] = (last - datetime.date.fromisoformat(sr[0][0])).days
     fa = F.get(s['scheme_code'], {})
-    r['asof'] = fa.get('as_of'); r['aum'] = fa.get('net_assets_cr'); r['risk'] = fa.get('risk_band')
+    r['asof'] = fa.get('as_of'); r['aum'] = fa.get('net_assets_cr'); r['risk'] = fa.get('risk_band') or RISK_FALLBACK.get(s['scheme_code'])
     r['ul'] = fa.get('unhedged_long'); r['us'] = fa.get('unhedged_short'); r['uc'] = fa.get('unhedged_count')
     if s['provider'] == 'Apex SIF' and (fa.get('as_of') or '') <= '2026-09-30': r['ul'] = r['us'] = r['uc'] = None  # held back until Apex's October portfolio is loaded
     nm = s['scheme_name']
@@ -92,7 +94,7 @@ def ixrow(k):
     r['1D'] = f(sr[-2]); ref = on_or_before(sr, (last - datetime.timedelta(days=7)).isoformat()); r['1W'] = f(ref)
     for kk, m in (('1M', 1), ('3M', 3), ('6M', 6)): r[kk] = f(on_or_before(sr, minus_months(last, m).isoformat()))
     r['nav'] = sr[-1][1]; r['name'] = IX[k]['name']; r['d'] = last; return r
-IXR = [ixrow(k) for k in ('nifty100', 'midsmall400') if k in IX]  # Nifty 100 + Nifty MidSmallcap 400
+IXR = [ixrow(k) for k in ('nifty100', 'nifty500', 'midsmall400') if k in IX]  # Nifty 100 + Nifty 500 + Nifty MidSmallcap 400
 
 INK, PAPER, CARD, GRN, RED, MU, LINE = '#14221e', '#f6f2e8', '#ffffff', '#1f6f5c', '#b6452c', '#5a6a65', '#e4dcc6'
 def tint(v, col):
@@ -124,7 +126,7 @@ def age(r):
 COLS = [('INCEPTION', 78), ('RISK', 44), ('NAV ₹', 66), ('1D', 56), ('1W', 60), ('1M', 56), ('3M', 56), ('6M', 56), ('SINCE START', 72), ('ANNUAL-ISED', 78), ('SD %', 56), ('UNHEDGED %', 98), ('PORTFOLIO', 76), ('AUM ₹CR', 68)]
 HEAD = f"<div class='th'><div style='width:44px'>RANK</div><div style='width:52px'></div><div style='width:122px'>FUND</div>" + ''.join(f"<div class='hc' style='width:{w}px;{'color:#fff;background:'+GRN+';' if t=='1W' else ''}'>{t}</div>" for t, w in COLS) + "</div>"
 TITLE = {'Equity Ex-Top 100': 'Equity Ex-Top 100 Long-Short', 'Equity': 'Equity Long-Short', 'Sector Rotation': 'Sector Rotation Long-Short', 'Hybrid': 'Hybrid Long-Short', 'Active Asset Allocator': 'Active Asset Allocator Long-Short'}
-AMC = {'Altiva SIF': 'Edelweiss', 'Magnum SIF': 'SBI', 'qsif SIF': 'Quant', 'iSIF SIF': 'ICICI Pru', 'Titanium SIF': 'Tata', 'RedHex SIF': 'HSBC', 'Prism SIF': 'Jio BlackRock', 'Platinum SIF': 'Mirae Asset', 'Arudha SIF': 'Bandhan', 'Apex SIF': 'Aditya Birla SL', 'Infinity SIF': 'Kotak', 'Sapphire SIF': 'Franklin', 'Diviniti SIF': 'ITI', 'WSIF': 'Wealth Co.', 'DynaSIF SIF': '360 ONE', 'Arthaya SIF': 'Union', 'SUMMIT SIF': 'Invesco', 'Mahindra Manulife Mutual Fund': 'Mahindra Manulife', 'Sundaram Mutual Fund': 'Sundaram AMC', 'Eminence SIF': 'AlphaGrep'}
+AMC = {'Altiva SIF': 'Edelweiss', 'Magnum SIF': 'SBI', 'qsif SIF': 'Quant', 'iSIF SIF': 'ICICI Pru', 'Titanium SIF': 'Tata', 'RedHex SIF': 'HSBC', 'Prism SIF': 'Jio BlackRock', 'Platinum SIF': 'Mirae Asset', 'Arudha SIF': 'Bandhan', 'Apex SIF': 'Aditya Birla SL', 'Infinity SIF': 'Kotak', 'Sapphire SIF': 'Franklin', 'Diviniti SIF': 'ITI', 'WSIF': 'Wealth Co.', 'DynaSIF SIF': '360 ONE', 'Arthaya SIF': 'Union', 'SUMMIT SIF': 'Invesco', 'Mahindra Manulife Mutual Fund': 'Mahindra Manulife', 'Sundaram Mutual Fund': 'Sundaram AMC', 'Eminence SIF': 'AlphaGrep', 'H-SIF': 'HDFC'}
 
 def rnk(r):
     n = r.get('rk')
