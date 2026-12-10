@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:54:20.169Z",
+ "updated_at": "2026-12-10T09:56:37.299Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -10161,12 +10161,12 @@
     ]
    ],
    "equity_gross_pct": 68.23,
-   "equity_net_pct": 0.39,
+   "equity_net_pct": 53.93,
    "holdings_count": 119,
    "derivative_gross_exposure_cr": 86.03,
    "derivative_basis": "futures",
-   "risk_band": 3,
-   "benchmark_risk_band": 3,
+   "risk_band": 1,
+   "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
@@ -10233,7 +10233,7 @@
    "caveat": "The fund launched on 30 Oct 2026 and is still being deployed from the NFO proceeds, so the October portfolio is not representative of how it will be run.",
    "sector_note": "Share of the fund held in stocks (68.23%), before futures and options hedges",
    "unhedged_source": "Summit portfolio workbook, November 2026",
-   "risk_band_source": "AMFI-published ISID (portal.amfiindia.com S-37): Risk band Level 3, benchmark Level 3 (read 10 Dec 2026)"
+   "risk_band_source": "Invesco's own November 2026 portfolio workbook: the Scheme Risk-Band picture shows Level 1 and the Benchmark Risk-Band picture shows Level 2 (read 10 Dec 2026). The AMFI-hosted ISID text says Level 3 and is not used."
   },
   "SIF-174": {
    "allocation": [
@@ -10332,7 +10332,7 @@
    "turnover_ratio": 0.01,
    "derivative_gross_exposure_cr": 1.43,
    "derivative_basis": "futures",
-   "risk_band": 2,
+   "risk_band": null,
    "sectors": [
     [
      "Banks",
@@ -10413,8 +10413,7 @@
     "benchmark_short": "Nifty 500 TRI",
     "strategy_type": "Open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivatives",
     "nav_regular": 10.0364
-   },
-   "risk_band_source": "Mahindra Manulife MSIF fund page (read 10 Dec 2026): Risk Band Level 2; benchmark band not read"
+   }
   },
   "SIF-169": {
    "name": "Titanium Active Asset Allocator Long-Short Fund",
@@ -10474,7 +10473,7 @@
      0.99
     ]
    ],
-   "risk_band": 2,
+   "risk_band": 1,
    "benchmark_risk_band": 2,
    "split": [
     [
@@ -10732,7 +10731,7 @@
    "unhedged_zero_since": "2026-11-30",
    "unhedged_source": "Titanium portfolio workbook, November 2026",
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The workbook lists no non-hedging futures or options: the short stock futures (9.57%) sit against matching holdings, the options are covered calls and a protective Nifty put, and the short commodity futures sit against the physical commodities held.",
-   "risk_band_source": "Tata ISID (Sep 2026) and KIM: Risk Band Level 2, benchmark Level 2; Tata fund page header says Level 2 (its table text says Level 1, to be confirmed in the factsheet)"
+   "risk_band_source": "Tata fund page (read 10 Dec 2026): the Risk Band picture for this fund is Level 1 and the benchmark Level 2. The Sept ISID and KIM show Level 2 for the fund (NFO labelling); to be confirmed in the factsheet."
   },
   "SIF-190": {
    "name": "Select Equity Ex-Top 100 Long-Short Fund",
