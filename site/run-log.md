@@ -1,5 +1,20 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 09:40 Lisbon time (follow-up to the 09:15 entry, loads Ashish asked for)
+Result: 6 more funds updated; facts.json committed and verified (38 funds, no set risk_band went null, no Mutual fund units line). Now 24 of 40 funds (60%) are on 30 Nov 2026.
+
+**Updates found and made**
+- Tata Titanium SIF-102 (Rs 387.68 cr) and SIF-29 (Rs 568.76 cr): November Excel loaded; November factsheet read (AUM 387.7 and 568.75, equity 83.5% and 56.6%+1.7% REIT, fixed income 16.5% and 41.7% all agree with the workbook). Written: BER (2.09, 2.07), NAV, SIF-29 debt quants (YTM 7.46, mod. duration 1.25, avg maturity 1.51, Macaulay 1.33). Split: Equity, Covered calls (the workbook's hedging-futures total is 0 and 0.01, so its hedge bucket is written calls), Fixed income, exposure lines. Margin is not printed in the Tata workbook, so SIF-29's old Margin locked 2.01 line is gone. Risk bands are images in the PDF and were not read: kept 5 and 5.
+- Wealth Co SIF-105 (Rs 89.80 cr) and SIF-111 (Rs 50.25 cr): 30 Nov workbooks loaded, factsheet_only removed. The loader reported no unhedged positions, which was wrong: the AMC lists futures as non-hedging and the shorts (Eternal, TVS Motor, FSN) are on stocks the fund does not hold, so the card was written by hand: SIF-105 long 0.51 / short 3.17, SIF-111 long 0.92 / short 1.86.
+- Invesco Summit SIF-150 (Rs 528.80 cr): 30 Nov workbook, no derivatives, 57 holdings. Factsheet for November not out (October newest).
+- Sundaram Select SIF-190: risk band 5 (High Risk) from the fund page, three fund managers added.
+
+**Not done**
+- Franklin SIF-96: the 30 Nov .xls is a legacy OLE file and SheetJS is blocked on franklintempletonindia.com. Needs reading in the cloud workspace (bytes passed across). Retry next run.
+- Invesco Summit Active Asset Allocator SIF-177: 30 Nov workbook (343.16 cr, 341 holdings, futures and fund units) is out but needs a hand-built split; the tracker still has a 4-holding October placeholder. Next run.
+- Tata Titanium Active Asset Allocator SIF-169: workbook sheet TAAALSSIF read (Rs 505.61 cr; PDF 505.6 agrees) but no adapter and a complex split (fund units 15.31%, commodity arbitrage). Next run.
+- Tata and iSIF risk bands: Tata bands are images and not read; iSIF bands read.
+
 ## 2026-12-10 09:15 Lisbon time (full sweep, partly completed, see below)
 Result: 5 funds updated (iSIF x4 loaded from Excel with the November factsheet read; Sundaram Select SIF-190 added as a new fund). facts.json committed twice and verified (38 funds, no risk_band that was set went null; SIF-174, 177 and 169 were already blank, no "Mutual fund units" line).
 
