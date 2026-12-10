@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:52:29.272Z",
+ "updated_at": "2026-12-10T15:55:11.402Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -2333,202 +2333,186 @@
    "allocation": [
     [
      "eq",
-     76.4
+     86.27
     ],
     [
      "fut",
-     -1.2
+     -0.5
     ],
     [
      "opt",
-     0.2
+     0.95
     ],
     [
      "fi",
-     24.61
+     13.28
     ]
    ],
-   "net_assets_cr": 401.25,
+   "net_assets_cr": 433.17,
    "top_equity": [
     [
-     "Bharti Airtel",
+     "Bharti Airtel Limited",
      "Telecom - Services",
-     4.37
+     4.41
     ],
     [
-     "Eternal",
+     "Eternal Limited",
      "Retailing",
-     3.51
+     3.61
     ],
     [
-     "Kotak Mahindra Bank",
-     "",
-     2.81
+     "Kotak Mahindra Bank Limited",
+     "Banks",
+     3.09
     ],
     [
-     "Premier Energies",
-     "Electrical Equipment",
-     2.78
+     "Axis Bank Limited",
+     "Banks",
+     3.09
     ],
     [
-     "The Indian Hotels Company",
+     "ICICI Bank Limited",
+     "Banks",
+     2.79
+    ],
+    [
+     "The Indian Hotels Company Limited",
      "Leisure Services",
-     2.63
+     2.69
     ],
     [
-     "Axis Bank",
-     "Banks",
-     2.44
+     "Premier Energies Limited",
+     "Electrical Equipment",
+     2.45
     ],
     [
-     "ICICI Bank",
-     "Banks",
-     2.21
+     "Central Depository Services (India) Limited",
+     "Capital Markets",
+     2.4
     ],
     [
-     "Central Depository Services (India)",
-     "",
-     2.21
+     "Cholamandalam Investment and Finance Company Ltd",
+     "Finance",
+     2.33
     ],
     [
-     "Varun Beverages",
-     "Beverages",
-     2.02
+     "Motherson Sumi Wiring India Limited",
+     "Auto Components",
+     2.29
     ]
    ],
-   "top_debt": [
-    [
-     "364 Days Tbill (MD 19/11/2026)",
-     "SOVEREIGN",
-     2.46
-    ]
-   ],
+   "top_debt": [],
    "top_shorts": [
     [
-     "Nifty Midcap October 2026 Future",
+     "Dr. Reddy's Laboratories Limited December 2026 Future",
      "",
-     -2.46
+     -1.19
     ],
     [
-     "Cholamandalam Investment and Finance Company Ltd October 2026 Future",
+     "Adani Enterprises Limited December 2026 Future",
      "",
-     -2.01
+     -0.86
     ],
     [
-     "Titan Company Limited October 2026 Future",
+     "Wipro Limited December 2026 Future",
      "",
-     -0.8
+     -0.81
     ],
     [
-     "L&T Finance Limited October 2026 Future",
+     "Voltas Limited December 2026 Future",
      "",
-     -0.71
+     -0.77
     ],
     [
-     "Hindalco Industries Limited October 2026 Future",
+     "L&T Finance Limited December 2026 Future",
      "",
-     -0.66
+     -0.64
     ]
    ],
-   "equity_gross_pct": 76.4,
-   "equity_net_pct": 75.4,
+   "equity_gross_pct": 86.27,
+   "equity_net_pct": 86.72,
    "holdings_count": 80,
-   "turnover_ratio": 5.34,
-   "derivative_gross_exposure_cr": 58.34,
+   "turnover_ratio": 5.65,
+   "derivative_gross_exposure_cr": 34.91,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
      "Banks",
-     11.9
+     15.46
     ],
     [
      "Retailing",
-     6.05
-    ],
-    [
-     "Finance",
-     5.32
-    ],
-    [
-     "Auto Components",
-     5.01
+     5.94
     ],
     [
      "Telecom - Services",
-     3.87
+     5.82
+    ],
+    [
+     "Electrical Equipment",
+     5.76
+    ],
+    [
+     "Finance",
+     5.47
     ],
     [
      "Other sectors",
-     44.24
+     47.82
     ]
    ],
    "split": [
     [
-     "Equity",
-     70.69
+     "Equity (unhedged)",
+     83.58
     ],
     [
      "Fixed income",
-     23.4
+     13.28
     ],
     [
-     "Arbitrage",
-     5.91
-    ],
-    [
-     "Long derivatives (exposure)",
-     6.62
-    ],
-    [
-     "Short derivatives (exposure)",
-     5.88
+     "Arbitrage (hedged equity)",
+     3.64
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (76.4%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (86.3%), before futures and options hedges",
    "unhedged": [
     [
-     "Nifty 50 (futures)",
+     "Dr. Reddy's Laboratories Limited (futures)",
      "",
-     2.56
+     -1.19
     ],
     [
-     "Nifty Midcap (futures)",
+     "BSE Limited (futures)",
      "",
-     -2.46
+     1.12
     ],
     [
-     "NTPC Limited (futures)",
+     "Indian Bank (futures)",
      "",
-     0.95
+     0.99
     ],
     [
-     "Jubilant Foodworks Limited (futures)",
-     "",
-     0.9
+     "Tata Consumer Products Limited (futures)",
+     "Agricultural Food & other Products",
+     0.87
     ],
     [
-     "Titan Company Limited (futures)",
+     "Adani Enterprises Limited (futures)",
      "",
-     -0.8
+     -0.86
     ]
    ],
-   "unhedged_long": 6.62,
-   "unhedged_short": 5.88,
-   "unhedged_count": 14,
+   "unhedged_long": 3.78,
+   "unhedged_short": 4.28,
+   "unhedged_count": 9,
    "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "DynaSIF Equity Long-Short Fund",
-   "as_of": "2026-10-31",
-   "source": "360 ONE Dyna SIF monthly factsheet",
+   "as_of": "2026-11-30",
+   "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
-   "factsheet_only": true,
-   "unhedged_pending": true,
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
-   "split_source": "Stored 31 Oct 2026 data. Equity 70.69, Arbitrage 5.91 and Fixed income 23.40 add to 100% (the AMC printed Fixed income 24.61 and a net futures line of -1.2; the net line is not money, so it is taken out).",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2619,208 +2603,220 @@
       "note": ""
      }
     ]
-   }
+   },
+   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
   },
   "SIF-87": {
    "allocation": [
     [
-     "reit",
-     20.29
+     "eq",
+     44.49
     ],
     [
-     "eq",
-     15.85
+     "reit",
+     13.1
     ],
     [
      "invit",
-     15.82
+     2.46
     ],
     [
      "fut",
-     3
+     1.96
     ],
     [
      "opt",
-     -0.26
+     -0.35
     ],
     [
      "fi",
-     45.31
+     38.33
     ]
    ],
-   "net_assets_cr": 428.22,
+   "net_assets_cr": 453.83,
    "top_equity": [
     [
-     "Mindspace Business Parks REIT",
-     "REIT",
-     4.8
-    ],
-    [
      "Knowledge Realty Trust",
-     "REIT",
-     4.39
+     "Realty",
+     4.94
     ],
     [
-     "Embassy Office Parks REIT",
-     "REIT",
-     4.34
+     "Bharti Airtel Limited",
+     "Telecom - Services",
+     4.65
     ],
     [
      "National Highways Infra Trust",
-     "InvIT",
-     3.25
+     "Transport Infrastructure",
+     3.07
     ],
     [
      "Capital Infra Trust",
-     "InvIT",
-     3.13
+     "Construction",
+     2.95
     ],
     [
-     "Nexus Select Trust",
-     "REIT",
-     2.63
+     "Vertis Infrastructure Trust",
+     "Transport Infrastructure",
+     2.33
+    ],
+    [
+     "Indus Infra Trust",
+     "Transport Infrastructure",
+     1.7
+    ],
+    [
+     "Tata Consultancy Services Limited",
+     "IT - Software",
+     1.69
+    ],
+    [
+     "Infosys Limited",
+     "IT - Software",
+     1.65
+    ],
+    [
+     "Altius Telecom Infrastructure Trust",
+     "Telecom - Services",
+     1.55
+    ],
+    [
+     "IndiGrid Infrastructure Trust",
+     "Power",
+     1.51
     ]
    ],
    "top_debt": [
     [
      "Northern Arc Capital Limited (04/03/2027)",
      "ICRA A1+",
-     4.6
+     3.87
     ],
     [
      "5% GMR Airports Limited (13/08/2028)",
      "CRISIL AA-",
-     4.26
+     3.55
     ],
     [
      "8.95% Vedanta Limited (16/03/2029)",
      "CRISIL AA+",
-     3.99
+     3.29
     ],
     [
      "9% IKF Finance Limited (27/07/2029)",
      "CARE AA-",
-     3.96
+     3.29
     ],
     [
-     "SILVER",
-     "",
-     3.23
+     "9% Piramal Finance Limited (28/06/2027)",
+     "ICRA AA+",
+     2.2
     ]
    ],
    "top_shorts": [
     [
-     "FUTCOM_SILVERM_30/11/2026",
+     "FUTCOM_SILVER_05/03/2027",
      "",
-     -3.24
+     -2.03
     ],
     [
-     "Adani Energy Solutions Limited October 2026 Future",
+     "Cummins India Limited December 2026 Future",
+     "",
+     -1.26
+    ],
+    [
+     "Bharti Airtel Limited December 2026 Future",
+     "",
+     -1.12
+    ],
+    [
+     "Grasim Industries Limited December 2026 Future",
      "",
      -0.71
     ]
    ],
-   "equity_gross_pct": 15.85,
-   "equity_net_pct": 18.59,
-   "holdings_count": 75,
-   "turnover_ratio": 3.11,
-   "derivative_gross_exposure_cr": 41.08,
+   "equity_gross_pct": 44.49,
+   "equity_net_pct": 46.1,
+   "holdings_count": 84,
+   "turnover_ratio": 3.43,
+   "derivative_gross_exposure_cr": 55.33,
    "derivative_basis": "futures",
    "risk_band": 2,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Transport Infrastructure",
-     8.66
-    ],
-    [
-     "Realty",
-     5.55
+     7.72
     ],
     [
      "Telecom - Services",
-     4.26
+     7.2
     ],
     [
-     "Power",
-     2.38
+     "Realty",
+     5.59
     ],
     [
-     "Automobiles",
-     2.15
+     "IT - Software",
+     3.85
+    ],
+    [
+     "Banks",
+     3.06
     ],
     [
      "Other sectors",
-     12.02
+     17.06
     ]
    ],
    "split": [
     [
      "Fixed income",
-     45.07
+     38.33
     ],
     [
-     "REITs",
-     20.29
+     "Arbitrage (hedged equity)",
+     24.85
     ],
     [
-     "InvITs",
-     15.82
+     "Equity (unhedged)",
+     19.29
     ],
     [
-     "Arbitrage",
-     15.58
+     "REITs and InvITs",
+     15.56
     ],
     [
-     "Commodities",
-     3.23
-    ],
-    [
-     "Equity",
-     0.01
-    ],
-    [
-     "Commodity derivatives (exposure)",
-     6.94
-    ],
-    [
-     "Commodity arbitrage (exposure)",
-     3.24
+     "Futures (net)",
+     1.96
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (35.0%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (44.5%), before futures and options hedges",
    "unhedged": [
     [
-     "Gold Dec 2026 (commodity futures)",
+     "Gold Feb 2027 (commodity futures)",
      "Commodity",
-     5.14
+     4.99
     ],
     [
-     "Silver Dec 2026 (commodity futures)",
+     "Silver May 2027 (commodity futures)",
      "Commodity",
-     1.42
+     2.08
     ],
     [
-     "Naturalgas Oct 2026 (commodity futures)",
+     "Silver Mar 2027 (commodity futures)",
      "Commodity",
-     0.38
+     -2.03
     ]
    ],
-   "unhedged_long": 6.94,
-   "unhedged_short": 0,
+   "unhedged_long": 7.07,
+   "unhedged_short": 2.03,
    "unhedged_count": 3,
    "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets. Short gold and silver futures are matched against the physical gold and silver the fund holds.",
    "name": "DynaSIF Active Asset Allocator Long-Short Fund",
-   "as_of": "2026-10-31",
-   "source": "360 ONE Dyna SIF monthly factsheet",
+   "as_of": "2026-11-30",
+   "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
-   "factsheet_only": true,
-   "unhedged_pending": true,
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
-   "split_source": "Dyna portfolio workbook (split as on 30 Sep 2026, positions as on 31 Oct 2026). Commodities are silver held; Commodity arbitrage is metal hedged by opposite futures.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -2933,7 +2929,8 @@
       "note": "Stored data, 31 Oct 2026."
      }
     ]
-   }
+   },
+   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
   },
   "SIF-96": {
    "allocation": [
@@ -3393,148 +3390,141 @@
    "allocation": [
     [
      "eq",
-     94.01
+     96.35
     ],
     [
      "fut",
-     -1.89
+     -1.84
     ],
     [
      "fi",
-     7.88
+     5.49
     ]
    ],
-   "net_assets_cr": 401.07,
+   "net_assets_cr": 460.11,
    "top_equity": [
     [
-     "Kotak Mahindra Bank",
-     "",
-     4.12
+     "Kotak Mahindra Bank Limited",
+     "Banks",
+     4.1
     ],
     [
-     "Voltamp Transformers",
-     "",
-     3.24
+     "Central Depository Services (India) Limited",
+     "Capital Markets",
+     3.25
     ],
     [
-     "Premier Energies",
+     "Voltamp Transformers Limited",
      "Electrical Equipment",
-     3.03
+     3.1
     ],
     [
-     "Indo-MIM",
-     "Industrial Manufacturing",
-     3.01
+     "Axis Bank Limited",
+     "Banks",
+     2.94
     ],
     [
-     "Central Depository Services (India)",
-     "",
-     2.99
-    ],
-    [
-     "ZF Comm Vehicle Control Systems India",
+     "ZF Commercial Vehicle Control Systems India Limited",
      "Auto Components",
-     2.98
+     2.9
     ],
     [
-     "One 97 Communications",
+     "BSE Limited",
+     "Capital Markets",
+     2.81
+    ],
+    [
+     "One 97 Communications Limited",
      "Financial Technology (Fintech)",
-     2.83
+     2.77
     ],
     [
-     "MTAR Technologies",
+     "Premier Energies Limited",
      "Electrical Equipment",
-     2.72
+     2.69
     ],
     [
-     "Behari Lal Engineering",
-     "Industrial Products",
-     2.66
+     "SPR Auto Technologies Ltd",
+     "Auto Components",
+     2.51
     ],
     [
-     "Tilaknagar Industries",
-     "Beverages",
-     2.59
+     "Motherson Sumi Wiring India Limited",
+     "Auto Components",
+     2.5
     ]
    ],
    "top_debt": [],
    "top_shorts": [
     [
-     "L&T Finance Limited October 2026 Future",
+     "GE Vernova T&D India Limited December 2026 Future",
      "",
-     -1.89
+     -1.84
     ]
    ],
-   "equity_gross_pct": 94.01,
-   "equity_net_pct": 92.12,
-   "holdings_count": 53,
-   "turnover_ratio": 0.25,
-   "derivative_gross_exposure_cr": 6.49,
+   "equity_gross_pct": 96.35,
+   "equity_net_pct": 94.51,
+   "holdings_count": 54,
+   "turnover_ratio": 0.31,
+   "derivative_gross_exposure_cr": 8.47,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
-     "Electrical Equipment",
-     9.51
-    ],
-    [
      "Banks",
-     9.26
+     11.65
     ],
     [
      "Auto Components",
-     8.33
+     11.17
     ],
     [
      "Finance",
-     7.75
+     10.57
     ],
     [
-     "Industrial Manufacturing",
-     7.33
+     "Capital Markets",
+     8.52
+    ],
+    [
+     "Electrical Equipment",
+     8.02
     ],
     [
      "Other sectors",
-     51.84
+     46.41
     ]
    ],
    "split": [
     [
      "Equity",
-     94.01
+     96.35
     ],
     [
      "Fixed income",
-     5.99
+     5.49
     ],
     [
-     "Short derivatives (exposure)",
-     1.89
+     "Futures (net)",
+     -1.84
     ]
    ],
    "unhedged": [
     [
-     "L&T Finance Limited (futures)",
+     "GE Vernova T&D India Limited (futures)",
      "",
-     -1.89
+     -1.84
     ]
    ],
    "unhedged_long": 0,
-   "unhedged_short": 1.89,
+   "unhedged_short": 1.84,
    "unhedged_count": 1,
    "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
    "name": "DynaSIF Equity Ex-Top 100 Long-Short Fund",
-   "as_of": "2026-10-31",
-   "source": "360 ONE Dyna SIF monthly factsheet",
+   "as_of": "2026-11-30",
+   "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
-   "factsheet_only": true,
-   "unhedged_pending": true,
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
-   "split_source": "Stored 31 Oct 2026 data. Equity 94.01 and Fixed income 5.99 add to 100% (the AMC printed Fixed income 7.88 and a net futures line of -1.89; the net line is not money, so it is taken out and the short futures shown as exposure).",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
@@ -3612,7 +3602,8 @@
       "note": ""
      }
     ]
-   }
+   },
+   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
   },
   "SIF-3": {
    "allocation": [
