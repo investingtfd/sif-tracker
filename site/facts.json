@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:09:17.715Z",
+ "updated_at": "2026-12-10T08:17:08.559Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -1336,138 +1336,172 @@
    "allocation": [
     [
      "eq",
-     92.65
+     80.47
+    ],
+    [
+     "opt",
+     -0.54
     ],
     [
      "fi",
-     7.35
+     20.07
     ],
     [
      "fut",
-     2.47
+     -2.66
     ]
    ],
-   "net_assets_cr": 78.81,
+   "net_assets_cr": 89.8,
    "top_equity": [
     [
-     "Zetwerk Manufacturing Business Ltd",
-     "",
+     "Zetwerk Manufacturing Business Limited",
+     "Industrial Manufacturing",
      7.54
     ],
     [
-     "HDFC Bank",
-     "Banks",
-     4.75
-    ],
-    [
-     "Dixon Technologies (India)",
-     "",
-     4.19
-    ],
-    [
-     "ITC Hotels",
-     "",
-     3.18
-    ],
-    [
-     "Syngene International",
-     "Healthcare Services",
-     3.01
-    ],
-    [
-     "Amber Enterprises India",
+     "Amber Enterprises India Limited",
      "Consumer Durables",
-     2.98
+     3.98
     ],
     [
-     "Lemon Tree Hotels",
-     "",
-     2.65
+     "AIA Engineering Limited",
+     "Industrial Products",
+     3.27
     ],
     [
-     "Niva Bupa Health Insurance Company",
-     "Insurance",
-     2.65
+     "Thermax Limited",
+     "Electrical Equipment",
+     3.05
     ],
     [
-     "Balkrishna Industries",
+     "Syngene International Limited",
+     "Healthcare Services",
+     2.96
+    ],
+    [
+     "Clean Science and Technology Limited",
+     "Chemicals & Petrochemicals",
+     2.88
+    ],
+    [
+     "HDFC Bank Limited",
+     "Banks",
+     2.82
+    ],
+    [
+     "Balkrishna Industries Limited",
      "Auto Components",
-     2.63
+     2.7
     ],
     [
-     "Crompton Greaves Consumer Electricals",
-     "",
-     2.54
+     "Lemon Tree Hotels Limited",
+     "Leisure Services",
+     2.67
+    ],
+    [
+     "Alkem Laboratories Limited",
+     "Pharmaceuticals & Biotechnology",
+     2.48
     ]
    ],
    "top_debt": [],
-   "top_shorts": [],
-   "equity_gross_pct": 92.65,
-   "equity_net_pct": 95.12,
-   "holdings_count": 58,
+   "top_shorts": [
+    [
+     "TVS Motor Company Ltd 29/12/2026",
+     "",
+     -1.15
+    ],
+    [
+     "Eternal Limited 29/12/2026",
+     "",
+     -1.02
+    ],
+    [
+     "FSN E-Commerce Ventures Limited 29/12/2026",
+     "",
+     -1
+    ]
+   ],
+   "equity_gross_pct": 80.47,
+   "equity_net_pct": 77.27,
+   "holdings_count": 66,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 1.88,
+   "derivative_gross_exposure_cr": 3.31,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
-     "Consumer Durables",
-     12.44
-    ],
-    [
      "Industrial Manufacturing",
-     9.2
+     9.21
     ],
     [
      "Auto Components",
-     8.96
+     8.59
     ],
     [
-     "Leisure Services",
-     8.36
+     "Consumer Durables",
+     7.88
     ],
     [
-     "Insurance",
-     7.21
+     "Industrial Products",
+     6.11
+    ],
+    [
+     "Chemicals & Petrochemicals",
+     5.95
     ],
     [
      "Other sectors",
-     47.59
+     42.72
     ]
    ],
    "split": [
     [
      "Equity",
-     92.65
+     79.93
     ],
     [
      "Fixed income",
-     7.35
+     20.07
     ],
     [
      "Long derivatives (exposure)",
-     2.47
+     0.51
+    ],
+    [
+     "Short derivatives (exposure)",
+     3.17
     ]
    ],
    "unhedged": [
     [
-     "State Bank of India (futures)",
-     "",
-     1.91
+     "TVS Motor Company Ltd Dec 2026 (futures, stock not held)",
+     "Automobiles",
+     -1.15
     ],
     [
-     "Godrej Consumer Products Limited (futures)",
+     "Eternal Ltd Dec 2026 (futures, stock not held)",
+     "Retailing",
+     -1.02
+    ],
+    [
+     "FSN E-Commerce Ventures Ltd Dec 2026 (futures, stock not held)",
+     "Retailing",
+     -1
+    ],
+    [
+     "Godrej Consumer Products Ltd Dec 2026 (futures)",
      "Personal Products",
-     0.56
+     0.51
     ]
    ],
-   "unhedged_long": 2.47,
-   "unhedged_short": 0,
-   "unhedged_count": 2,
-   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 0.51,
+   "unhedged_short": 3.17,
+   "unhedged_count": 4,
+   "unhedged_note": "Futures the AMC lists as non-hedging, as % of net assets: the shorts are on stocks the fund does not hold, so they are shown as unhedged shorts even though the AMC notes it discloses its futures conservatively as non-hedging. The long is a Godrej Consumer future on a stock the fund holds.",
    "name": "WSIF Equity Ex-Top 100 Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "The Wealth Company Mutual Fund monthly factsheet",
    "source_url": "https://www.wealthcompanyamc.in/wsif/downloads/scheme-information-document/factsheets/",
    "strategy_overview": {
@@ -1511,11 +1545,7 @@
      }
     ]
    },
-   "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026"
-   },
+   "split_source": "The Wealth Company WSIF November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = T-bills, TREPS and net current assets. Futures lines are exposure on top of the 100%. WSIF publishes no factsheet, so key details and risk band stay as loaded earlier.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "WSIF factsheet as on 31 Oct 2026",
@@ -1550,144 +1580,169 @@
      "Every position is backed by a written investment hypothesis, and returns are broken down by attribution analysis each month.",
      "This is the first monthly factsheet, so it carries no fund returns yet."
     ]
-   }
+   },
+   "unhedged_source": "WSIF portfolio workbook, November 2026"
   },
   "SIF-111": {
    "allocation": [
     [
      "eq",
-     87.25
+     79.9
+    ],
+    [
+     "opt",
+     -0.55
     ],
     [
      "fi",
-     12.75
+     20.64
     ],
     [
      "fut",
-     2.73
+     -0.94
     ]
    ],
-   "net_assets_cr": 42.39,
+   "net_assets_cr": 50.25,
    "top_equity": [
     [
-     "Zetwerk Manufacturing Business Ltd",
-     "",
-     7.64
+     "Zetwerk Manufacturing Business Limited",
+     "Industrial Manufacturing",
+     7.35
     ],
     [
-     "HDFC Bank",
+     "HDFC Bank Limited",
      "Banks",
-     5.72
+     4.87
     ],
     [
-     "Dixon Technologies (India)",
-     "",
-     5.19
+     "Amber Enterprises India Limited",
+     "Consumer Durables",
+     3.9
+    ],
+    [
+     "AIA Engineering Limited",
+     "Industrial Products",
+     3.68
     ],
     [
      "Life Insurance Corporation Of India",
      "Insurance",
-     4.52
+     3.54
     ],
     [
-     "Larsen & Toubro",
-     "Construction",
-     3.47
+     "Thermax Limited",
+     "Electrical Equipment",
+     3.27
     ],
     [
-     "ITC Hotels",
-     "",
-     3.16
+     "PI Industries Limited",
+     "Fertilizers & Agrochemicals",
+     3.24
     ],
     [
-     "Amber Enterprises India",
-     "Consumer Durables",
-     3.11
+     "Clean Science and Technology Limited",
+     "Chemicals & Petrochemicals",
+     2.67
     ],
     [
-     "Bharat Electronics",
-     "Aerospace & Defense",
-     2.62
-    ],
-    [
-     "Reliance Industries",
+     "Reliance Industries Limited",
      "Petroleum Products",
      2.53
     ],
     [
-     "Niva Bupa Health Insurance Company",
-     "Insurance",
-     2.51
+     "Bharat Electronics Limited",
+     "Aerospace & Defense",
+     2.45
     ]
    ],
    "top_debt": [],
-   "top_shorts": [],
-   "equity_gross_pct": 87.25,
-   "equity_net_pct": 89.98,
-   "holdings_count": 55,
+   "top_shorts": [
+    [
+     "TVS Motor Company Ltd 29/12/2026",
+     "",
+     -0.95
+    ],
+    [
+     "Eternal Limited 29/12/2026",
+     "",
+     -0.91
+    ]
+   ],
+   "equity_gross_pct": 79.9,
+   "equity_net_pct": 78.41,
+   "holdings_count": 60,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 1.15,
+   "derivative_gross_exposure_cr": 1.4,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
      "Consumer Durables",
-     12.35
-    ],
-    [
-     "Insurance",
-     9.82
+     7.6
     ],
     [
      "Industrial Manufacturing",
-     7.64
+     7.35
     ],
     [
-     "Leisure Services",
-     6.88
+     "Insurance",
+     6.29
     ],
     [
      "Auto Components",
-     6.33
+     5.61
+    ],
+    [
+     "Chemicals & Petrochemicals",
+     5.61
     ],
     [
      "Other sectors",
-     52.58
+     47.45
     ]
    ],
    "split": [
     [
      "Equity",
-     87.25
+     79.35
     ],
     [
      "Fixed income",
-     12.75
+     20.64
     ],
     [
      "Long derivatives (exposure)",
-     2.73
+     0.92
+    ],
+    [
+     "Short derivatives (exposure)",
+     1.86
     ]
    ],
    "unhedged": [
     [
-     "State Bank of India (futures)",
-     "",
-     1.72
+     "TVS Motor Company Ltd Dec 2026 (futures, stock not held)",
+     "Automobiles",
+     -0.95
     ],
     [
-     "Godrej Consumer Products Limited (futures)",
+     "Godrej Consumer Products Ltd Dec 2026 (futures)",
      "Personal Products",
-     1.01
+     0.92
+    ],
+    [
+     "Eternal Ltd Dec 2026 (futures, stock not held)",
+     "Retailing",
+     -0.91
     ]
    ],
-   "unhedged_long": 2.73,
-   "unhedged_short": 0,
-   "unhedged_count": 2,
-   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets.",
+   "unhedged_long": 0.92,
+   "unhedged_short": 1.86,
+   "unhedged_count": 3,
+   "unhedged_note": "Futures the AMC lists as non-hedging, as % of net assets: the shorts are on stocks the fund does not hold, so they are shown as unhedged shorts even though the AMC notes it discloses its futures conservatively as non-hedging. The long is a Godrej Consumer future on a stock the fund holds.",
    "name": "WSIF Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "The Wealth Company Mutual Fund monthly factsheet",
    "source_url": "https://www.wealthcompanyamc.in/wsif/downloads/scheme-information-document/factsheets/",
    "strategy_overview": {
@@ -1731,11 +1786,7 @@
      }
     ]
    },
-   "factsheet_only": true,
-   "split_source": "Fund size and top positions as on 31 Oct 2026 (monthly factsheet). Asset split, fixed income and derivatives as on 30 Sep 2026, pending the full portfolio.",
-   "stale_sections": {
-    "unhedged": "30 Sep 2026"
-   },
+   "split_source": "The Wealth Company WSIF November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = T-bills, TREPS and net current assets. Futures lines are exposure on top of the 100%. WSIF publishes no factsheet, so key details and risk band stay as loaded earlier.",
    "scheme_details": {
     "as_on": "2026-10-31",
     "source": "WSIF factsheet as on 31 Oct 2026",
@@ -1770,77 +1821,78 @@
      "Every position is backed by a written investment hypothesis, and returns are broken down by attribution analysis each month.",
      "This is the first monthly factsheet, so it carries no fund returns yet."
     ]
-   }
+   },
+   "unhedged_source": "WSIF portfolio workbook, November 2026"
   },
   "SIF-150": {
    "allocation": [
     [
      "eq",
-     95.72
+     96.1
     ],
     [
      "fi",
-     4.28
+     3.9
     ]
    ],
-   "net_assets_cr": 417.08,
+   "net_assets_cr": 528.8,
    "top_equity": [
     [
      "ICICI Bank Limited",
      "Banks",
-     6.51
+     7.96
     ],
     [
      "Bharti Airtel Limited",
      "Telecom - Services",
-     4.06
+     3.49
+    ],
+    [
+     "Axis Bank Limited",
+     "Banks",
+     3.46
     ],
     [
      "Manipal Health Enterprises Ltd",
      "Healthcare Services",
-     3.37
-    ],
-    [
-     "Eternal Limited",
-     "Retailing",
-     3.3
-    ],
-    [
-     "Coforge Limited",
-     "IT - Software",
-     3.1
-    ],
-    [
-     "InterGlobe Aviation Limited",
-     "Transport Services",
-     3.01
-    ],
-    [
-     "Indo-MIM Limited",
-     "Industrial Manufacturing",
-     2.96
-    ],
-    [
-     "Abbott India Limited",
-     "Pharmaceuticals & Biotechnology",
-     2.95
-    ],
-    [
-     "Indian Bank",
-     "Banks",
-     2.91
+     3.22
     ],
     [
      "Larsen & Toubro Limited",
      "Construction",
-     2.51
+     2.98
+    ],
+    [
+     "Abbott India Limited",
+     "Pharmaceuticals & Biotechnology",
+     2.97
+    ],
+    [
+     "Indian Bank",
+     "Banks",
+     2.95
+    ],
+    [
+     "Eternal Limited",
+     "Retailing",
+     2.89
+    ],
+    [
+     "Indo-MIM Limited",
+     "Industrial Manufacturing",
+     2.79
+    ],
+    [
+     "InterGlobe Aviation Limited",
+     "Transport Services",
+     2.75
     ]
    ],
    "top_debt": [],
    "top_shorts": [],
-   "equity_gross_pct": 95.72,
-   "equity_net_pct": 95.72,
-   "holdings_count": 56,
+   "equity_gross_pct": 96.1,
+   "equity_net_pct": 96.1,
+   "holdings_count": 57,
    "turnover_ratio": null,
    "derivative_gross_exposure_cr": 0,
    "derivative_basis": "none",
@@ -1849,37 +1901,37 @@
    "sectors": [
     [
      "Banks",
-     13.94
+     16.12
     ],
     [
      "Capital Markets",
-     10.39
+     10.43
     ],
     [
      "IT - Software",
-     7.42
+     6.84
     ],
     [
      "Industrial Manufacturing",
-     5.82
+     5.31
     ],
     [
      "Retailing",
-     5.71
+     5.11
     ],
     [
      "Other sectors",
-     52.44
+     52.29
     ]
    ],
    "split": [
     [
      "Equity",
-     95.72
+     96.1
     ],
     [
      "Fixed income",
-     4.28
+     3.9
     ]
    ],
    "unhedged": [],
@@ -1887,10 +1939,10 @@
    "unhedged_short": 0,
    "unhedged_count": 0,
    "name": "Summit Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Invesco Mutual Fund monthly portfolio disclosure",
    "source_url": "https://summitsif.invescomutualfund.com/literature-forms/monthly-holdings/monthly-holdings",
-   "unhedged_note": "No derivatives used: as on 31 Oct 2026 the fund holds no futures or options, so there are no unhedged derivative positions. Summit Equity has not used unhedged derivatives since Sep 2026 (2 months running).",
+   "unhedged_note": "No derivatives used: as on 30 Nov 2026 the fund holds no futures or options, so there are no unhedged derivative positions.",
    "unhedged_zero_since": "2026-09-30",
    "strategy_overview": {
     "as_on": "2026-09-30",
@@ -1924,251 +1976,246 @@
      }
     ]
    },
-   "split_source": ""
+   "split_source": "Invesco Summit November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = TREPS, cash and net current assets. The October factsheet is the newest factsheet; the November factsheet is not out yet.",
+   "unhedged_source": "Invesco portfolio workbook, November 2026"
   },
   "SIF-29": {
    "allocation": [
     [
      "eq",
-     52.94
+     56.66
     ],
     [
      "reit",
-     3.05
+     1.66
     ],
     [
      "fut",
-     5.56
+     -1.6
     ],
     [
      "opt",
-     0.07
+     0.04
     ],
     [
      "fi",
-     44
+     41.7
     ]
    ],
-   "net_assets_cr": 522.2,
+   "net_assets_cr": 568.76,
    "top_equity": [
     [
-     "ICICI Bank Ltd.",
+     "HDFC BANK LTD.",
      "Banks",
-     4.82
+     5.07
     ],
     [
-     "HDFC Bank Ltd.",
+     "ICICI BANK LTD.",
      "Banks",
-     4.38
+     4.09
     ],
     [
-     "Bharti Airtel Ltd.",
-     "Telecom - Services",
-     3.4
-    ],
-    [
-     "Mahindra & Mahindra Ltd.",
+     "MAHINDRA & MAHINDRA LTD.",
      "Automobiles",
-     3
+     3.38
     ],
     [
-     "Reliance Industries Ltd.",
+     "RELIANCE INDUSTRIES LTD.",
      "Petroleum Products",
-     2.68
-    ],
-    [
-     "Larsen & Toubro Ltd.",
-     "Construction",
-     2.67
-    ],
-    [
-     "Life Insurance Corporation Of India",
-     "Insurance",
-     2.13
-    ],
-    [
-     "State Bank Of India",
-     "Banks",
-     2.03
+     2.92
     ],
     [
      "NTPC Ltd.",
      "Power",
-     2
+     2.36
     ],
     [
-     "Tonbo Imaging India Ltd.",
-     "",
-     1.79
+     "BHARTI AIRTEL LTD.",
+     "Telecom - Services",
+     2.26
+    ],
+    [
+     "STATE BANK OF INDIA",
+     "Banks",
+     2.25
+    ],
+    [
+     "LIFE INSURANCE CORPORATION OF INDIA",
+     "Insurance",
+     2.09
+    ],
+    [
+     "TONBO IMAGING INDIA LTD.",
+     "Aerospace & Defense",
+     1.78
+    ],
+    [
+     "EMBASSY OFFICE PARKS REIT",
+     "REIT",
+     1.66
     ]
    ],
    "top_debt": [
     [
      "08.85 % MUTHOOT FINANCE LTD. - 20/12/2028",
      "CRISIL-AA+",
-     9.24
+     8.73
     ],
     [
-     "TREASURY BILL 364 DAYS (08/10/2026)",
+     "TREASURY BILL 182 DAYS (21/01/2027)",
      "SOVRN-SOV",
-     4.62
-    ],
-    [
-     "TREASURY BILL 364 DAYS (23/10/2026)",
-     "SOVRN-SOV",
-     4.61
+     4.36
     ],
     [
      "07.51 % SMALL INDUST DEVLOP BANK OF INDIA - 12/06/2028",
      "CRISIL-AAA",
-     4.6
+     4.34
     ],
     [
-     "TREASURY BILL 182 DAYS (05/11/2026)",
-     "SOVRN-SOV",
-     4.6
+     "08.20 % ADANI POWER LTD. - 25/01/2029",
+     "CRISIL-AA+",
+     3.49
+    ],
+    [
+     "08.95 % CREDILA FINANCIAL SERVICES LTD. - 22/06/2028",
+     "ICRA-AA",
+     2.62
     ]
    ],
    "top_shorts": [
     [
      "Nifty midcap select index",
      "",
-     -1.23
+     -1.54
     ],
     [
-     "LARSEN & TOUBRO LTD.",
-     "Construction",
-     -1.22
+     "POLYCAB INDIA LTD.",
+     "Industrial Products",
+     -1
     ],
     [
-     "AMBUJA CEMENTS LTD.",
-     "Cement & Cement Products",
-     -0.83
+     "MUTHOOT FINANCE LTD.",
+     "Finance",
+     -0.98
     ],
     [
-     "DLF LTD.",
-     "Realty",
-     -0.82
+     "TECH MAHINDRA LTD.",
+     "IT - Software",
+     -0.98
     ],
     [
-     "CG POWER AND INDUSTRIAL SOLUTIONS LTD.",
-     "Electrical Equipment",
-     -0.68
+     "HYUNDAI MOTOR INDIA LTD.",
+     "Automobiles",
+     -0.96
     ]
    ],
-   "equity_gross_pct": 52.94,
-   "equity_net_pct": 58.57,
-   "holdings_count": 79,
+   "equity_gross_pct": 56.66,
+   "equity_net_pct": 55.1,
+   "holdings_count": 89,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 81.68,
+   "derivative_gross_exposure_cr": 63.87,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": null,
    "sectors": [
     [
      "Banks",
-     12.04
+     12.88
     ],
     [
      "Automobiles",
-     4.11
-    ],
-    [
-     "Telecom - Services",
-     3.91
-    ],
-    [
-     "Insurance",
-     3.63
+     4.6
     ],
     [
      "Petroleum Products",
-     3.45
+     3.74
+    ],
+    [
+     "Insurance",
+     3.7
+    ],
+    [
+     "Telecom - Services",
+     3.25
     ],
     [
      "Other sectors",
-     25.82
+     28.49
     ]
    ],
    "split": [
     [
      "Equity",
-     54.04
-    ],
-    [
-     "Fixed income",
-     39.68
+     39.71
     ],
     [
      "Covered calls",
-     4.27
+     16.99
     ],
     [
-     "Margin locked",
-     2.01
+     "Fixed income",
+     41.7
     ],
     [
-     "Short derivatives (exposure)",
-     6.41
+     "REITs",
+     1.66
     ],
     [
      "Long derivatives (exposure)",
-     4.82
+     4.89
+    ],
+    [
+     "Short derivatives (exposure)",
+     6.42
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (52.9%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (56.7%), before futures and options hedges",
    "unhedged": [
     [
      "Nifty midcap select index (futures)",
      "",
-     -1.23
+     -1.54
     ],
     [
-     "AXIS BANK LTD. (futures)",
-     "Banks",
-     1.14
+     "CUMMINS INDIA LTD. (futures)",
+     "Industrial Products",
+     1.05
     ],
     [
-     "HDFC BANK LTD. (futures)",
-     "Banks",
-     1.12
+     "HCL TECHNOLOGIES LTD. (futures)",
+     "IT - Software",
+     1.02
     ],
     [
-     "BPCL (futures)",
-     "Petroleum Products",
-     1.11
+     "POLYCAB INDIA LTD. (futures)",
+     "Industrial Products",
+     -1
     ],
     [
-     "ULTRATECH CEMENT LTD. (futures)",
-     "Cement & Cement Products",
-     1.01
+     "TECH MAHINDRA LTD. (futures)",
+     "IT - Software",
+     -0.98
     ]
    ],
    "name": "Titanium Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Tata Mutual Fund monthly SIF factsheet",
    "source_url": "https://www.tatamutualfund.com/titanium-sif/schemes-related",
-   "unhedged_long": 10.34,
-   "unhedged_short": 3.56,
-   "unhedged_count": 16,
+   "unhedged_long": 4.89,
+   "unhedged_short": 6.42,
+   "unhedged_count": 17,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
-   "factsheet_only": true,
-   "split_source": "Tata portfolio workbook, 30 Nov 2026. Derivative lines are exposure on top of the 100%.",
-   "unhedged_pending": true,
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
+   "split_source": "Titanium November 2026 workbook and factsheet (30 Nov 2026). Covered calls = the workbook hedge bucket: the hedging futures total is 0 so this bucket is stock covered by written calls. Workbook and factsheet agree: fixed income 16.5% (SIF-102) and 41.7% (SIF-29), equity and REIT lines match the factsheet asset table. Margin is not separated in this workbook.",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Titanium SIF Factsheet, 30 Nov 2026 (Tata Mutual Fund)",
     "inception_date": "2025-12-17",
     "benchmark": "CRISIL Hybrid 50+50 - Moderate Index (TRI)",
     "benchmark_short": "CRISIL Hybrid 50+50 Moderate",
     "strategy_type": "Hybrid long-short (interval investment strategy)",
     "plans": "Regular and Direct; Growth and IDCW (Reinvestment)",
-    "nav_regular": 9.8607,
-    "ber_regular_pct": 2.08,
+    "nav_regular": 10.6545,
+    "ber_regular_pct": 2.07,
     "exit_load": "Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1%. After expiry of 1 month: Nil",
     "exit_load_short": "1% if sold within 1 month, nil after",
     "fund_managers": [
@@ -2210,12 +2257,12 @@
     "note": "Regular plan, simple annualised returns as printed by the AMC"
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 7.28,
-    "modified_duration_yr": 1.16,
-    "avg_maturity_yr": 1.37,
-    "macaulay_duration_yr": 1.23,
-    "note": "YTM includes repo and T-bills below 91 days"
+    "as_on": "2026-11-30",
+    "ytm_pct": 7.46,
+    "modified_duration_yr": 1.25,
+    "avg_maturity_yr": 1.51,
+    "macaulay_duration_yr": 1.33,
+    "note": "YTM includes the current assets component covering Repo and below 91 days T-Bills"
    },
    "credit_quality": {
     "as_on": "2026-10-31",
@@ -3135,226 +3182,210 @@
    "allocation": [
     [
      "eq",
-     84.59
+     83.5
     ],
     [
      "fut",
-     0.7
+     0.14
     ],
     [
      "opt",
-     0.11
+     -0.06
     ],
     [
      "fi",
-     15.41
+     16.5
     ]
    ],
-   "net_assets_cr": 341,
+   "net_assets_cr": 387.68,
    "top_equity": [
     [
-     "HDFC Bank Ltd.",
+     "HDFC BANK LTD.",
      "Banks",
-     5.18
+     5.75
     ],
     [
-     "ICICI Bank Ltd.",
+     "AXIS BANK LTD.",
      "Banks",
-     3.07
+     3.05
     ],
     [
-     "Axis Bank Ltd.",
-     "Banks",
-     3.03
+     "MAHINDRA & MAHINDRA LTD.",
+     "Automobiles",
+     2.89
     ],
     [
      "NTPC Ltd.",
      "Power",
-     2.97
+     2.77
     ],
     [
-     "Mahindra & Mahindra Ltd.",
-     "Automobiles",
-     2.67
-    ],
-    [
-     "Bharti Airtel Ltd.",
-     "Telecom - Services",
-     2.6
-    ],
-    [
-     "Reliance Industries Ltd.",
+     "RELIANCE INDUSTRIES LTD.",
      "Petroleum Products",
-     2.56
+     2.68
     ],
     [
-     "Infosys Ltd.",
-     "IT - Software",
-     2.08
+     "BHARTI AIRTEL LTD.",
+     "Telecom - Services",
+     2.49
     ],
     [
-     "State Bank Of India",
+     "ICICI BANK LTD.",
      "Banks",
-     1.97
+     2.35
     ],
     [
-     "Abbott India Ltd.",
-     "Pharmaceuticals & Biotechnology",
-     1.95
+     "STATE BANK OF INDIA",
+     "Banks",
+     2.1
+    ],
+    [
+     "SCHAEFFLER (I) LTD.",
+     "Auto Components",
+     2
+    ],
+    [
+     "ULTRATECH CEMENT LTD.",
+     "Cement & Cement Products",
+     1.98
     ]
    ],
    "top_debt": [
     [
-     "TREASURY BILL 182 DAYS (19/11/2026)",
+     "TREASURY BILL 182 DAYS (28/01/2027)",
      "SOVRN-SOV",
-     5.77
-    ],
-    [
-     "TREASURY BILL 182 DAYS (05/11/2026)",
-     "SOVRN-SOV",
-     4.34
-    ],
-    [
-     "TREASURY BILL 91 DAYS (05/11/2026)",
-     "SOVRN-SOV",
-     1.45
+     6.39
     ]
    ],
    "top_shorts": [
     [
      "Nifty midcap select index",
      "",
-     -1.2
+     -2.03
     ],
     [
-     "SONA BLW PRECISION FORGINGS LTD.",
-     "Auto Components",
-     -0.89
-    ],
-    [
-     "AUROBINDO PHARMA LTD.",
-     "Pharmaceuticals & Biotechnology",
-     -0.8
-    ],
-    [
-     "MAX FINANCIAL SERVICES LTD.",
-     "Insurance",
-     -0.8
+     "BANK NIFTY FUTURE",
+     "",
+     -1.49
     ],
     [
      "MAX HEALTHCARE INSTITUTE LTD.",
      "Healthcare Services",
-     -0.7
+     -0.94
+    ],
+    [
+     "KEI INDUSTRIES LTD.",
+     "Industrial Products",
+     -0.85
+    ],
+    [
+     "INTERGLOBE AVIATION LTD.",
+     "Transport Services",
+     -0.65
     ]
    ],
-   "equity_gross_pct": 84.59,
-   "equity_net_pct": 85.4,
-   "holdings_count": 93,
+   "equity_gross_pct": 83.5,
+   "equity_net_pct": 83.58,
+   "holdings_count": 91,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 45.43,
+   "derivative_gross_exposure_cr": 46.84,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": null,
    "sectors": [
     [
      "Banks",
-     14.47
+     14.98
     ],
     [
      "Automobiles",
-     6.09
+     6.26
     ],
     [
      "Insurance",
-     5.82
+     5.54
     ],
     [
-     "Pharmaceuticals & Biotechnology",
-     4.49
+     "Industrial Products",
+     4.96
     ],
     [
      "Cement & Cement Products",
-     3.94
+     4.41
     ],
     [
      "Other sectors",
-     49.78
+     47.36
     ]
    ],
    "split": [
     [
      "Equity",
-     77.61
-    ],
-    [
-     "Fixed income",
-     16.49
+     74.14
     ],
     [
      "Covered calls",
-     5.9
+     9.3
+    ],
+    [
+     "Fixed income",
+     16.5
     ],
     [
      "Long derivatives (exposure)",
-     6.1
+     6.13
     ],
     [
      "Short derivatives (exposure)",
      5.96
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (84.6%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (83.5%), before futures and options hedges",
    "unhedged": [
-    [
-     "HDFC BANK LTD. (futures)",
-     "Banks",
-     1.76
-    ],
     [
      "Nifty midcap select index (futures)",
      "",
-     -1.2
+     -2.03
     ],
     [
-     "INDUS TOWERS LTD. (futures)",
-     "Telecom - Services",
-     0.93
+     "BANK NIFTY FUTURE (futures)",
+     "",
+     -1.49
     ],
     [
-     "TATA CONSUMER PRODUCTS LTD. (futures)",
-     "Agricultural Food & other Products",
-     0.92
+     "ITC LTD. (futures)",
+     "Diversified FMCG",
+     1.38
     ],
     [
-     "SONA BLW PRECISION FORGINGS LTD. (futures)",
-     "Auto Components",
-     -0.89
+     "HDFC BANK LTD. (futures)",
+     "Banks",
+     1.1
+    ],
+    [
+     "ADANI POWER LTD. (futures)",
+     "Power",
+     0.94
     ]
    ],
    "name": "Titanium Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Tata Mutual Fund monthly SIF factsheet",
    "source_url": "https://www.tatamutualfund.com/titanium-sif/schemes-related",
-   "unhedged_long": 6.96,
-   "unhedged_short": 4.76,
-   "unhedged_count": 15,
+   "unhedged_long": 6.13,
+   "unhedged_short": 5.96,
+   "unhedged_count": 14,
    "unhedged_note": "Futures and options the fund is not using to hedge a holding, as % of net assets. Options are shown at premium value, as this AMC reports them, so their market exposure is larger.",
-   "factsheet_only": true,
-   "split_source": "Tata portfolio workbook, 30 Nov 2026. No margin figure is published, so margin stays in Fixed income.",
-   "unhedged_pending": true,
-   "stale_sections": {
-    "unhedged": "30 Sep 2026",
-    "sectors": "30 Sep 2026"
-   },
+   "split_source": "Titanium November 2026 workbook and factsheet (30 Nov 2026). Covered calls = the workbook hedge bucket: the hedging futures total is 0 so this bucket is stock covered by written calls. Workbook and factsheet agree: fixed income 16.5% (SIF-102) and 41.7% (SIF-29), equity and REIT lines match the factsheet asset table. Margin is not separated in this workbook.",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Titanium SIF Factsheet, 30 Nov 2026 (Tata Mutual Fund)",
     "inception_date": "2026-05-20",
     "benchmark": "Nifty 500 (TRI)",
     "benchmark_short": "Nifty 500",
     "strategy_type": "Equity long-short (open-ended)",
     "plans": "Regular and Direct; Growth and IDCW (Reinvestment)",
-    "nav_regular": 9.9914,
+    "nav_regular": 10.958,
     "ber_regular_pct": 2.09,
     "exit_load": "Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1%. After expiry of 1 month: Nil",
     "exit_load_short": "1% if sold within 1 month, nil after",
@@ -10631,8 +10662,27 @@
    "unhedged_count": 2,
    "unhedged_note": "Index futures the fund holds as non-hedging positions (long), as % of net assets, per the AMC (36.87% other than hedged through futures). The fund holds no hedging futures and no options positions.",
    "unhedged_source": "Sundaram portfolio workbook, November 2026",
-   "risk_band": null,
-   "factsheet_note": "New fund: first monthly portfolio. Risk band, key details and strategy text follow when the factsheet is out."
+   "risk_band": 5,
+   "scheme_details": {
+    "as_on": "2026-12-10",
+    "source": "Select SIF fund page, sundarammutual.com/selectsif (risk level), November 2026 portfolio workbook (NAV)",
+    "nav_regular": 10.3052,
+    "fund_managers": [
+     {
+      "name": "Madanagopal Ramu",
+      "role": "Fund manager"
+     },
+     {
+      "name": "Sandeep Agarwal",
+      "role": "Fund manager"
+     },
+     {
+      "name": "Shalav Saket",
+      "role": "Fund manager"
+     }
+    ]
+   },
+   "risk_note": "Risk level 5 (High Risk) as shown on the Select SIF fund page"
   }
  },
  "split_definitions": {
