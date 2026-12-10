@@ -1,5 +1,73 @@
 # SIF Tracker daily run log
 
+## 2026-12-10 09:15 Lisbon time (full sweep, partly completed, see below)
+Result: 5 funds updated (iSIF x4 loaded from Excel with the November factsheet read; Sundaram Select SIF-190 added as a new fund). facts.json committed twice and verified (38 funds, no risk_band that was set went null; SIF-174, 177 and 169 were already blank, no "Mutual fund units" line).
+
+**Updates found and made**
+- iSIF SIF-34 Rs 2,878.62 cr, SIF-35 Rs 2,010.09 cr, SIF-124 Rs 1,356.10 cr, SIF-126 Rs 1,084.23 cr: Excel and factsheet, 30 Nov 2026. Size and NAV agree between Excel and PDF for all four; risk bands read from the PDF gauge: 34 = 5 (bench 3), 35 = 5 (bench 2), 124 = 2 (bench 2), 126 = 5 (bench 3), no change. Split rebuilt (Equity, Covered calls, Fixed income, Margin locked, exposure lines); covered calls proven from the workbook (SIF-34 19.01, SIF-126 6.22, SIF-35 4.13, SIF-124 32.82); iSIF hedge review run (SIF-34 none, 35 long 0.85, 124 long 5.09 and short 1.56, 126 long 1.19).
+- Sundaram Select Equity Ex-Top 100 Long-Short SIF-190 (NEW fund, new AMC): workbook for 30 Nov 2026, Rs 320.37 cr, 27 stocks, 58.32% equity, 36.87% long index futures (Bank Nifty, Midcap Nifty), TREPS-heavy. Source: https://www.sundarammutual.com/selectsif/downloads, file /Modules/SIF/Portfolio_Archives/2026/<Mon>/Equity/SIFSET.xlsx (sheet SIFSET). The extractor misreads this layout (all Fixed income), so the entry was built by hand from the rows. Risk band and key details wait for its first factsheet.
+
+**Updates available but not made, or only partly made**
+- iSIF: commentary, strategy overview, performance, debt quality and managers text still show October (the November PDF text was read only for size, NAV, BER, turnover, risk band and net equity). Will be refreshed next run.
+- Tata Titanium SIF-102, 29, 169: November Excel (Portfolio - Titanium SIF - 30th November (2).xlsx) AND November factsheet (SIF Factsheet_30th Nov.pdf) are both out. Not loaded this run. Next run.
+- Wealth Co SIF-105, 111: 30 Nov workbooks out (Monthly_portfolio_EX_Top_100..., Monthly_portfolio_Long_Short...). Not loaded this run. Next run.
+- Franklin Sapphire SIF-96: 30 Nov .xls (SIF-Monthly-Portfolio-ISIN-30-Nov-2026.xls) now downloads (it was a 404 yesterday); legacy .xls format. Not loaded this run. Next run.
+- Invesco Summit SIF-150: 30 Nov workbook out (also a Summit Active Asset Allocator workbook); November factsheet not out (October newest). Not loaded this run.
+- Kotak Infinity SIF-146: site moved to https://infinitysif.kotakmf.com/forms-and-downloads (now lists Equity and Active Asset Allocator funds too); portfolio now bi-monthly (Jul, Sep, Nov). TU.loadKotakFull stops on its factsheet check: "reit rows add to 13.27 but the heading says 5.88". Needs a hand read.
+- Apex SIF-154 and SIF-156: December factsheet (Empower for the Month of December 2026) is out; commentary and key details still October (open from yesterday).
+
+**New AMCs and funds**
+- Sundaram Select SIF-190: loaded (above).
+- AlphaGrep Eminence SIF-183: allotted 4 Nov 2026; eminencesif.ai disclosures page Portfolio tab shows "No portfolio available for the selected month"; only the scheme summary xlsx and ISID/KIM are published. Retry next run.
+- SIF-192 = H-SIF Hybrid Long-Short Fund by HDFC Mutual Fund (new AMC; NFO 13-27 Nov, first NAV 1 Dec 2026; ISID also filed for an H-SIF Equity Ex-Top 100). First month-end portfolio will be 31 Dec 2026. HDFC H-SIF site still to locate in the browser pane before then.
+
+### Data completeness
+Up to date: 18 of 40 SIF funds (45%) have data as on 30 Nov 2026, of which 11 from the full Excel portfolio and 7 from the factsheet only (SIF-11, 3, 7, 25, 93, 117, 161).
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Kotak loader check failed | Infinity SIF-146 | Site moved to infinitysif.kotakmf.com; factsheet REIT rows 13.27 vs heading 5.88 | Will retry automatically next run; needs a hand read if it repeats |
+| 2 | Jio month selector would not change to November | Prism SIF-138 | dropdown option click did nothing | Will retry automatically next run (yesterday's log: Nov workbook out, factsheet October) |
+| 3 | AMCs not re-opened this run | Edelweiss, SBI, 360 ONE, qsif, Mahindra, Arthaya | run ran out of time | Will retry automatically next run |
+| 4 | Extractor cannot read Sundaram layout | SIF-190 | all rows came out as Fixed income | Fixed in this run: built by hand; adapter still to be written |
+| 5 | Industry AUM still as on 31 Oct 2026 | AMFI | AMFI November report is not picked up yet | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| iSIF / ICICI | 34, 35, 124, 126 | 30 Nov | 🟩 100% (narrative still Oct) | yes | 30 Nov | 30 Nov | loaded from Excel | 50% -> 100% |
+| Tata Titanium | 102, 29, 169 | 31 Oct f | 🟧 50% | yes (API) | 30 Nov | 30 Nov | not loaded, ready | none |
+| Wealth Co | 105, 111 | 31 Oct f | 🟧 50% | yes | 30 Nov | none | not loaded, ready | none |
+| Franklin Sapphire | 96 | 31 Oct f | 🟧 50% | yes | 30 Nov (.xls) | not checked | not loaded, ready | none |
+| Invesco Summit | 150 | 31 Oct | 🟥 0% | yes | 30 Nov | Oct | not loaded, ready | none |
+| Mirae Platinum | 136 | 31 Oct | 🟩 100% | yes | 31 Oct | "Nov 2026" file = 31 Oct data | nothing new | none |
+| HSBC RedHex | 128 | 30 Nov | 🟧 50% | yes | 30 Nov | Oct | nothing new | none |
+| ITI Diviniti | 21 | 31 Oct | 🟩 100% | yes | 31 Oct | none published | nothing new | none |
+| Arudha | 40, 62 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep | Sep | nothing newer on site | none |
+| Apex | 80, 154, 156 | 30 Nov | 🟧 50% | yes | 30 Nov | Dec file (30 Nov data) out | nothing loaded today | none |
+| Kotak Infinity | 146 | 31 Oct f | 🟧 50% | yes (new domain) | Nov listed | check failed | skipped: loader error | none |
+| Jio Prism | 138 | 31 Oct | 🟥 0% | yes, month select failed | Nov (per 9 Dec log) | Oct | skipped | none |
+| Sundaram Select | 190 | 30 Nov | 🟧 50% | yes | 30 Nov | none | NEW, loaded from Excel | not in tracker -> 50% |
+| AlphaGrep Eminence | 183 | not in tracker | 🟥 0% | yes | none | none | no portfolio yet | none |
+| HDFC H-SIF | 192 | not in tracker | 🟥 0% | web search only | none | none | first portfolio due 31 Dec | none |
+| Edelweiss Altiva, SBI Magnum, 360 ONE Dyna, qsif, Mahindra, Arthaya | 11,122,161 / 13,157 / 55,87,143 / 3,7,25,93,117 / 174,177 / 114 | see facts | n/a | not re-opened | n/a | n/a | not re-opened this run | none |
+
+Industry AUM (AMFI): as on 31 Oct 2026
+Strategy-split check (Step 3g): not run.
+Key-details check (Step 3h): iSIF BER and NAV refreshed for four funds; other iSIF key details still October; Sundaram SIF-190 waiting for a factsheet.
+Risk-band check (L20): read for 4 funds from the iSIF factsheet; changed: none; not read: SIF-190 (no factsheet yet).
+
+### Funds changed
+| Fund | Source | as_of before -> after | Size before -> after | Risk band | Unhedged long/short before -> after | Other |
+|---|---|---|---|---|---|---|
+| SIF-34 | iSIF Excel + factsheet | 31 Oct -> 30 Nov | 2,650.34 -> 2,878.62 | 5 -> 5 | 0/0 -> 0/0 | split rebuilt, BER 1.68 |
+| SIF-35 | same | 31 Oct -> 30 Nov | 1,667.06 -> 2,010.09 | 5 -> 5 | 1.54/0 -> 0.85/0 | split rebuilt, BER 1.75 |
+| SIF-124 | same | 31 Oct -> 30 Nov | 1,236.78 -> 1,356.10 | 2 -> 2 | 6.42/3.91 -> 5.09/1.56 | split rebuilt with commodity lines, BER 1.56 |
+| SIF-126 | same | 31 Oct -> 30 Nov | 910.24 -> 1,084.23 | 5 -> 5 | 1.24/0 -> 1.19/0 | split rebuilt, BER 1.88 |
+| SIF-190 | Sundaram Excel | new fund -> 30 Nov | new -> 320.37 | none yet | new -> 36.87/0 | new fund |
+
+
 ## 2026-12-09 late (split layout with derivative lines, rules update, with Ashish)
 Result: facts.json committed three times and verified each time (37 funds, no risk_band that was set went null; SIF-174, 177 and 169 were already blank). Rules L36 to L46 added to site/factsheet-rules.md.
 
