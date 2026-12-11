@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:55:25.216Z",
+ "updated_at": "2026-12-11T07:58:06.681Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -572,110 +572,110 @@
    "allocation": [
     [
      "eq",
-     99.25
+     98.65
     ],
     [
      "fi",
-     0.75
+     1.35
     ]
    ],
-   "net_assets_cr": 1580.51,
+   "net_assets_cr": 1802.17,
    "top_equity": [
-    [
-     "Bharti Hexacom Ltd.",
-     "Telecom - Services",
-     4.44
-    ],
     [
      "Emmvee Photovoltaic Power Ltd.",
      "Electrical Equipment",
-     3.66
+     3.82
     ],
     [
-     "JSW Infrastructure Ltd.",
-     "Transport Infrastructure",
-     3.53
+     "Bharti Hexacom Ltd.",
+     "Telecom - Services",
+     3.7
     ],
     [
      "Radico Khaitan Ltd.",
      "Beverages",
-     3.53
-    ],
-    [
-     "Akums Drugs & Pharmaceuticals Ltd.",
-     "Pharmaceuticals & Biotechnology",
-     3.48
-    ],
-    [
-     "Coforge Ltd.",
-     "IT - Software",
-     3.44
-    ],
-    [
-     "SPR Auto Technologies Ltd.",
-     "Auto Components",
-     3.21
+     3.65
     ],
     [
      "Shadowfax Technologies Ltd.",
      "Transport Services",
-     3.07
+     3.57
     ],
     [
-     "PG Electroplast Ltd.",
-     "Consumer Durables",
-     2.95
+     "Akums Drugs & Pharmaceuticals Ltd.",
+     "Pharmaceuticals & Biotechnology",
+     3.43
+    ],
+    [
+     "Coforge Ltd.",
+     "IT - Software",
+     3.1
+    ],
+    [
+     "JSW Infrastructure Ltd.",
+     "Transport Infrastructure",
+     3
+    ],
+    [
+     "Multi Commodity Exchange of India Ltd.",
+     "Capital Markets",
+     2.96
     ],
     [
      "Aditya Birla Sun Life Amc Ltd.",
      "Capital Markets",
      2.93
+    ],
+    [
+     "PG Electroplast Ltd.",
+     "Consumer Durables",
+     2.78
     ]
    ],
    "top_debt": [],
    "top_shorts": [],
-   "equity_gross_pct": 99.25,
-   "equity_net_pct": 99.25,
-   "holdings_count": 48,
-   "turnover_ratio": 0.23,
+   "equity_gross_pct": 98.65,
+   "equity_net_pct": 98.65,
+   "holdings_count": 46,
+   "turnover_ratio": 0.29,
    "derivative_gross_exposure_cr": 0,
-   "derivative_basis": "amc",
+   "derivative_basis": "none",
    "risk_band": 5,
-   "benchmark_risk_band": 3,
+   "benchmark_risk_band": 2,
    "sectors": [
     [
      "Banks",
-     12.5
+     11.88
     ],
     [
      "Auto Components",
-     10.11
+     9.76
     ],
     [
      "Pharmaceuticals & Biotechnology",
-     9.56
+     8.97
     ],
     [
      "Electrical Equipment",
-     7.97
+     8.08
     ],
     [
-     "Consumer Durables",
-     6.04
+     "Capital Markets",
+     7.41
     ],
     [
      "Other sectors",
-     53.07
+     52.55
     ]
    ],
    "split": [
     [
      "Equity",
-     99.25
+     98.65
     ],
     [
      "Fixed income",
-     0.75
+     1.35
     ]
    ],
    "unhedged": [],
@@ -683,11 +683,9 @@
    "unhedged_short": 0,
    "unhedged_count": 0,
    "name": "Altiva Equity Ex-Top 100 Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Edelweiss Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
-   "unhedged_note": "No derivatives used: as on 31 Oct 2026 the fund holds no futures or options, so there are no unhedged derivative positions. Altiva Equity Ex-Top 100 has not used unhedged derivatives since Sep 2026 (2 months running).",
-   "unhedged_zero_since": "2026-09-30",
    "scheme_details": {
     "as_on": "2026-10-31",
     "plans": "Direct, Regular | Growth, IDCW",
@@ -770,7 +768,9 @@
      "About 99% invested (small caps 71%, mid 23%, large 6%); no short positions."
     ]
    },
-   "split_source": ""
+   "split_source": "",
+   "unhedged_zero_since": "2026-09-30",
+   "unhedged_note": "No derivatives used: as on 30 Nov 2026 the fund holds no futures or options, so there are no unhedged derivative positions. Altiva Equity Ex-Top 100 has not used unhedged derivatives since Sep 2026 (3 months running)."
   },
   "SIF-136": {
    "allocation": [
@@ -5517,228 +5517,228 @@
    "allocation": [
     [
      "eq",
-     35.03
+     40.02
     ],
     [
      "reit",
-     5.78
+     5.73
     ],
     [
      "opt",
-     -0.51
+     -0.58
     ],
     [
      "fi",
-     54.45
+     50.03
     ],
     [
      "invit",
-     5.25
+     4.8
     ],
     [
      "fut",
-     -10.74
+     -14.09
     ]
    ],
-   "net_assets_cr": 616.59,
+   "net_assets_cr": 731.11,
    "top_equity": [
+    [
+     "ACC Ltd",
+     "Cement & Cement Products",
+     5.29
+    ],
     [
      "Orient Cement Ltd",
      "Cement & Cement Products",
-     3.62
-    ],
-    [
-     "Capital Infra Trust",
-     "InvIT",
-     3.62
+     3.68
     ],
     [
      "Oriental Hotels Ltd",
      "Leisure Services",
-     3.13
+     3.53
+    ],
+    [
+     "Capital Infra Trust",
+     "InvIT",
+     3.05
     ],
     [
      "Knowledge Realty Trust",
      "REIT",
-     2.44
-    ],
-    [
-     "ACC Ltd",
-     "Cement & Cement Products",
-     1.98
-    ],
-    [
-     "Brookfield India Real Estate Trust",
-     "REIT",
-     1.85
+     2.05
     ],
     [
      "Embassy Office Parks REIT",
      "REIT",
-     1.49
+     1.86
     ],
     [
-     "Reliance Industries Ltd",
-     "Petroleum Products",
-     1.15
+     "Brookfield India Real Estate Trust",
+     "REIT",
+     1.81
     ],
     [
-     "Bharti Airtel Ltd",
-     "Telecom - Services",
-     1.03
+     "ICICI Bank Ltd",
+     "Banks",
+     1.06
     ],
     [
-     "Wipro Ltd",
-     "IT - Software",
-     0.87
+     "Divi's Laboratories Ltd",
+     "Pharmaceuticals & Biotechnology",
+     1.06
+    ],
+    [
+     "Samvardhana Motherson International Ltd",
+     "Auto Components",
+     1.06
     ]
    ],
    "top_debt": [
     [
      "Julius Baer Capital (India) Pvt Ltd (10-Dec-2026)",
      "CRISIL A1+",
-     7.24
+     6.14
     ],
     [
      "364 DTB (15-JAN-2027)",
      "SOVEREIGN",
-     4.01
+     3.4
+    ],
+    [
+     "91 DTB (28-JAN-2027)",
+     "SOVEREIGN",
+     3.39
+    ],
+    [
+     "91 DTB (18-FEB-2027)",
+     "SOVEREIGN",
+     3.38
     ],
     [
      "8.05% Tata Capital Ltd (07-Sep-2029)",
      "CRISIL AAA",
-     4
-    ],
-    [
-     "7.48% National Bank For Agriculture & Rural Development (15-Sep-2028)",
-     "CRISIL AAA",
-     4
-    ],
-    [
-     "8.1% John Deere Financial India Pvt Ltd (19-Aug-2029)",
-     "CRISIL AAA",
-     3.97
+     3.37
     ]
    ],
    "top_shorts": [
     [
-     "AMBUJA CEMENTS LTD FUT 23-NOV-26",
+     "Ambuja Cements Ltd Fut 29-Dec-26",
      "",
-     -6.05
+     -9.58
     ],
     [
-     "INDIAN HOTELS CO LTD FUT 23-NOV-26",
+     "Indian Hotels Co Ltd Fut 29-Dec-26",
      "",
-     -3.42
+     -3.86
     ],
     [
-     "RELIANCE INDUSTRIES LTD FUT 23-NOV-26",
+     "Reliance Industries Ltd Fut 29-Dec-26",
      "",
      -0.31
     ],
     [
-     "INFOSYS LTD FUT 23-NOV-26",
+     "Infosys Ltd Fut 29-Dec-26",
      "",
-     -0.31
+     -0.26
     ],
     [
-     "BHARTI AIRTEL LTD FUT 23-NOV-26",
+     "Oberoi Realty Ltd Fut 29-Dec-26",
      "",
-     -0.18
+     -0.06
     ]
    ],
-   "equity_gross_pct": 35.03,
-   "equity_net_pct": 1.5,
-   "holdings_count": 206,
-   "turnover_ratio": 1.95,
-   "derivative_gross_exposure_cr": 66.2,
+   "equity_gross_pct": 40.02,
+   "equity_net_pct": 25.35,
+   "holdings_count": 170,
+   "turnover_ratio": 2.4,
+   "derivative_gross_exposure_cr": 106.7,
    "derivative_basis": "futures",
    "risk_band": 2,
    "benchmark_risk_band": 2,
    "sectors": [
     [
      "Cement & Cement Products",
-     5.95
+     9.31
     ],
     [
      "Banks",
-     4.61
-    ],
-    [
-     "IT - Software",
-     4.38
-    ],
-    [
-     "Pharmaceuticals & Biotechnology",
-     3.38
+     6
     ],
     [
      "Leisure Services",
-     3.15
+     3.55
+    ],
+    [
+     "Pharmaceuticals & Biotechnology",
+     2.9
+    ],
+    [
+     "Automobiles",
+     2.42
     ],
     [
      "Other sectors",
-     13.56
+     15.85
     ]
    ],
    "split": [
     [
      "Fixed income",
-     55.3
+     50.27
     ],
     [
      "Collar strategies",
-     24.9
+     26.7
     ],
     [
      "Merger arbitrage",
-     8.7
+     12.5
     ],
     [
      "REITs",
-     5.8
+     5.73
     ],
     [
      "InvITs",
-     5.3
+     4.8
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (35.0%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (40.0%), before futures and options hedges",
    "unhedged": [],
    "unhedged_long": 0,
    "unhedged_short": 0,
    "unhedged_count": 0,
-   "unhedged_note": "None. The short futures on Ambuja Cements (-6.05%) and Indian Hotels (-3.42%) are the hedge leg of merger-arbitrage trades: the fund holds the stocks being acquired (Orient Cement 3.62% and ACC 1.98% against Ambuja; Oriental Hotels 3.13% against Indian Hotels), totalling 8.73%, which matches the 8.7% the AMC reports for merger arbitrage. The small shorts in SAIL and Crompton Greaves are against shares the fund holds. So the shorts are not open directional bets; the AMC reports a portfolio beta of about 0.07.",
+   "unhedged_note": "None. The short futures on Ambuja Cements (-9.58%) and Indian Hotels (-3.86%) are the hedge leg of merger-arbitrage trades: the fund holds the stocks being acquired (ACC 5.29%, Orient Cement 3.68% and Oriental Hotels 3.53%, together 12.50%), which matches the 12.5% the AMC reports for merger arbitrage. The small other shorts are against shares the fund holds. So the shorts are not open directional bets; the AMC reports a portfolio beta of about 0.05 since inception.",
    "name": "Prism Hybrid Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Jio BlackRock Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.jioblackrockamc.com/prismsif/statutory-disclosure/disclosures/monthly-portfolio-disclosure",
-   "split_source": "Prism SIF factsheet, 31 Oct 2026 (fund commentary allocation: collar strategies 24.9%, merger arbitrage 8.7%, REITs 5.8%, InvITs 5.3%, fixed income 43.6%).",
+   "split_source": "Prism SIF factsheet, 30 Nov 2026 (fund commentary: collar strategies 26.7%, merger arbitrage 12.5%, REITs 5.7%, InvITs 4.8%, fixed income 43.7%). Fixed income here is the balance, 50.27%, because it also holds TREPS, margin and net receivables (the portfolio statement shows REITs 5.73% and InvITs 4.80%).",
    "exposure": {
     "items": [
      [
       "Equity held",
-      35.03,
+      40.02,
       "eq"
      ],
      [
       "Hedged by stock futures and options collars",
-      -33.53,
+      -39.2,
       "hd"
      ]
     ],
-    "net": 1.5,
-    "note": "Almost all stock held sits inside collars (stock plus a written call and bought put) or merger-arbitrage trades (Ambuja Cements and Indian Hotels futures short against the targets' stocks), so price moves largely cancel. The AMC states a portfolio beta of about 0.07 and a maximum drawdown of -0.50% in October; it does not print a net equity figure, so 1.5% is the earlier estimate and is indicative. REITs and InvITs are not counted."
+    "net": 0.8,
+    "note": "Almost all stock held sits inside collars (stock plus a written call and bought put) or merger-arbitrage trades (Ambuja Cements and Indian Hotels futures short against the targets' stocks), so price moves largely cancel. The AMC states a portfolio beta of about 0.05 since inception; it prints no net equity figure, so 0.8% (stock outside collars and merger trades) is indicative. REITs and InvITs are not counted."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Prism SIF Factsheet, October 2026 (Jio BlackRock, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "Prism SIF Factsheet, November 2026 (Jio BlackRock, data as on 30 Nov 2026)",
     "inception_date": "2026-07-17",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index (TRI)",
     "benchmark_short": "Nifty 50 Hybrid Composite Debt 50:50",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 10.2046,
+    "nav_regular": 10.3144,
     "ber_regular_pct": 1.38,
     "exit_load": "Nil",
     "exit_load_short": "Nil",
@@ -5782,34 +5782,34 @@
     "benchmark_risk_band": 2
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 8.53,
-    "modified_duration_yr": 1.61,
-    "avg_maturity_yr": 1.87,
-    "macaulay_duration_yr": 1.75,
-    "note": "As stated in the factsheet; calculated on the invested debt corpus"
+    "as_on": "2026-11-30",
+    "avg_maturity_yr": 1.71,
+    "macaulay_duration_yr": 1.6,
+    "modified_duration_yr": 1.47,
+    "note": "As stated in the factsheet; calculated on the invested debt corpus",
+    "ytm_pct": 8.4
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "basis": "From the portfolio: rating of debt and money-market holdings, % of net assets (TREPS excluded)",
     "items": [
      [
       "AAA (NCDs)",
-      25.53
+      21.54
      ],
      [
-      "A1+ (commercial paper)",
-      7.24
+      "A1+ (CD and commercial paper)",
+      9.29
      ],
      [
       "Sovereign (T-bills)",
-      10.47
+      11.53
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Prism Hybrid Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "Prism Hybrid Long-Short Fund factsheet, November 2026",
     "tagline": "Long-term capital appreciation with income, through a multi-strategy, largely hedged mix of equity, debt and derivative strategies.",
     "buckets": [
      {
@@ -5819,7 +5819,7 @@
        "Fixed income"
       ],
       "text": "Corporate bonds (all AAA), a commercial paper and Treasury Bills, plus TREPS (overnight lending against government securities) where spare cash is parked.",
-      "note": "55.3% including TREPS 9.5%, margin and receivables. YTM 8.53%, modified duration 1.61 years."
+      "note": "50.3% including TREPS, margin and receivables (AMC fixed-income line 43.7%). YTM 8.40%, modified duration 1.47 years."
      },
      {
       "name": "Collar strategies",
@@ -5828,7 +5828,7 @@
        "Collar strategies"
       ],
       "text": "Stocks held with a call written and a put bought, plus futures where used, so the fund keeps option premium and carry while price moves largely cancel.",
-      "note": "24.9% per the AMC. Spread across about 35 large and mid-cap names at roughly 0.8% each."
+      "note": "26.7% per the AMC. Spread across about 35 large and mid-cap names at roughly 0.8% each."
      },
      {
       "name": "Merger arbitrage",
@@ -5837,7 +5837,7 @@
        "Merger arbitrage"
       ],
       "text": "Buys the target and shorts the acquirer's futures to capture the deal spread.",
-      "note": "8.7% per the AMC: Orient Cement 3.6% and ACC 2.0% against Ambuja Cements futures -6.05%, Oriental Hotels 3.1% against Indian Hotels futures -3.42%."
+      "note": "12.5% per the AMC, up from 8.7%: ACC 5.3%, Orient Cement 3.7% and Oriental Hotels 3.5% against Ambuja Cements futures -9.58% and Indian Hotels futures -3.86%."
      },
      {
       "name": "REITs",
@@ -5846,7 +5846,7 @@
        "REITs"
       ],
       "text": "Listed real estate trusts held for rental income.",
-      "note": "5.8%: Knowledge Realty 2.4%, Brookfield India 1.9%, Embassy 1.5%."
+      "note": "5.73%: Knowledge Realty 2.05%, Embassy Office Parks 1.86%, Brookfield India 1.81%."
      },
      {
       "name": "InvITs",
@@ -5855,21 +5855,22 @@
        "InvITs"
       ],
       "text": "Infrastructure investment trusts held for distributions.",
-      "note": "5.3%: Capital Infra Trust 3.6%, IRB InvIT 0.8%, Cube Highways 0.6%, Citius Transnet 0.2%."
+      "note": "4.80%: Capital Infra Trust 3.05%, Cube Highways 0.92%, IRB InvIT 0.83%."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "Prism SIF factsheet, October 2026, fund commentary",
+    "as_on": "2026-11-30",
+    "source": "Prism SIF factsheet, November 2026, fund commentary",
     "points": [
-     "Multi-strategy, largely hedged framework: collars 24.9%, merger arbitrage 8.7%, REITs 5.8%, InvITs 5.3%, fixed income 43.6%.",
-     "Nifty 50 TRI +1.95% in October with a -1.72% maximum drawdown; the 10-year G-Sec yield rose from 7.18% to 7.49%. The fund's maximum drawdown was -0.50%.",
-     "Portfolio market beta about 0.07, so very little dependence on market direction.",
-     "Outlook: selectively add merger arbitrage, REITs, InvITs and derivative strategies, keeping capital preservation first.",
+     "Multi-strategy, largely hedged framework: collars 26.7%, merger arbitrage 12.5%, REITs 5.7%, InvITs 4.8%, fixed income 43.7%.",
+     "The fund further increased its allocation to merger arbitrage during November; REITs and InvITs were kept at conservative levels given interest rate volatility, and may be raised selectively if rates stabilise.",
+     "Portfolio market beta since inception about 0.05, so very little dependence on market direction.",
+     "The fund focuses on managing downside risk and portfolio volatility rather than taking part in directional rallies.",
      "Performance is not yet published: the strategy has not completed 6 months."
     ]
-   }
+   },
+   "unhedged_zero_since": "2026-10-31"
   },
   "SIF-21": {
    "allocation": [
