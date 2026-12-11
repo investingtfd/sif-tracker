@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:40:51.730Z",
+ "updated_at": "2026-12-11T07:46:00.049Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -5266,7 +5266,7 @@
       "eq"
      ],
      [
-      "Hedged by short Biocon futures",
+      "Hedged by futures",
       -6.08,
       "hd"
      ]
