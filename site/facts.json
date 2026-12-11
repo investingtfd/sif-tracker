@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:50:23.278Z",
+ "updated_at": "2026-12-11T07:55:25.216Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -7408,6 +7408,10 @@
    "derivative_basis": "futures",
    "sectors": [
     [
+     "Other sectors",
+     18.1
+    ],
+    [
      "Banks",
      9.69
     ],
@@ -7420,16 +7424,12 @@
      3.17
     ],
     [
-     "It - Software",
+     "IT - Software",
      2.83
     ],
     [
      "Pharmaceuticals & Biotechnology",
      2.71
-    ],
-    [
-     "Other sectors",
-     18.1
     ]
    ],
    "split": [
@@ -9592,6 +9592,10 @@
    ],
    "sectors": [
     [
+     "Other sectors",
+     16.37
+    ],
+    [
      "Finance",
      5.41
     ],
@@ -9604,16 +9608,12 @@
      2.82
     ],
     [
-     "Pharmaceuticals and Biotechnology",
+     "Pharmaceuticals & Biotechnology",
      2.31
     ],
     [
      "Diversified FMCG",
      2.27
-    ],
-    [
-     "Other sectors",
-     16.37
     ]
    ],
    "holdings_count": 201,
