@@ -1,16 +1,16 @@
 {
  "source": "SIF360 AMC-wise compilation (provisional, not AMFI)",
  "source_url": "https://www.sif360.com/sif-aum",
- "fetched_at": "2026-12-11T07:59:43.195873Z",
+ "fetched_at": "2026-12-11T11:18:20.680561Z",
  "as_of": "2026-11-30",
- "total_aum_cr": 48441.0,
+ "total_aum_cr": 48654.0,
  "amcs": [
   {
    "rank": 1,
    "sif": "Altiva SIF",
    "amc": "Edelweiss Mutual Fund",
    "aum_cr": 15690.0,
-   "share_pct": 32.4,
+   "share_pct": 32.2,
    "change_cr": 1320.0,
    "change_pct": 9.2,
    "new": false
@@ -29,30 +29,30 @@
    "rank": 3,
    "sif": "Magnum SIF",
    "amc": "SBI Mutual Fund",
-   "aum_cr": 5910.0,
-   "share_pct": 12.2,
-   "change_cr": 226.0,
-   "change_pct": 4.0,
+   "aum_cr": 5901.0,
+   "share_pct": 12.1,
+   "change_cr": 217.0,
+   "change_pct": 3.8,
    "new": false
   },
   {
    "rank": 4,
    "sif": "qsif",
    "amc": "quant Mutual Fund",
-   "aum_cr": 5060.0,
+   "aum_cr": 5055.0,
    "share_pct": 10.4,
-   "change_cr": 648.0,
-   "change_pct": 14.7,
+   "change_cr": 643.0,
+   "change_pct": 14.6,
    "new": false
   },
   {
    "rank": 5,
    "sif": "Infinity SIF",
    "amc": "Kotak Mahindra Mutual Fund",
-   "aum_cr": 4669.0,
+   "aum_cr": 4659.0,
    "share_pct": 9.6,
-   "change_cr": 828.0,
-   "change_pct": 21.6,
+   "change_cr": 818.0,
+   "change_pct": 21.3,
    "new": false
   },
   {
@@ -60,7 +60,7 @@
    "sif": "Redhex SIF",
    "amc": "HSBC Mutual Fund",
    "aum_cr": 2113.0,
-   "share_pct": 4.4,
+   "share_pct": 4.3,
    "change_cr": 317.0,
    "change_pct": 17.7,
    "new": false
@@ -69,10 +69,10 @@
    "rank": 7,
    "sif": "Titanium SIF",
    "amc": "Tata Mutual Fund",
-   "aum_cr": 1465.0,
+   "aum_cr": 1456.0,
    "share_pct": 3.0,
-   "change_cr": 256.0,
-   "change_pct": 21.2,
+   "change_cr": 247.0,
+   "change_pct": 20.4,
    "new": false
   },
   {
@@ -97,22 +97,22 @@
   },
   {
    "rank": 10,
+   "sif": "Summit SIF",
+   "amc": "Invesco Mutual Fund",
+   "aum_cr": 871.0,
+   "share_pct": 1.8,
+   "change_cr": 455.0,
+   "change_pct": 109.4,
+   "new": false
+  },
+  {
+   "rank": 11,
    "sif": "Prism SIF",
    "amc": "Jio BlackRock Mutual Fund",
    "aum_cr": 744.0,
    "share_pct": 1.5,
    "change_cr": 128.0,
    "change_pct": 20.8,
-   "new": false
-  },
-  {
-   "rank": 11,
-   "sif": "Summit SIF",
-   "amc": "Invesco Mutual Fund",
-   "aum_cr": 623.0,
-   "share_pct": 1.3,
-   "change_cr": 207.0,
-   "change_pct": 49.8,
    "new": false
   },
   {
@@ -189,10 +189,10 @@
    "rank": 19,
    "sif": "WSIF",
    "amc": "The Wealth Company Mutual Fund",
-   "aum_cr": 141.0,
+   "aum_cr": 139.0,
    "share_pct": 0.3,
-   "change_cr": 19.0,
-   "change_pct": 15.6,
+   "change_cr": 17.0,
+   "change_pct": 13.9,
    "new": false
   },
   {

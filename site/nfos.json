@@ -84,6 +84,20 @@
    "first_seen": "2026-11-04"
   },
   {
+   "name": "Infinity Active Asset Allocator Long-Short Fund",
+   "amc": "Kotak Mutual Fund",
+   "strategy": "Active Asset Allocator Long-Short",
+   "open": "2026-12-14",
+   "close": "2026-12-22",
+   "sources": [
+    "SEBI filings (Mutual Funds draft)"
+   ],
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/jun-2026/infinity-active-asset-allocator-long-short-fund_102355.html",
+   "note": "Upcoming soon: SEBI draft filed 24 Jun 2026 by Kotak Mutual Fund (Infinity SIF). NFO dates 14 - 22 Dec 2026 per SIFscan (11 Dec 2026); verify on Kotak SIF page. Risk band 3 (per Ashish, 25 Nov 2026).",
+   "amfi": false,
+   "first_seen": "2026-11-08"
+  },
+  {
    "name": "Accelerate Equity Long-Short Fund",
    "amc": "Axis Mutual Fund",
    "strategy": "Equity Long-Short",
@@ -187,20 +201,6 @@
    "note": "Upcoming soon: SEBI nod for the Fokkus SIF platform reported 22 Sep 2026; no scheme or NFO dates announced yet.",
    "amfi": false,
    "first_seen": "2026-10-30"
-  },
-  {
-   "name": "Infinity Active Asset Allocator Long-Short Fund",
-   "amc": "Kotak Mutual Fund",
-   "strategy": "Active Asset Allocator Long-Short",
-   "open": null,
-   "close": null,
-   "sources": [
-    "SEBI filings (Mutual Funds draft)"
-   ],
-   "url": "https://www.sebi.gov.in/filings/mutual-funds/jun-2026/infinity-active-asset-allocator-long-short-fund_102355.html",
-   "note": "Upcoming soon: SEBI draft filed 24 Jun 2026 by Kotak Mutual Fund (Infinity SIF). No NFO dates announced yet; launch not confirmed. Risk band 3 (per Ashish, 25 Nov 2026).",
-   "amfi": false,
-   "first_seen": "2026-11-08"
   },
   {
    "name": "Platinum Sectoral Debt Long-Short Fund",
