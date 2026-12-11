@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:27:53.497Z",
+ "updated_at": "2026-12-11T07:40:51.730Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -934,12 +934,12 @@
      42.26
     ],
     [
-     "Arbitrage",
-     27.04
-    ],
-    [
      "Fixed income",
      30.7
+    ],
+    [
+     "Arbitrage",
+     27.04
     ],
     [
      "Long derivatives (exposure)",
@@ -1467,12 +1467,12 @@
      20.07
     ],
     [
-     "Long derivatives (exposure)",
-     0.51
-    ],
-    [
      "Short derivatives (exposure)",
      3.17
+    ],
+    [
+     "Long derivatives (exposure)",
+     0.51
     ]
    ],
    "unhedged": [
@@ -1713,12 +1713,12 @@
      20.64
     ],
     [
-     "Long derivatives (exposure)",
-     0.92
-    ],
-    [
      "Short derivatives (exposure)",
      1.86
+    ],
+    [
+     "Long derivatives (exposure)",
+     0.92
     ]
    ],
    "unhedged": [
@@ -2146,6 +2146,10 @@
    ],
    "split": [
     [
+     "Fixed income",
+     41.7
+    ],
+    [
      "Equity",
      39.71
     ],
@@ -2154,20 +2158,16 @@
      16.99
     ],
     [
-     "Fixed income",
-     41.7
-    ],
-    [
-     "REITs",
-     1.66
+     "Short derivatives (exposure)",
+     6.42
     ],
     [
      "Long derivatives (exposure)",
      4.89
     ],
     [
-     "Short derivatives (exposure)",
-     6.42
+     "REITs",
+     1.66
     ]
    ],
    "sector_note": "Share of the fund held in stocks (56.7%), before futures and options hedges",
@@ -3255,12 +3255,12 @@
      74.14
     ],
     [
-     "Covered calls",
-     9.3
-    ],
-    [
      "Fixed income",
      16.5
+    ],
+    [
+     "Covered calls",
+     9.3
     ],
     [
      "Long derivatives (exposure)",
@@ -4054,16 +4054,16 @@
      62
     ],
     [
+     "Fixed income and cash",
+     28.7
+    ],
+    [
      "InvITs",
      5.9
     ],
     [
      "Covered calls",
      3.4
-    ],
-    [
-     "Fixed income and cash",
-     28.7
     ]
    ],
    "unhedged": [
@@ -4727,20 +4727,20 @@
      51.5
     ],
     [
-     "Silver futures",
-     9
+     "Fixed income and cash",
+     34.05
     ],
     [
-     "Gold futures",
-     2.05
+     "Silver futures",
+     9
     ],
     [
      "Covered calls",
      3.4
     ],
     [
-     "Fixed income and cash",
-     34.05
+     "Gold futures",
+     2.05
     ]
    ],
    "unhedged": [
@@ -5085,12 +5085,12 @@
      63.06
     ],
     [
-     "Arbitrage (hedged equity)",
-     6.08
-    ],
-    [
      "Fixed income and cash",
      30.86
+    ],
+    [
+     "Arbitrage (hedged equity)",
+     6.08
     ]
    ],
    "sector_note": "Share of the fund held in stocks (69.1%), before futures and options hedges",
@@ -6265,12 +6265,12 @@
      14.17
     ],
     [
-     "Margin locked",
-     2.07
-    ],
-    [
      "Long derivatives (exposure)",
      10.87
+    ],
+    [
+     "Margin locked",
+     2.07
     ]
    ],
    "unhedged": [
@@ -6528,12 +6528,12 @@
      55.49
     ],
     [
-     "Covered calls",
-     19.01
-    ],
-    [
      "Fixed income",
      20.64
+    ],
+    [
+     "Covered calls",
+     19.01
     ],
     [
      "Margin locked",
@@ -6820,12 +6820,12 @@
      60.43
     ],
     [
-     "Covered calls",
-     4.13
-    ],
-    [
      "Fixed income",
      34.34
+    ],
+    [
+     "Covered calls",
+     4.13
     ],
     [
      "Margin locked",
@@ -7196,16 +7196,16 @@
    ],
    "split": [
     [
-     "Equity",
-     10.33
+     "Fixed income",
+     45.7
     ],
     [
      "Covered calls",
      32.82
     ],
     [
-     "Fixed income",
-     45.7
+     "Equity",
+     10.33
     ],
     [
      "Margin locked",
@@ -7216,20 +7216,20 @@
      3.16
     ],
     [
-     "Commodity arbitrage (exposure)",
-     1.95
-    ],
-    [
      "Commodity derivatives (exposure)",
      1.97
     ],
     [
-     "Long derivatives (exposure)",
-     1.17
+     "Commodity arbitrage (exposure)",
+     1.95
     ],
     [
      "Short derivatives (exposure)",
      1.56
+    ],
+    [
+     "Long derivatives (exposure)",
+     1.17
     ]
    ],
    "sector_note": "Share of the fund held in stocks (43.1%), before futures and options hedges",
@@ -7587,12 +7587,12 @@
      79.06
     ],
     [
-     "Covered calls",
-     6.22
-    ],
-    [
      "Fixed income",
      12.61
+    ],
+    [
+     "Covered calls",
+     6.22
     ],
     [
      "Margin locked",
@@ -8229,12 +8229,12 @@
      29.31
     ],
     [
-     "Margin locked",
-     4.1
-    ],
-    [
      "Long derivatives (exposure)",
      16.58
+    ],
+    [
+     "Margin locked",
+     4.1
     ],
     [
      "Short derivatives (exposure)",
@@ -8524,12 +8524,12 @@
      21.2
     ],
     [
-     "Margin locked",
-     0.87
-    ],
-    [
      "Long derivatives (exposure)",
      5.7
+    ],
+    [
+     "Margin locked",
+     0.87
     ]
    ],
    "sectors": [
@@ -9074,12 +9074,12 @@
      23.1
     ],
     [
-     "REITs",
-     1.62
-    ],
-    [
      "Short derivatives (exposure)",
      6.98
+    ],
+    [
+     "REITs",
+     1.62
     ],
     [
      "Long derivatives (exposure)",
@@ -9229,6 +9229,10 @@
      5.67
     ],
     [
+     "Long derivatives (exposure)",
+     5.37
+    ],
+    [
      "Other derivative strategies",
      5.24
     ],
@@ -9239,10 +9243,6 @@
     [
      "InvITs",
      2.82
-    ],
-    [
-     "Long derivatives (exposure)",
-     5.37
     ]
    ],
    "split_source": "Kotak Infinity SIF factsheet as on 30 Nov 2026 (AMC's own classification, as printed; cash and others trimmed 0.01 for rounding). Fixed income is the AMC's Debt Instruments. REITs 3.06 and InvITs 2.82 split from the five trust rows (AMC prints 5.88 together). Cross-checked against workbook IHLS30nov.xlsx (net assets, equity 32.25, trusts 3.06 and 2.82).",
@@ -9724,6 +9724,10 @@
      77.63
     ],
     [
+     "Long derivatives (exposure)",
+     12.96
+    ],
+    [
      "Fixed income",
      11.79
     ],
@@ -9734,10 +9738,6 @@
     [
      "Margin locked",
      1.62
-    ],
-    [
-     "Long derivatives (exposure)",
-     12.96
     ]
    ],
    "name": "Altiva Equity Long-Short Fund",
@@ -10170,16 +10170,12 @@
    ],
    "split": [
     [
-     "Equity",
-     0.39
+     "Collar strategies",
+     53.93
     ],
     [
      "Arbitrage",
      13.91
-    ],
-    [
-     "Collar strategies",
-     53.93
     ],
     [
      "Commodity arbitrage",
@@ -10192,6 +10188,10 @@
     [
      "Margin locked",
      10.02
+    ],
+    [
+     "Equity",
+     0.39
     ]
    ],
    "unhedged": [],
@@ -10822,16 +10822,16 @@
      58.32
     ],
     [
+     "Long derivatives (exposure)",
+     36.87
+    ],
+    [
      "Fixed income",
      30.68
     ],
     [
      "Margin locked",
      11
-    ],
-    [
-     "Long derivatives (exposure)",
-     36.87
     ]
    ],
    "split_source": "Sundaram November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = TREPS and net current assets after taking out the derivative notional and margin; Margin locked = margin money for derivatives. Index futures are shown on top of the 100%.",
