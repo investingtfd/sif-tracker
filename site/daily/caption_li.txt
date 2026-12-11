@@ -1,6 +1,6 @@
 Ashish Jain | ARN-294841 | AMFI Registered Mutual Fund & SIF Distributor
 
-📊 SIF daily sheet. NAV as on 9 Dec 2026: 31 of 40 SIFs up on the day. Best: qsif Sector Rotation +0.6%. Weakest: qsif Hybrid −0.3%.
+📊 SIF daily sheet. NAV as on 10 Dec 2026: 6 of 41 SIFs up on the day. Best: qsif Hybrid +0.4%. Weakest: qsif Sector Rotation −1.2%.
 
 ▪️ 1D, 1W, 1M, 3M, 6M and since start
 ▪️ Risk-adjusted (Sharpe) rank and SD (volatility) within each strategy
