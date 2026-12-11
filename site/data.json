@@ -13187,15 +13187,19 @@
         {
           "date": "2026-12-09",
           "nav": 10.4065
+        },
+        {
+          "date": "2026-12-10",
+          "nav": 10.38
         }
       ],
-      "latest_date": "2026-12-09",
-      "latest_nav": 10.4065,
-      "change_since_first_pct": 3.87,
-      "change_1d_pct": 0.15,
-      "return_1m_pct": -0.53,
-      "return_3m_pct": -0.96,
-      "return_annualised_pct": 5.61
+      "latest_date": "2026-12-10",
+      "latest_nav": 10.38,
+      "change_since_first_pct": 3.61,
+      "change_1d_pct": -0.25,
+      "return_1m_pct": -0.78,
+      "return_3m_pct": -1.2,
+      "return_annualised_pct": 5.2
     },
     {
       "scheme_code": "SIF-93",
@@ -13828,15 +13832,19 @@
         {
           "date": "2026-12-09",
           "nav": 12.8757
+        },
+        {
+          "date": "2026-12-10",
+          "nav": 12.8349
         }
       ],
-      "latest_date": "2026-12-09",
-      "latest_nav": 12.8757,
-      "change_since_first_pct": 28.64,
-      "change_1d_pct": -0.12,
-      "return_1m_pct": -0.33,
-      "return_3m_pct": -0.14,
-      "return_annualised_pct": 49.39
+      "latest_date": "2026-12-10",
+      "latest_nav": 12.8349,
+      "change_since_first_pct": 28.23,
+      "change_1d_pct": -0.32,
+      "return_1m_pct": -0.64,
+      "return_3m_pct": -1.66,
+      "return_annualised_pct": 48.38
     },
     {
       "scheme_code": "SIF-96",
@@ -17903,15 +17911,19 @@
         {
           "date": "2026-12-09",
           "nav": 10.4969
+        },
+        {
+          "date": "2026-12-10",
+          "nav": 10.4634
         }
       ],
-      "latest_date": "2026-12-09",
-      "latest_nav": 10.4969,
-      "change_since_first_pct": 5.01,
-      "change_1d_pct": 0.08,
-      "return_1m_pct": 0.75,
-      "return_3m_pct": 1.41,
-      "return_annualised_pct": 10.19
+      "latest_date": "2026-12-10",
+      "latest_nav": 10.4634,
+      "change_since_first_pct": 4.68,
+      "change_1d_pct": -0.32,
+      "return_1m_pct": 0.43,
+      "return_3m_pct": 1.0,
+      "return_annualised_pct": 9.44
     },
     {
       "scheme_code": "SIF-126",
@@ -22888,15 +22900,19 @@
         {
           "date": "2026-12-09",
           "nav": 10.1823
+        },
+        {
+          "date": "2026-12-10",
+          "nav": 10.1666
         }
       ],
-      "latest_date": "2026-12-09",
-      "latest_nav": 10.1823,
-      "change_since_first_pct": 1.63,
-      "change_1d_pct": 0.13,
-      "return_1m_pct": 0.92,
+      "latest_date": "2026-12-10",
+      "latest_nav": 10.1666,
+      "change_since_first_pct": 1.47,
+      "change_1d_pct": -0.15,
+      "return_1m_pct": 0.77,
       "return_3m_pct": null,
-      "return_annualised_pct": 11.54
+      "return_annualised_pct": 10.18
     },
     {
       "scheme_code": "SIF-174",
@@ -23146,15 +23162,19 @@
         {
           "date": "2026-12-09",
           "nav": 10.092
+        },
+        {
+          "date": "2026-12-10",
+          "nav": 10.1222
         }
       ],
-      "latest_date": "2026-12-09",
-      "latest_nav": 10.092,
-      "change_since_first_pct": 0.82,
-      "change_1d_pct": -0.19,
-      "return_1m_pct": 0.62,
+      "latest_date": "2026-12-10",
+      "latest_nav": 10.1222,
+      "change_since_first_pct": 1.12,
+      "change_1d_pct": 0.3,
+      "return_1m_pct": 0.92,
       "return_3m_pct": null,
-      "return_annualised_pct": 8.88
+      "return_annualised_pct": 11.96
     },
     {
       "scheme_code": "SIF-183",
