@@ -1,5 +1,50 @@
 # SIF Tracker daily run log
 
+## 2026-12-12 Lisbon time (reduced sweep: only the AMCs with funds below 30 Nov were opened)
+Result: nothing changed; facts.json not committed.
+Checklist: not a full L15 sweep. Opened Arudha and tried Arthaya. Other AMCs were not re-opened (already at 30 Nov). Altiva SIF-11/161 Excel replacement, Mahindra, new funds SIF-183/192/197 and the factsheet pass were not done in this run.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- Altiva SIF-11 and SIF-161: the 30 Nov Excel is out but both funds stay on the factsheet figures until the hand-built AMC-style splits are reconciled to the Excel (L25). Next run.
+
+### Data completeness
+Up to date: 34 of 41 SIF funds (83%) have data as on 30 Nov 2026 (unchanged from the 11 Dec run)
+of which 32 from the full Excel portfolio and 2 from the factsheet only (SIF-11, SIF-161)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid | Arudha | 15 Oct 2026 | Newest monthly file on the page is 30 Sep (loader read it; nothing for Oct or Nov); newest fortnightly is 15 Oct; newest factsheet September |
+| SIF-62 Arudha Equity | Arudha | 31 Oct 2026 | Same: newest monthly file is 30 Sep, newest factsheet September |
+| SIF-114 Arthaya Equity LS | Arthaya (Union MF) | 30 Sep 2026 | Navigation to unionmf.com/arthayasif was denied or failed in the browser pane |
+| SIF-174 MSIF Equity LS | Mahindra Manulife | 31 Oct 2026 | Not opened: the legal-gate tick was blocked on the previous run |
+| SIF-183 Eminence Hybrid LS | AlphaGrep | not in tracker yet | Not looked up in this run; no portfolio on 11 Dec |
+| SIF-192 H-SIF Hybrid LS | not identified | not in tracker yet | Not looked up |
+| SIF-197 Infinity Equity LS | Kotak | not in tracker yet | Not looked up |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Site would not open | Arthaya SIF-114 | unionmf.com/arthayasif navigation denied or failed | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads, the next run reads it |
+| 2 | Mahindra page not read | Mahindra SIF-174 | Legal-gate click was denied by the safety check on 11 Dec; not retried | Needs Ashish: tick the "not a US person" box once on mahindramanulife.com/msif/downloads in the browser pane |
+| 3 | Not a full sweep | All other AMCs | Run limited to the AMCs with funds below target | Will retry automatically next run |
+| 4 | Altiva Excel not loaded | Altiva SIF-11, SIF-161 | See above | Will retry automatically next run |
+| 5 | New funds not set up | SIF-183, SIF-192, SIF-197 | Not looked up | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Arudha / Bandhan | 40, 62 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep 2026 (monthly) | Sep 2026 | nothing new | none |
+| Arthaya / Union | 114 | 30 Sep | 🟥 0% | blocked | not seen | not seen | skipped: site would not open | none |
+| Altiva / Edelweiss | 11, 122, 161 | 30 Nov | 🟧 SIF-11, 161 50%; 🟩 SIF-122 100% | not re-opened | 30 Nov 2026 (per 11 Dec log) | not re-checked | deferred | none |
+| Mahindra, AlphaGrep, others | | | | not opened / not re-opened, already at 30 Nov | | | not checked | none |
+
+Industry AUM (AMFI): not checked in this run.
+Strategy-split check (Step 3g): not run.
+Key-details check (Step 3h): not run.
+
 ## 2026-12-11 08:25 Lisbon time (partial sweep: only the AMCs with funds below 30 Nov were opened)
 Result: 2 funds updated (Altiva SIF-122, Prism SIF-138); facts.json committed and verified (38 funds, none lost; no risk band set to null by this run).
 Checklist: not a full L35 sweep. This run opened only the AMCs that had a fund below the target month or a missing fund. The other AMCs were not re-opened (already at 30 Nov). L32 per-fund checks were not run for them.
