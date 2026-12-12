@@ -1,4 +1,19 @@
 {
- "checked_at": "2026-12-11",
- "items": []
+ "checked_at": "2026-12-12",
+ "items": [
+  {
+   "name": "MSIF Hybrid Long-Short Fund",
+   "amc": "Mahindra Manulife Mutual Fund",
+   "strategy": "Hybrid Long-Short",
+   "open": "2026-11-27",
+   "close": "2026-12-11",
+   "sources": [
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime",
+    "SIFscan"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-12"
+  }
+ ]
 }
