@@ -23310,15 +23310,19 @@
         {
           "date": "2026-12-10",
           "nav": 10.1222
+        },
+        {
+          "date": "2026-12-11",
+          "nav": 10.1045
         }
       ],
-      "latest_date": "2026-12-10",
-      "latest_nav": 10.1222,
-      "change_since_first_pct": 1.12,
-      "change_1d_pct": 0.3,
-      "return_1m_pct": 0.92,
+      "latest_date": "2026-12-11",
+      "latest_nav": 10.1045,
+      "change_since_first_pct": 0.94,
+      "change_1d_pct": -0.17,
+      "return_1m_pct": 0.54,
       "return_3m_pct": null,
-      "return_annualised_pct": 11.96
+      "return_annualised_pct": 9.71
     },
     {
       "scheme_code": "SIF-183",
