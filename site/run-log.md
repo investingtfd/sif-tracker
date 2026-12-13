@@ -1,5 +1,48 @@
 # SIF Tracker daily run log
 
+## 2026-12-13 12:50 Lisbon time (limited sweep: only the AMCs with funds below 30 Nov were opened)
+Result: nothing changed; facts.json not committed.
+Checklist: not a full L15/L35 sweep. Opened Arudha (loader plus link scan) and tried Arthaya and Mahindra. All other AMCs were not re-opened (already at 30 Nov). The factsheet pass, per-fund completeness checks (L32), Altiva SIF-11/161 Excel replacement and risk-band re-read were not done in this run.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- Altiva SIF-11 and SIF-161: 30 Nov Excel is out; both stay on factsheet figures until the AMC-style splits are reconciled (L25). Next run.
+- Funds on 30 Nov without scheme_details or strategy_overview or commentary (SIF-136, 150, 96, 21, 40, 62, 114, 177, 190 and others): not backfilled in this run.
+
+### Data completeness
+Up to date: 34 of 41 SIF funds (83%) have data as on 30 Nov 2026 (unchanged)
+of which 32 from the full Excel portfolio and 2 from the factsheet only (SIF-11, SIF-161)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid | Arudha | 15 Oct 2026 | Newest monthly file on the page is still 30 Sep (loader read it, older than the loaded entry); only a fortnightly 15 Oct file is newer; newest factsheet September |
+| SIF-62 Arudha Equity | Arudha | 31 Oct 2026 | Newest monthly file still 30 Sep; newest factsheet September |
+| SIF-114 Arthaya Equity LS | Arthaya (Union MF) | 30 Sep 2026 | Navigation to unionmf.com/arthayasif denied or failed again |
+| SIF-174 MSIF Equity LS | Mahindra Manulife | 31 Oct 2026 | Page opens, but the US-person declaration button was not clicked in this unattended run (a legal attestation; earlier attempt was blocked by the safety check) |
+| SIF-183 Eminence Hybrid LS | AlphaGrep | not in tracker yet | NFO closed 28 Oct; no month-end portfolio found yet |
+| SIF-192 H-SIF Hybrid LS | HDFC Mutual Fund (H-SIF) | not in tracker yet | Identified as HDFC's first SIF; NFO 13-27 Nov 2026, so first month-end portfolio is 31 Dec 2026 |
+| SIF-197 Infinity Equity LS | Kotak | not in tracker yet | New fund, first month-end portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Site would not open | Arthaya SIF-114 | unionmf.com navigation denied or failed | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads, the next run reads it |
+| 2 | Legal gate not ticked | Mahindra SIF-174 | Clicking the "not a US person" attestation unattended was not done | Needs Ashish: tick the box once on mahindramanulife.com/msif/downloads in the browser pane, or confirm in chat that the run may click it |
+| 3 | Not a full sweep | All other AMCs | Run limited to AMCs with funds below target | Will retry automatically next run |
+| 4 | Altiva Excel not loaded | SIF-11, SIF-161 | See above | Will retry automatically next run |
+| 5 | New funds not set up | SIF-183, SIF-192, SIF-197 | No month-end portfolio yet | Will retry automatically next run |
+
+### AMC by AMC (only the AMCs checked)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Arudha / Bandhan | 40, 62 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep 2026 (monthly) | Sep 2026 | nothing new | none |
+| Arthaya / Union MF | 114 | 30 Sep | 🟥 0% | blocked | not seen | not seen | skipped: site would not open | none |
+| Mahindra Manulife | 174 | 31 Oct | 🟥 0% | yes (gate not ticked) | not read | not read | skipped: legal gate | none |
+other AMCs: not re-opened, already at 30 Nov.
+Industry AUM (AMFI): as on 30 Nov 2026
+
 ## 2026-12-12 Lisbon time (reduced sweep: only the AMCs with funds below 30 Nov were opened)
 Result: nothing changed; facts.json not committed.
 Checklist: not a full L15 sweep. Opened Arudha and tried Arthaya. Other AMCs were not re-opened (already at 30 Nov). Altiva SIF-11/161 Excel replacement, Mahindra, new funds SIF-183/192/197 and the factsheet pass were not done in this run.
