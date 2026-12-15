@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:58:06.681Z",
+ "updated_at": "2026-12-15T16:00:28.660Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -10453,181 +10453,239 @@
    "allocation": [
     [
      "eq",
-     34.97
+     77.9
     ],
     [
      "fut",
-     -0.84
+     -1.72
     ],
     [
      "fi",
-     65.87
+     18.54
+    ],
+    [
+     "mf",
+     8.3
     ]
    ],
-   "net_assets_cr": 169.79,
+   "net_assets_cr": 218.07,
    "top_equity": [
     [
-     "ICICI Bank Limited",
+     "HDFC Bank Limited",
      "Banks",
-     2.91
+     5.71
     ],
     [
      "Reliance Industries Limited",
      "Petroleum Products",
-     2.79
+     4.92
+    ],
+    [
+     "ICICI Bank Limited",
+     "Banks",
+     4.85
     ],
     [
      "Kotak Mahindra Bank Ltd",
      "Banks",
-     2
-    ],
-    [
-     "Tech Mahindra Limited",
-     "IT - Software",
-     1.95
-    ],
-    [
-     "HDFC Bank Limited",
-     "Banks",
-     1.94
+     3.49
     ],
     [
      "Bharti Airtel Limited",
      "Telecom - Services",
-     1.48
+     2.81
     ],
     [
-     "Torrent Pharmaceuticals Limited",
-     "Pharmaceuticals & Biotechnology",
-     1.46
+     "Larsen & Toubro Limited",
+     "Construction",
+     2.67
     ],
     [
-     "Zydus Lifesciences Limited",
-     "Pharmaceuticals & Biotechnology",
-     1.03
-    ],
-    [
-     "Eternal Limited",
+     "Trent Limited",
      "Retailing",
-     1
+     1.96
+    ],
+    [
+     "Hero MotoCorp Limited",
+     "Automobiles",
+     1.94
     ],
     [
      "DLF Limited",
      "Realty",
-     0.99
+     1.9
+    ],
+    [
+     "Tech Mahindra Limited",
+     "IT - Software",
+     1.86
     ]
    ],
    "top_debt": [],
    "top_shorts": [
     [
-     "Britannia Industries Limited November 2026 Future",
-     "Food Products",
-     -0.27
+     "One 97 Communications Limited December 2026 Future",
+     "Financial Technology (Fintech)",
+     -0.72
     ],
     [
-     "Colgate Palmolive (India) Limited November 2026 Future",
+     "Colgate Palmolive (India) Limited December 2026 Future",
      "Personal Products",
-     -0.25
+     -0.69
     ],
     [
-     "Shriram Finance Limited November 2026 Future",
-     "Finance",
-     -0.24
+     "Britannia Industries Limited December 2026 Future",
+     "Food Products",
+     -0.35
     ],
     [
-     "Ambuja Cements Limited November 2026 Future",
-     "Cement & Cement Products",
-     -0.07
+     "HDFC Life Insurance Company Limited December 2026 Future",
+     "Insurance",
+     -0.3
+    ],
+    [
+     "Jubilant Foodworks Limited December 2026 Future",
+     "Leisure Services",
+     -0.22
     ]
    ],
-   "equity_gross_pct": 34.97,
-   "equity_net_pct": 34.13,
-   "holdings_count": 41,
-   "turnover_ratio": 0.01,
-   "derivative_gross_exposure_cr": 1.43,
+   "equity_gross_pct": 77.9,
+   "equity_net_pct": 76.18,
+   "holdings_count": 69,
+   "turnover_ratio": 0.08,
+   "derivative_gross_exposure_cr": 10.09,
    "derivative_basis": "futures",
-   "risk_band": null,
+   "risk_band": 5,
    "sectors": [
     [
      "Banks",
-     8.76
+     17.03
     ],
     [
      "IT - Software",
-     3.37
-    ],
-    [
-     "Pharmaceuticals & Biotechnology",
-     2.98
-    ],
-    [
-     "Petroleum Products",
-     2.79
+     5.71
     ],
     [
      "Consumer Durables",
-     2.26
+     4.99
+    ],
+    [
+     "Petroleum Products",
+     4.92
+    ],
+    [
+     "Retailing",
+     4.88
     ],
     [
      "Other sectors",
-     14.81
+     40.37
     ]
    ],
    "split": [
     [
-     "Fixed income",
-     65.03
-    ],
-    [
      "Equity",
-     34.97
+     77.9
     ],
     [
-     "Short derivatives (exposure)",
-     0.83
+     "Fixed income",
+     22.1
     ]
    ],
    "unhedged": [
     [
-     "Britannia Industries Limited (futures)",
-     "Food Products",
-     -0.27
+     "State Bank of India December 2026 Future",
+     "Banks",
+     0.95
     ],
     [
-     "Colgate Palmolive (India) Limited (futures)",
+     "Colgate Palmolive (India) Limited December 2026 Future",
      "Personal Products",
-     -0.25
+     -0.69
     ],
     [
-     "Shriram Finance Limited (futures)",
+     "Larsen & Toubro Limited December 2026 Future",
+     "Construction",
+     0.47
+    ],
+    [
+     "Britannia Industries Limited December 2026 Future",
+     "Food Products",
+     -0.35
+    ],
+    [
+     "HDFC Life Insurance Company Limited December 2026 Future",
+     "Insurance",
+     -0.3
+    ],
+    [
+     "Wipro Limited December 2026 Future",
+     "IT - Software",
+     -0.22
+    ],
+    [
+     "Vishal Mega Mart Limited December 2026 Future",
+     "Retailing",
+     -0.22
+    ],
+    [
+     "Power Finance Corporation Limited December 2026 Future",
      "Finance",
-     -0.24
+     -0.22
     ],
     [
-     "Ambuja Cements Limited (futures)",
-     "Cement & Cement Products",
-     -0.07
+     "Jubilant Foodworks Limited December 2026 Future",
+     "Leisure Services",
+     -0.22
+    ],
+    [
+     "Swiggy Limited December 2026 Future",
+     "Retailing",
+     -0.21
     ]
    ],
-   "unhedged_count": 4,
-   "unhedged_long": 0,
-   "unhedged_short": 0.83,
+   "unhedged_count": 10,
+   "unhedged_long": 1.42,
+   "unhedged_short": 2.43,
    "name": "MSIF Equity Long-Short Fund",
-   "as_of": "2026-10-31",
+   "as_of": "2026-11-30",
    "source": "Mahindra Manulife Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.mahindramanulife.com/msif/downloads",
-   "split_source": "Mahindra Manulife monthly portfolio as on 31 Oct 2026. Fixed income includes cash and units of Mahindra Manulife Liquid Fund (8.85%), net of the short futures value. Fund allotted 22 Oct 2026, so this is its first, part-month portfolio.",
-   "unhedged_note": "Short futures on stocks the fund does not hold, as % of net assets. Mahindra Manulife itself lists all four as non-hedging positions (total -0.83% of net assets). The fund uses no options.",
-   "unhedged_source": "MSIF portfolio workbook, October 2026",
+   "split_source": "Mahindra Manulife monthly portfolio as on 30 Nov 2026. Fixed income is the balance of the fund: cash and units of Mahindra Manulife Liquid Fund (8.30%, held as margin for derivatives), net of futures exposure and other liabilities.",
+   "unhedged_note": "Futures the fund is not using to hedge a holding, as % of net assets (net -1.01%, matching the AMC's own non-hedging total of -1.01%). Short futures on stocks the fund does not hold are counted even where the AMC may call them hedges. Hedging futures against held stocks (One 97 Communications, -0.72%) are not counted. A Nifty option (0.03%) is a bought position and not counted.",
+   "unhedged_source": "Mahindra Manulife monthly portfolio as on 30 Nov 2026",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "MSIF Monthly Portfolio Statement as on 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "MSIF Fund Facts, Nov 2026 (monthly factsheet)",
     "inception_date": "2026-10-22",
     "benchmark": "AMFI Tier I benchmark, i.e. Nifty 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
     "strategy_type": "Open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivatives",
-    "nav_regular": 10.0364
-   }
+    "nav_regular": 10.5559,
+    "ber_regular_pct": 2.08,
+    "benchmark_risk_band": 3,
+    "exit_load": "0.5% is payable if units are redeemed / switched out up to 3 months from date of allotment. Nil if units are redeemed / switched out after 3 months from the date of allotment. First in First out basis (FIFO).",
+    "exit_load_short": "0.50% if sold within 3 months, nil after",
+    "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter (accredited investors: Rs. 1,00,000)",
+    "min_application_short": "₹10,00,000",
+    "min_sip_stp_swp": "Rs. 5,000 monthly SIP, or 4 quarterly instalments of Rs. 5,000, each in multiples of Re. 1",
+    "min_sip_short": "₹5,000",
+    "fund_managers": [
+     {
+      "name": "Aalap Shah",
+      "role": "Fund manager",
+      "experience_years": 20,
+      "since": "2026-10-22"
+     },
+     {
+      "name": "Abhishek Jaiswal",
+      "role": "Fund manager",
+      "experience_years": 18,
+      "since": "2026-10-22"
+     }
+    ]
+   },
+   "benchmark_risk_band": 3
   },
   "SIF-169": {
    "name": "Titanium Active Asset Allocator Long-Short Fund",
