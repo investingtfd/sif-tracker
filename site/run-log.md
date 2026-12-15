@@ -1,5 +1,38 @@
 # SIF Tracker daily run log
 
+## 2026-12-15 07:15 Lisbon time (limited sweep: only AMCs with funds below 30 Nov were tried)
+Result: nothing changed; facts.json not committed.
+Checklist: not a full L15 sweep. Only Arudha (loader plus link scan), Arthaya and Mahindra were tried. All other AMCs were not re-opened (already at 30 Nov). The factsheet pass, Altiva SIF-11/161 Excel replacement and the three new funds were not done.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 and SIF-62: the downloads page lists no monthly file newer than 30 Sep 2026 (a fortnightly 15 Oct file only); entries left as loaded. Will retry next run.
+- Arthaya SIF-114 (as on 30 Sep): unionmf.com would not open in the browser pane; sifprime route not tried this run.
+- Mahindra SIF-174 (as on 31 Oct): the MSIF downloads page renders no file links to the script; not read this run.
+
+### Data completeness
+Target 30 Nov 2026. Funds in data.json: 41; in facts.json: 38; up to date on 30 Nov: 31 of 41 (76%); 2 of those from factsheet only (SIF-11, SIF-161).
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 2026-10-15 | AMC has not published the November monthly file |
+| SIF-62 | Arudha | 2026-10-31 | AMC has not published the November monthly file |
+| SIF-114 | Arthaya (Union MF) | 2026-09-30 | site would not open in the browser pane |
+| SIF-174 | Mahindra Manulife | 2026-10-31 | downloads page not readable this run |
+| SIF-183 Eminence Hybrid, SIF-192 H-SIF Hybrid, SIF-197 Infinity Equity | various | not in tracker yet | new funds, not yet looked for |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Page would not open | Arthaya SIF-114 | unionmf.com navigation denied | Will retry automatically next run (try the sifprime.com route) |
+| 2 | Links not found | Mahindra SIF-174 | JS-rendered page showed no links | Will retry automatically next run |
+| 3 | Three funds missing from tracker | SIF-183, SIF-192, SIF-197 | not yet searched | Will retry automatically next run |
+| 4 | Incomplete sweep | all other AMCs | run cut short | Will retry automatically next run |
+
+### AMC by AMC
+Only Arudha was fully checked (opened, no newer monthly file). Arthaya: blocked. Mahindra: opened, no links read. All other AMCs: not re-opened.
+
 ## 2026-12-13 12:50 Lisbon time (limited sweep: only the AMCs with funds below 30 Nov were opened)
 Result: nothing changed; facts.json not committed.
 Checklist: not a full L15/L35 sweep. Opened Arudha (loader plus link scan) and tried Arthaya and Mahindra. All other AMCs were not re-opened (already at 30 Nov). The factsheet pass, per-fund completeness checks (L32), Altiva SIF-11/161 Excel replacement and risk-band re-read were not done in this run.
