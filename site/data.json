@@ -18175,15 +18175,19 @@
         {
           "date": "2026-12-14",
           "nav": 10.4968
+        },
+        {
+          "date": "2026-12-15",
+          "nav": 10.5127
         }
       ],
-      "latest_date": "2026-12-14",
-      "latest_nav": 10.4968,
-      "change_since_first_pct": 5.01,
+      "latest_date": "2026-12-15",
+      "latest_nav": 10.5127,
+      "change_since_first_pct": 5.17,
       "change_1d_pct": 0.15,
-      "return_1m_pct": 0.79,
-      "return_3m_pct": 1.68,
-      "return_annualised_pct": 9.9
+      "return_1m_pct": 0.95,
+      "return_3m_pct": 2.4,
+      "return_annualised_pct": 10.17
     },
     {
       "scheme_code": "SIF-126",
