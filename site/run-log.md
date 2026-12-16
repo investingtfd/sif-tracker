@@ -1,5 +1,48 @@
 # SIF Tracker daily run log
 
+## 2026-12-16 10:30 Lisbon time
+Result: nothing changed in facts.json (not committed). Partial sweep: only the open items and the AMCs below target were opened; the full factsheet pass (L14/L32/L36) was NOT done this run.
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- Altiva SIF-11 (Hybrid) and SIF-161 (Equity): the 30 Nov 2026 Excel is now out (SIF_Edelweiss_MF_Monthly_Portfolio_Report_30112026_09122026163436.xlsx, sheets AEHYLS, AEXTLS, AEEQLS) and parses (443 / 135 holdings; split sums 100). Both entries are on 30 Nov from the factsheet only. Not loaded: the loader's split uses the old labels (Arbitrage (hedged equity), Equity (unhedged)), which L47 forbids, and the split needs the L25/L48 rebuild against the PDF first. Next run: load holdings, sectors and unhedged card from the Excel and rebuild the split.
+- Arudha SIF-40, SIF-62: newest monthly files are still 30 Sep 2026 (factsheets to September, fortnightly to 15 Oct). Will retry next run.
+- Arthaya SIF-114 (30 Sep): unionmf.com navigation denied again.
+- Eminence SIF-183: disclosures page says no portfolio for November. No factsheet.
+- New funds SIF-192 (H-SIF Hybrid Long-Short, first NAV 1 Dec) and SIF-197 (Infinity Equity Long-Short, first NAV 10 Dec): first month-end is 31 Dec 2026, nothing to load yet.
+
+### Data completeness
+Target 30 Nov 2026. 36 of 41 funds (88%) have as_of 30 Nov (2 of them factsheet only: SIF-11, SIF-161). Not up to date:
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 2026-10-15 | AMC has not published the November monthly file |
+| SIF-62 | Arudha | 2026-10-31 | AMC has not published the November monthly file |
+| SIF-114 | Arthaya (Union MF) | 2026-09-30 | site would not open in the browser pane |
+| SIF-183 | Eminence (AlphaGrep) | not in tracker yet | first portfolio not out yet (eminencesif.ai checked) |
+| SIF-192 | H-SIF | not in tracker yet | new fund, first portfolio due 31 Dec |
+| SIF-197 | Infinity SIF (Kotak) | not in tracker yet | new fund, first portfolio due 31 Dec |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Page would not open | Arthaya SIF-114 | unionmf.com navigation denied | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
+| 2 | Excel out, not loaded | Altiva SIF-11, SIF-161 | split needs the L47/L48 rebuild | Will retry next run |
+| 3 | Full sweep not done | other 14 AMCs | factsheet and key-details pass, risk-band check, commentary, L32 checklist not run | Will retry next run |
+
+### AMC by AMC (partial: only AMCs opened)
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 11, 122, 161 | 30 Nov | 🟧 50% (SIF-122 Excel) | yes (slow to render) | 30 Nov 2026 | Nov (loaded) | Excel not loaded for 11, 161: see above | none |
+| Arudha | 40, 62 | 15 Oct / 31 Oct | 🟥 0% | yes | 30 Sep 2026 | Sep 2026 | nothing new | none |
+| Arthaya (Union MF) | 114 | 30 Sep | 🟥 0% | blocked | not read | not read | skipped | none |
+| Eminence (AlphaGrep) | 183 | not in tracker | 🟥 0% | yes | none for Nov | none | nothing new | none |
+other AMCs: not re-opened this run (already at target month); not swept.
+Industry AUM (AMFI): not checked
+Strategy-split check (Step 3g): not done
+Key-details check (Step 3h): not done
+
 ## 2026-12-15 16:05 Lisbon time (catch-up)
 Result: 1 fund updated (Mahindra SIF-174); facts.json committed and verified (38 funds, no risk band lost).
 
