@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T07:34:10.627Z",
+ "updated_at": "2026-12-18T10:40:16.459Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -10130,127 +10130,112 @@
   },
   "SIF-114": {
    "name": "Arthaya Equity Long-Short Fund",
-   "as_of": "2026-09-30",
+   "as_of": "2026-11-30",
    "net_assets_cr": 131,
    "allocation": [
     [
      "eq",
-     73.13
+     71.08
     ],
     [
      "fi",
-     26.87
+     28.92
     ]
    ],
    "top_equity": [
     [
      "HDFC Bank Ltd.",
      "Banks",
-     5.7
+     6.14
+    ],
+    [
+     "Bharti Airtel Ltd.",
+     "Telecom - Services",
+     4.01
     ],
     [
      "ICICI Bank Ltd.",
      "Banks",
-     5.09
-    ],
-    [
-     "Kotak Mahindra Bank Ltd.",
-     "Banks",
-     5.03
-    ],
-    [
-     "Axis Bank Ltd.",
-     "Banks",
-     3.92
+     4.01
     ],
     [
      "Reliance Industries Ltd.",
      "Petroleum Products",
-     3.9
+     3.97
     ],
     [
-     "Maruti Suzuki India Ltd.",
-     "Automobiles",
-     2.79
+     "Axis Bank Ltd.",
+     "Banks",
+     3.89
     ],
     [
-     "Mahindra & Mahindra Ltd.",
-     "Automobiles",
-     2.7
+     "State Bank of India",
+     "Banks",
+     3.67
     ],
     [
      "Divi's Laboratories Ltd.",
      "Pharmaceuticals & Biotechnology",
-     2.63
+     3.49
     ],
     [
-     "Eternal Ltd.",
-     "Retailing",
-     2.55
-    ],
-    [
-     "RBL Bank Ltd.",
+     "Kotak Mahindra Bank Ltd.",
      "Banks",
-     2.44
-    ]
-   ],
-   "top_debt": [
-    [
-     "91 Day Treasury Bill",
-     "SOV",
-     11.12
+     3.28
     ],
     [
-     "364 Day Treasury Bill",
-     "SOV",
-     3.74
+     "Maruti Suzuki India Ltd.",
+     "Automobiles",
+     2.82
+    ],
+    [
+     "Mahindra & Mahindra Ltd.",
+     "Automobiles",
+     2.8
     ]
    ],
+   "top_debt": [],
    "top_shorts": [],
-   "equity_gross_pct": 73.13,
-   "holdings_count": 38,
+   "equity_gross_pct": 71.08,
+   "holdings_count": 30,
    "sectors": [
     [
      "Banks",
-     28.07
+     26.87
     ],
     [
      "Automobiles",
-     9.42
-    ],
-    [
-     "Retailing",
-     5.3
+     8.54
     ],
     [
      "Pharmaceuticals & Biotechnology",
-     4.52
+     5.28
     ],
     [
      "Capital Markets",
-     4.04
+     4.5
+    ],
+    [
+     "Telecom - Services",
+     4.01
     ],
     [
      "Other sectors",
-     21.78
+     21.88
     ]
    ],
-   "sector_note": "Share of the fund held in stocks (73.1%), before futures hedges",
+   "sector_note": "Share of the fund held in stocks (71.1%), before futures hedges",
    "split": [
     [
      "Equity",
-     65.2
+     71.08
     ],
     [
      "Fixed income",
-     26.6
-    ],
-    [
-     "Arbitrage",
-     8.2
+     28.92
     ]
    ],
-   "split_source": "Holdings as published by the AMC (30 Sep 2026) and reproduced by SIFPrime; the list may not be complete. Asset mix from SIF360. Fund size is the AUM shown by SIF360 on 20 Oct 2026.",
+   "split_source": "Holdings, sectors and asset mix as on 30 Nov 2026 as published by the AMC and reproduced by SIFPrime (third-party; the list may not be complete). Fixed income = money market 24.34% + cash 4.58%. Fund size is the AUM shown by SIF360 on 20 Oct 2026, not the November figure. Debt holdings and short positions are not named by SIFPrime.",
    "benchmark": "NIFTY 200 TRI",
    "risk_band": 5,
    "unhedged": [],
@@ -10258,8 +10243,8 @@
    "unhedged_long": 0,
    "unhedged_short": 0,
    "unhedged_pending": true,
-   "unhedged_note": "Unhedged derivative positions: available soon.",
-   "source": "Union Mutual Fund portfolio disclosure via SIFPrime and SIF360",
+   "unhedged_note": "Unhedged derivative positions: available soon. SIFPrime reports aggregate short derivative exposure of about 3.88% of net assets as on 30 Nov 2026 but does not name the positions.",
+   "source": "Union Mutual Fund portfolio disclosure (30 Nov 2026) via SIFPrime",
    "source_url": "https://sifprime.com/sifs/arthaya-equity-long-short"
   },
   "SIF-177": {
