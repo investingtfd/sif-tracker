@@ -1,5 +1,17 @@
 # SIF Tracker daily run log
 
+## 2026-12-18 08:40 Lisbon time (Altiva follow-up, requested by Ashish)
+Result: 2 funds updated (Altiva SIF-11, SIF-161); facts.json committed and verified (38 funds, no risk band lost).
+
+**Updates found and made**
+- SIF-11 Altiva Hybrid: Excel (30 Nov 2026) loaded together with the November fund note. Size Rs 13,122.44 cr per workbook (fund note prints Rs 13,164 cr month-end AUM), 443 holdings (was 482), sectors, top 10, top shorts, allocation, unhedged card (long 0.79, short 2.14; AMC non-hedging futures total 0.78% agrees), strategy notes for November. factsheet_only and stale_sections removed. Split and exposure were already built from the 30 Nov workbook and were kept.
+- SIF-161 Altiva Equity: Excel (30 Nov 2026) loaded with the November fund note. Size Rs 713.41 cr per workbook (fund note prints Rs 720 cr), 135 holdings (was 151), sectors, allocation, net equity 90.5% (AMC figure). The unhedged card was already the November one (5 long futures, 12.96%; AMC prints 13.21%). factsheet_only and stale_sections removed. Risk band 5 (fund) and 3 (benchmark) confirmed from the fund note.
+
+**Not done**
+- SIF-11 risk band is a gauge image in the fund note; workbook says 1, kept.
+- top_equity_basis flag dropped for SIF-11 because the list is now the plain top 10 by weight.
+- Other AMCs still not swept (see the 2026-12-16 entry).
+
 ## 2026-12-16 10:30 Lisbon time
 Result: nothing changed in facts.json (not committed). Partial sweep: only the open items and the AMCs below target were opened; the full factsheet pass (L14/L32/L36) was NOT done this run.
 
