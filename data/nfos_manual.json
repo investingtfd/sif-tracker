@@ -135,14 +135,14 @@
    "name": "Classif Hybrid Long-Short Fund",
    "amc": "UTI Mutual Fund",
    "strategy": "Hybrid Long-Short",
-   "open": null,
-   "close": null,
+   "open": "2027-01-04",
+   "close": "2027-01-18",
    "sources": [
     "SEBI filings (Mutual Funds draft)",
     "Classif SIF ISID"
    ],
    "url": "https://www.utimf.com/classif",
-   "note": "Upcoming soon: draft ISID filed with SEBI on 27 Oct 2026 by UTI Asset Management Company (Classif SIF by UTI Mutual Fund). Risk band 3 (Moderately High); benchmark NIFTY 50 Hybrid Composite Debt 15:85 Index; Rs 10 per unit. NFO dates not yet announced."
+   "note": "Upcoming soon: draft ISID filed with SEBI on 27 Oct 2026 by UTI Asset Management Company (Classif SIF by UTI Mutual Fund). Risk band 3 (Moderately High); benchmark NIFTY 50 Hybrid Composite Debt 15:85 Index; Rs 10 per unit. NFO dates not yet announced. NFO dates 4-18 Jan 2027 per SIFscan; verify on AMC page."
   },
   {
    "name": "Altiva Active Asset Allocator Long-Short Fund",
