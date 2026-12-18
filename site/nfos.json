@@ -92,10 +92,11 @@
     "Accelerate SIF site",
     "Angel One",
     "Business Today",
-    "SEBI filings (ISID, 7 Dec 2026)"
+    "SEBI filings (ISID, 7 Dec 2026)",
+    "SIF360 (unconfirmed dates)"
    ],
    "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-equity-long-short-fund-isid_106091.html",
-   "note": "Upcoming soon: draft ISID filed with SEBI on 7 Dec 2026 by Axis Asset Management (Accelerate SIF, acceleratesif.com); NFO dates not yet published. Risk band 5 (per ISID cover). Open-ended equity long-short, benchmark Nifty 500 TRI, daily redemption, short exposure up to 25% of net assets via derivatives, min Rs 10 lakh at PAN level (Rs 1 lakh accredited investors), exit load 1% within 3 months, fund manager Nandik Mallik, max base expense up to 2.10%. Strategy re-opens within 5 business days of allotment.",
+   "note": "Upcoming soon: draft ISID filed with SEBI on 7 Dec 2026 by Axis Asset Management (Accelerate SIF, acceleratesif.com); NFO dates not yet published. Risk band 5 (per ISID cover). Open-ended equity long-short, benchmark Nifty 500 TRI, daily redemption, short exposure up to 25% of net assets via derivatives, min Rs 10 lakh at PAN level (Rs 1 lakh accredited investors), exit load 1% within 3 months, fund manager Nandik Mallik, max base expense up to 2.10%. Strategy re-opens within 5 business days of allotment. Unconfirmed 18 Dec 2026: SIF360 shows NFO 8-22 Jan 2027; not on Axis site or SIFscan yet, dates left blank until confirmed.",
    "amfi": false,
    "first_seen": "2026-10-30"
   },
@@ -188,6 +189,48 @@
    "first_seen": "2026-10-30"
   },
   {
+   "name": "LIC Mutual Fund SIF (brand to be announced)",
+   "amc": "LIC Mutual Fund",
+   "strategy": "Not yet announced",
+   "open": null,
+   "close": null,
+   "sources": [
+    "Cafemutual / Angel One (4 Aug 2026)"
+   ],
+   "url": "https://cafemutual.com/news/press-news/38417-lic-mutual-fund-plans-sif-launch-by-october-targets-500-crore-corpus",
+   "note": "Upcoming soon: LIC MF CEO RK Jha said (4 Aug 2026) the AMC plans its first SIF, target corpus Rs 500 crore, subject to SEBI approval; originally flagged for October 2026, no brand, SEBI filing or NFO dates found yet (checked 18 Dec 2026). Risk band not yet read.",
+   "amfi": false,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "name": "Motilal Oswal SIF (brand to be announced)",
+   "amc": "Motilal Oswal Mutual Fund",
+   "strategy": "Not yet announced",
+   "open": null,
+   "close": null,
+   "sources": [
+    "Motilal Oswal Q2 FY27 earnings call (Investing.com transcript)"
+   ],
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-motilal-oswal-beats-revenue-estimates-in-q2-2026-93CH-4989636",
+   "note": "Upcoming soon: management said on the Q2 earnings call that its SIF launch is expected in the January 2027 quarter; no brand, SEBI filing or NFO dates found yet (SEBI filings page checked 18 Dec 2026). Risk band not yet read.",
+   "amfi": false,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "name": "Nippon India SIF (brand to be announced)",
+   "amc": "Nippon India Mutual Fund",
+   "strategy": "Not yet announced",
+   "open": null,
+   "close": null,
+   "sources": [
+    "Business Standard (28 Apr 2026)"
+   ],
+   "url": "https://www.business-standard.com/markets/mutual-fund/second-wave-of-sif-entrants-to-intensify-competition-in-mutual-fund-space-126042801285_1.html",
+   "note": "Upcoming soon: Business Standard (28 Apr 2026) lists Nippon India among AMCs that have secured SIF licences and are working on strategies; Andrew Holland heads its SIF business. No brand, SEBI filing or NFO dates found yet (checked 18 Dec 2026). Risk band not yet read.",
+   "amfi": false,
+   "first_seen": "2026-12-18"
+  },
+  {
    "name": "Platinum Sectoral Debt Long-Short Fund",
    "amc": "Mirae Asset Mutual Fund",
    "strategy": "Sectoral Debt Long-Short",
@@ -222,10 +265,11 @@
    "open": null,
    "close": null,
    "sources": [
-    "SIFscan"
+    "SIFscan",
+    "MeraSIF (unconfirmed date)"
    ],
    "url": "https://sifscan.com/nfo",
-   "note": "Upcoming soon: listed as pending approval on SIFscan (13 Nov 2026); NFO dates not yet published. Draft offer document benchmark Nifty 50 Hybrid Composite Debt 50:50 Index TRI; Rs 10 per unit; Rs 10 lakh minimum. Risk band 2 (per Upstox report on the draft offer document, 6 Dec 2026).",
+   "note": "Upcoming soon: listed as pending approval on SIFscan (13 Nov 2026); NFO dates not yet published. Draft offer document benchmark Nifty 50 Hybrid Composite Debt 50:50 Index TRI; Rs 10 per unit; Rs 10 lakh minimum. Risk band 2 (per Upstox report on the draft offer document, 6 Dec 2026). Unconfirmed 18 Dec 2026: MeraSIF lists opening from 6 Jan 2027; not on SIFscan or an AMC page yet, dates left blank until confirmed.",
    "amfi": false,
    "first_seen": "2026-11-13"
   }
