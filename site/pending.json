@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18",
+ "checked_at": "2026-12-19",
  "items": [
   {
    "name": "MSIF Hybrid Long-Short Fund",
@@ -9,11 +9,53 @@
    "close": "2026-12-11",
    "sources": [
     "SEBI filings (Mutual Funds draft)",
+    "SIFscan"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "amc": "HDFC Mutual Fund",
+   "strategy": "Equity Ex-Top 100 Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "H-SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "name": "Numa SIF Equity Long-Short Fund",
+   "amc": "Nuvama Mutual Fund",
+   "strategy": "Equity Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "Numa SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
     "SIFPrime",
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-19"
+  },
+  {
+   "name": "Altiva Active Asset Allocator Long-Short Fund",
+   "amc": "Edelweiss Mutual Fund",
+   "strategy": "Active Asset Allocator Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "Altiva SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-19"
   }
  ]
 }
