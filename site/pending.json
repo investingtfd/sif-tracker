@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19",
+ "checked_at": "2026-12-20",
  "items": [
   {
    "name": "MSIF Hybrid Long-Short Fund",
@@ -12,7 +12,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
@@ -26,7 +26,7 @@
     "SIFPrime"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "name": "Numa SIF Equity Long-Short Fund",
@@ -41,7 +41,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "name": "Altiva Active Asset Allocator Long-Short Fund",
@@ -55,7 +55,7 @@
     "SIFPrime"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   }
  ]
 }
