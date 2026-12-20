@@ -15,29 +15,14 @@
    "first_seen": "2026-12-20"
   },
   {
-   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
-   "amc": "HDFC Mutual Fund",
-   "strategy": "Equity Ex-Top 100 Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "H-SIF ISID",
-    "SEBI filings (Mutual Funds draft)",
-    "SIFPrime"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-20"
-  },
-  {
    "name": "Numa SIF Equity Long-Short Fund",
    "amc": "Nuvama Mutual Fund",
    "strategy": "Equity Long-Short",
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
-    "Numa SIF ISID",
     "SEBI filings (Mutual Funds draft)",
-    "SIFPrime",
+    "Numa SIF ISID",
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
@@ -50,9 +35,21 @@
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
-    "Altiva SIF ISID",
     "SEBI filings (Mutual Funds draft)",
-    "SIFPrime"
+    "Altiva SIF ISID"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "amc": "HDFC Mutual Fund",
+   "strategy": "Equity Ex-Top 100 Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "SEBI filings (Mutual Funds draft)",
+    "H-SIF ISID"
    ],
    "status": "NFO closed, awaiting first NAV",
    "first_seen": "2026-12-20"
