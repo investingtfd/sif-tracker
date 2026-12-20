@@ -1,5 +1,44 @@
 # SIF Tracker daily run log
 
+## 2026-12-20 09:40 Lisbon time
+Result: nothing changed (facts.json not committed).
+
+**Updates found and made**
+None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 and SIF-62: newest monthly Excel is still 30 Sep 2026, newest factsheet September 2026, newest fortnightly 15 Oct 2026. No October or November monthly file. Will retry automatically next run.
+- Eminence SIF-183, H-SIF SIF-192, Infinity Equity SIF-197: in the NAV feed (NAVs to 18 Dec) but no portfolio or factsheet read yet; not added. Will retry next run.
+
+### Data completeness
+Target 30 Nov 2026. Up to date: 36 of 41 SIF funds (88%) have data as on 30 Nov 2026 (41 codes in data.json; facts.json has 38 entries).
+Of which 36 from the full Excel portfolio and 0 from the factsheet only (no entry is flagged factsheet_only).
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 15 Oct 2026 | AMC has not published a monthly file after September |
+| SIF-62 | Arudha | 31 Oct 2026 | AMC has not published a monthly file after September |
+| SIF-183 | Eminence | not in tracker yet | new fund, first portfolio not read yet |
+| SIF-192 | H-SIF | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-197 | Infinity | not in tracker yet | new fund, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | No new monthly file | Arudha SIF-40, SIF-62 | AMC has not published one since September | Will retry automatically next run |
+| 2 | Three new funds not in tracker | SIF-183, SIF-192, SIF-197 | Their first monthly portfolio is not out or not found; their AMC sites were not opened today | Will retry automatically next run |
+| 3 | scheme_details missing (Step 3h backfill not done) | SIF-136, 150, 96, 21, 40, 62, 114, 177 | Only Arudha was opened today | Will retry automatically next run |
+
+### AMC by AMC
+Only Arudha was opened. Every other AMC has all its funds on the target month (30 Nov 2026) and was not re-opened (Step 1 shortcut). Full factsheet pass and the Step 3g/3h checks were not done today.
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Arudha | SIF-40, SIF-62 | 15 Oct / 31 Oct 2026 | 🟥 0% | yes | 30 Sep 2026 monthly | Sep 2026 | nothing new | none |
+| All other 16 AMCs | 34 funds | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not done today.
+Key-details check (Step 3h): not done today; 8 funds still lack scheme_details (see Fails 3).
+
 ## 2026-12-19 09:10 Lisbon time
 Result: nothing changed (facts.json not committed).
 
@@ -2271,34 +2310,3 @@ Key-details check (Step 3h): written SIF-122, SIF-161; SIF-11 kept; Kotak and Su
 | Funds behind (30 Sep) | 18 | 10 |
 | Funds missing from tracker | 2 | 3 |
 | Funds with key details | 6 | 8 |
-
-## 2026-11-09 12:58 Lisbon time (catch-up)
-Result: 4 funds updated (iSIF SIF-34, SIF-35, SIF-124, SIF-126). facts.json committed and verified (34 entries, no risk band lost, no "Mutual fund units" line).
-
-**Updates found and made**
-
-- iSIF Equity Ex-Top 100 SIF-34: Excel, 31 Oct 2026, Rs 2,650.34 cr. No unhedged positions.
-- iSIF Hybrid SIF-35: Excel, 31 Oct 2026, Rs 1,667.06 cr. Unhedged long 1.54, short 0.
-- iSIF Active Asset Allocator SIF-124: Excel, 31 Oct 2026, Rs 1,236.78 cr. Unhedged long 6.42, short 3.91 (includes a gold spread, noted on the card).
-- iSIF Equity SIF-126: Excel, 31 Oct 2026, Rs 910.24 cr. Unhedged long 1.24, short 0.
-
-**Updates available but not made, or only partly made**
-
-- iSIF key details (Step 3h) still carry the earlier blocks; October iSIF factsheet not read in this pass. Will retry on the next full run.
-- Other AMCs with funds below 31 Oct were not re-opened in this catch-up pass (only iSIF, Arudha and Kotak); the next firing will cover them.
-
-### Data completeness
-Up to date: 17 of 37 SIF funds (46%) have data as on 31 Oct 2026
-of which 11 from the full Excel portfolio and 6 from the factsheet only (full portfolio still to come)
-
-### AMC by AMC (catch-up: AMCs checked)
-
-| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
-|---|---|---|---|---|---|---|---|---|
-| iSIF (ICICI Pru) | 4 | 31 Oct 2026 | 🟩 100% | yes | 31 Oct 2026 | not read | loaded from Excel | 0% -> 100% |
-| Arudha | 2 | 30 Sep 2026 | 🟥 0% | yes | 30 Sep 2026 | none seen | nothing new | none |
-| Kotak | 1 | 30 Sep 2026 | 🟥 0% | yes | 30 Sep 2026 (IHLSsept.xlsx) | Sep 2026 | nothing new | none |
-
-other AMCs: unchanged since the earlier run today
-
-Hedge review (Step 3d) agreed with the loader on all four (long within 0.5, short not above loader).
