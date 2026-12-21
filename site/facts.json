@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:40:16.459Z",
+ "updated_at": "2026-12-21T08:05:11.940Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -636,7 +636,7 @@
    "derivative_gross_exposure_cr": 0,
    "derivative_basis": "none",
    "risk_band": 5,
-   "benchmark_risk_band": 2,
+   "benchmark_risk_band": 4,
    "sectors": [
     [
      "Banks",
@@ -682,7 +682,7 @@
    "source": "Edelweiss Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.edelweissmf.com/altivasif/statutory/portfolio-of-schemes",
    "scheme_details": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "plans": "Direct, Regular | Growth, IDCW",
     "strategy_type": "Open-ended",
     "exit_load": "If the units are redeemed/switched out on or before 90 days from the date of allotment – 0.50% of the applicable NAV. If redeemed/switched out after 90 days – Nil",
@@ -693,12 +693,12 @@
     "min_application_short": "₹10 lakh across Altiva strategies",
     "frequency": "Daily",
     "features": "Lump sum, SIP, SWP, STP",
-    "source": "Altiva Equity Ex-Top 100 Long-Short Fund October 2026 fund note",
+    "source": "Altiva Equity Ex-Top 100 Long-Short Fund November 2026 fund note",
     "inception_date": "2026-06-08",
     "benchmark": "Nifty 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
-    "nav_regular": 9.8882,
-    "ber_regular_pct": 1.81,
+    "nav_regular": 10.8238,
+    "ber_regular_pct": 1.78,
     "min_application": "INR 10 lakh",
     "fund_managers": [
      {
@@ -725,11 +725,11 @@
       "since": "2026-06-08"
      }
     ],
-    "benchmark_risk_band": 3
+    "benchmark_risk_band": 4
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Altiva Equity Ex-Top 100 Long-Short Fund October 2026 fund note",
+    "as_on": "2026-11-30",
+    "source": "Altiva Equity Ex-Top 100 Long-Short Fund November 2026 fund note",
     "tagline": "High-conviction mid- and small-cap opportunities with strong earnings visibility, improving return profiles and attractive valuations, with room for short exposure through unhedged derivatives of up to 25%.",
     "buckets": [
      {
@@ -739,7 +739,7 @@
        "Equity"
       ],
       "text": "Predominantly equity and equity-related securities of ex-top 100 companies, built bottom-up with a quality bias towards profitable businesses.",
-      "note": "About 99% invested in October: roughly 71% small caps, 23% mid caps and 6% large caps; financial services (22%) and capital goods (13%) are the largest sectors."
+      "note": "98.65% in equity at 30 Nov: by market cap about 72% small, 22% mid and 6% large. Financial services (22%) and capital goods (14%) are the largest sectors."
      },
      {
       "name": "Cash and TREPS",
@@ -748,19 +748,19 @@
        "Fixed income"
       ],
       "text": "Cash equivalents held as TREPS.",
-      "note": "About 0.75% of the fund in October. No short positions were held."
+      "note": "1.35% of the fund at 30 Nov, with net current assets netted in."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "Altiva Equity Ex-Top 100 Long-Short Fund note, October 2026, portfolio commentary",
+    "as_on": "2026-11-30",
+    "source": "Altiva Equity Ex-Top 100 Long-Short Fund November 2026 fund note, portfolio commentary",
     "points": [
-     "Bottom-up portfolio of high-conviction mid and small caps with earnings visibility and quality bias; themes include capital markets, data centres, semiconductors, renewables and digital platforms.",
-     "October: Nifty 500 -0.8% and Nifty Mid Small 400 -4.5%; IT and telecom rose while BFSI and autos fell. Q2 FY27 profits so far: Nifty 500 +16%, mid caps +4%, small caps +46%.",
-     "The AMC flags rising inflation, higher bond yields and crude as near-term risks, with a 25 bps RBI hike already taken.",
-     "New additions highlighted: MCX, Elecon Engineering, Tonbo Imaging and Karur Vysya Bank.",
-     "About 99% invested (small caps 71%, mid 23%, large 6%); no short positions."
+     "Bottom-up stock selection in mid and small caps, with a preference for earnings visibility, improving returns and reasonable valuations.",
+     "Themes named: capital markets, digital infrastructure, semiconductors, renewable energy and platform businesses.",
+     "After a weak September and October, the Nifty MidSmallcap 400 rose 8.6% in November.",
+     "The AMC says the RBI rate hike could slow near-term growth, though domestic demand and credit growth remain supportive.",
+     "New additions highlighted: Indo-MIM and Safari Industries."
     ]
    },
    "split_source": "",
@@ -1188,15 +1188,15 @@
    "unhedged_zero_since": "2026-09-30",
    "split_source": "Monthly portfolio 30 Nov 2026. HSBC Money Market Fund units (7.99%) are in Fixed income. Key details, performance, debt quality and commentary are as on 31 Oct 2026 until the November factsheet is out",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "RedHex Factsheet, October 2026 (HSBC, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "RedHex Factsheet, December 2026 (HSBC, data as on 30 Nov 2026)",
     "inception_date": "2026-06-19",
     "benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
     "benchmark_short": "Nifty 50 Hybrid Composite Debt 50:50",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth, IDCW",
-    "nav_regular": 10.2077,
-    "ber_regular_pct": 0.94,
+    "nav_regular": 10.3177,
+    "ber_regular_pct": 0.93,
     "exit_load": "2.00% if units are redeemed or switched out within 1 year of allotment; nil after 1 year.",
     "exit_load_short": "2% within 1 year, nil after",
     "min_application": "Rs. 10,00,000 and in multiples of Re. 1 thereafter; Rs. 1,00,000 for accredited investors",
@@ -1232,16 +1232,16 @@
     "benchmark_risk_band": 2
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 10.28,
-    "modified_duration_yr": 1.4,
-    "avg_maturity_yr": 1.89,
-    "macaulay_duration_yr": 1.48,
-    "note": "As stated in the factsheet; annualised portfolio yield 10.28%"
+    "as_on": "2026-11-30",
+    "ytm_pct": 10.18,
+    "modified_duration_yr": 1.46,
+    "avg_maturity_yr": 1.9,
+    "macaulay_duration_yr": 1.54,
+    "note": "As stated in the factsheet; annualised portfolio yield 10.18%"
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "RedHex Hybrid Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "RedHex Hybrid Long-Short Fund factsheet, November 2026",
     "tagline": "Income and capital appreciation: core equity arbitrage and credit, with REITs, InvITs and a liquidity sleeve.",
     "buckets": [
      {
@@ -1251,7 +1251,7 @@
        "Fixed income"
       ],
       "text": "Higher-yielding NCDs and retail-loan securitised debt (PTCs) for steady accruals, plus a liquidity sleeve of money market fund units and TREPS (also used for margin).",
-      "note": "50.4% in October: NCDs about 18.8%, PTCs 9.6%, liquid fixed income about 12.3%. Debt yield 10.28%, modified duration 1.40 years. AA is about 20% and A about 9% of the fund."
+      "note": "51.4% in November: NCDs 23.7%, retail-loan PTCs 8.2%, liquid fixed income 8.2%, money market fund and TREPS 11.3%. AA rose to 24.4% and single A fell to 7.5%."
      },
      {
       "name": "Equity arbitrage",
@@ -1260,7 +1260,7 @@
        "Arbitrage"
       ],
       "text": "Buys shares and sells the same shares' futures to lock the spread, so the fund carries no market direction.",
-      "note": "26.1% in October, fully hedged. The AMC says monthly roll spreads stayed unattractive but volatile."
+      "note": "28.3% in November, fully hedged. Month-end gross roll yields were close to 7.5%."
      },
      {
       "name": "REITs",
@@ -1269,7 +1269,7 @@
        "REITs"
       ],
       "text": "Listed real estate trusts held for rental distributions.",
-      "note": "9.5%: Mindspace 3.0%, Knowledge Realty 2.9%, Embassy 2.1%, Bagmane 1.5%. REIT exposure was reduced in October."
+      "note": "8.2% in November, reduced during the month."
      },
      {
       "name": "InvITs",
@@ -1278,7 +1278,7 @@
        "InvITs"
       ],
       "text": "Infrastructure trusts held for distributions.",
-      "note": "14.1%: Capital Infra Trust 4.4% (added in October), Cube Highways 3.8%, IRB 3.0%, Raajmarg 1.5%, National Highways 1.4%."
+      "note": "12.0% in November."
      }
     ]
    },
@@ -1317,14 +1317,14 @@
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "RedHex factsheet, October 2026, fund commentary",
+    "as_on": "2026-11-30",
+    "source": "RedHex Hybrid Long-Short Fund factsheet, November 2026, fund commentary",
     "points": [
-     "October was more turbulent than September: money market and bond yields rose another 50-60 bps on oil prices and global bond yields; equity markets stayed weak and arbitrage spreads unattractive but volatile.",
-     "Higher 1-3 year yields caused a mark-to-market hit on the debt book; the portfolio yield rose from 9.86% to 10.28%.",
-     "The fund raised cash to deploy when higher yields reach AA and A rated new issuance. AA exposure is about 20%; A exposure fell to about 9%.",
-     "Equity arbitrage rose to about 26% and REITs were cut to 9.5%. About 28.4% sits in higher-yielding debt: NCDs 18.8% and retail-loan PTCs 9.6%, including a new AA(SO) PTC of ESPL retail loans.",
-     "Added Capital Infra Trust InvIT, seen as a beneficiary of higher rates because of its HAM road portfolio."
+     "November was a turnaround month: oil fell more than 15%, the rupee rallied and equities rose sharply on foreign inflows.",
+     "Short-term corporate bond yields rose about 5-10 bps while the long government yield eased to about 7.30%.",
+     "REIT and InvIT exposure was cut to about 20% from 23.6% to keep cash for new supply.",
+     "Bonds of JSW Paints and IIFL Samasta (both AA-) were added; the AMC says higher rates let it move to better-rated credit at a high yield.",
+     "Equity arbitrage was raised to 28.3%."
     ]
    }
   },
@@ -1501,8 +1501,8 @@
    "source": "The Wealth Company Mutual Fund monthly factsheet",
    "source_url": "https://www.wealthcompanyamc.in/wsif/downloads/scheme-information-document/factsheets/",
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026 (CIO message)",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026 (CIO message)",
     "tagline": "Long-term capital appreciation from stocks outside the top 100 by market capitalisation, with limited short exposure through derivatives.",
     "buckets": [
      {
@@ -1512,14 +1512,14 @@
        "Equity"
       ],
       "text": "Predominantly equity and equity-related instruments of companies beyond the top 100 by full market capitalisation, using an active and dynamic approach.",
-      "note": "Long book: megatrend-led stock selection under the QUBOID framework, each position backed by an investment hypothesis."
+      "note": "Long book: megatrend-led stock selection under the QUBOID framework, with a balance across themes, styles and sectors."
      },
      {
       "name": "Limited short exposure",
       "group": "Investment strategy",
       "match": [],
       "text": "Limited short exposure through derivative instruments (up to 25%) as permitted by regulations.",
-      "note": "Short book is tactical and doubles as a natural hedge to the long book (AMC, Oct 2026 factsheet)."
+      "note": "Short book is tactical and acts as a hedge to the long book (AMC, Nov 2026 factsheet)."
      },
      {
       "name": "Derivative positions",
@@ -1528,7 +1528,7 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 2.47%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 0.51%, short 3.17% of the fund."
      },
      {
       "name": "Debt and money market",
@@ -1543,13 +1543,13 @@
    },
    "split_source": "The Wealth Company WSIF November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = T-bills, TREPS and net current assets. Futures lines are exposure on top of the 100%. WSIF publishes no factsheet, so key details and risk band stay as loaded earlier.",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026",
     "inception_date": "2026-05-06",
     "benchmark": "NIFTY 500 Index TRI",
     "benchmark_short": "NIFTY 500 TRI",
     "plans": "Regular and Direct; Growth and IDCW options",
-    "nav_regular": 9.8103,
+    "nav_regular": 10.8625,
     "ber_regular_pct": 2.1,
     "exit_load": "Nil",
     "exit_load_short": "Nil",
@@ -1567,17 +1567,33 @@
    },
    "sector_note": "Sector split as on 31 Oct 2026 (factsheet), % of net assets",
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026 (CIO message)",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026 (CIO message)",
     "points": [
-     "The CIO frames the fund on the QUBOID framework: quantitative validation, underlying growth vectors (megatrends), behavioural and probabilistic investing, orthogonal factors, investment hypothesis and drawdown control.",
-     "On the long side the aim is to find megatrends early, in companies that can later grow into sector leaders, without letting any single style factor dominate.",
-     "On the short side the approach is tactical: stocks where returns can come from price declines, which also act as a natural hedge to the long book.",
-     "Every position is backed by a written investment hypothesis, and returns are broken down by attribution analysis each month.",
-     "This is the first monthly factsheet, so it carries no fund returns yet."
+     "Risk comes first: the AMC uses derivatives to control exposure and hedge, and aims for return per unit of risk.",
+     "Megatrends are about 63% of the equity book, across thirteen themes such as manufacturing, energy transition and the changing consumer.",
+     "No single sector is more than 15% of the equity book, and no single style factor dominates.",
+     "The short book takes tactical positions in stocks expected to fall and also acts as a hedge for the long book."
     ]
    },
-   "unhedged_source": "WSIF portfolio workbook, November 2026"
+   "unhedged_source": "WSIF portfolio workbook, November 2026",
+   "performance": {
+    "as_on": "2026-11-30",
+    "benchmark": "NIFTY 500 Index TRI",
+    "note": "Regular plan, growth. Simple annualised returns (under 1 year).",
+    "periods": [
+     {
+      "period": "6M",
+      "fund_pct": 18.34,
+      "benchmark_pct": 16.29
+     },
+     {
+      "period": "Since inception",
+      "fund_pct": 15.06,
+      "benchmark_pct": 10.79
+     }
+    ]
+   }
   },
   "SIF-111": {
    "allocation": [
@@ -1742,8 +1758,8 @@
    "source": "The Wealth Company Mutual Fund monthly factsheet",
    "source_url": "https://www.wealthcompanyamc.in/wsif/downloads/scheme-information-document/factsheets/",
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026 (CIO message)",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026 (CIO message)",
     "tagline": "Long-term capital appreciation from a diversified portfolio of equity and equity-related instruments, with limited short exposure through derivatives.",
     "buckets": [
      {
@@ -1753,14 +1769,14 @@
        "Equity"
       ],
       "text": "Predominantly equity and equity-related instruments, based on fundamental analysis, valuation and portfolio discipline.",
-      "note": "Long book: megatrend-led stock selection under the QUBOID framework, each position backed by an investment hypothesis."
+      "note": "Long book: megatrend-led stock selection under the QUBOID framework, with a balance across themes, styles and sectors."
      },
      {
       "name": "Limited short exposure",
       "group": "Investment strategy",
       "match": [],
       "text": "Limited short exposure through derivative instruments as part of the overall approach.",
-      "note": "Short book is tactical and doubles as a natural hedge to the long book (AMC, Oct 2026 factsheet)."
+      "note": "Short book is tactical and acts as a hedge to the long book (AMC, Nov 2026 factsheet)."
      },
      {
       "name": "Derivative positions",
@@ -1769,7 +1785,7 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 2.73%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 0.92%, short 1.86% of the fund."
      },
      {
       "name": "Debt and money market",
@@ -1784,13 +1800,13 @@
    },
    "split_source": "The Wealth Company WSIF November 2026 workbook (30 Nov 2026). Equity = listed stocks; Fixed income = T-bills, TREPS and net current assets. Futures lines are exposure on top of the 100%. WSIF publishes no factsheet, so key details and risk band stay as loaded earlier.",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026",
     "inception_date": "2026-05-06",
     "benchmark": "NIFTY 500 Index TRI",
     "benchmark_short": "NIFTY 500 TRI",
     "plans": "Regular and Direct; Growth and IDCW options",
-    "nav_regular": 9.841,
+    "nav_regular": 10.9315,
     "ber_regular_pct": 2.1,
     "exit_load": "Nil",
     "exit_load_short": "Nil",
@@ -1808,17 +1824,33 @@
    },
    "sector_note": "Sector split as on 31 Oct 2026 (factsheet), % of net assets",
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "WSIF factsheet as on 31 Oct 2026 (CIO message)",
+    "as_on": "2026-11-30",
+    "source": "WSIF factsheet as on 30 Nov 2026 (CIO message)",
     "points": [
-     "The CIO frames the fund on the QUBOID framework: quantitative validation, underlying growth vectors (megatrends), behavioural and probabilistic investing, orthogonal factors, investment hypothesis and drawdown control.",
-     "On the long side the aim is to find megatrends early, in companies that can later grow into sector leaders, without letting any single style factor dominate.",
-     "On the short side the approach is tactical: stocks where returns can come from price declines, which also act as a natural hedge to the long book.",
-     "Every position is backed by a written investment hypothesis, and returns are broken down by attribution analysis each month.",
-     "This is the first monthly factsheet, so it carries no fund returns yet."
+     "Risk comes first: the AMC uses derivatives to control exposure and hedge, and aims for return per unit of risk.",
+     "Megatrends are about 63% of the equity book, across thirteen themes such as manufacturing, energy transition and the changing consumer.",
+     "No single sector is more than 15% of the equity book, and no single style factor dominates.",
+     "The short book takes tactical positions in stocks expected to fall and also acts as a hedge for the long book."
     ]
    },
-   "unhedged_source": "WSIF portfolio workbook, November 2026"
+   "unhedged_source": "WSIF portfolio workbook, November 2026",
+   "performance": {
+    "as_on": "2026-11-30",
+    "benchmark": "NIFTY 500 Index TRI",
+    "note": "Regular plan, growth. Simple annualised returns (under 1 year).",
+    "periods": [
+     {
+      "period": "6M",
+      "fund_pct": 20.46,
+      "benchmark_pct": 16.29
+     },
+     {
+      "period": "Since inception",
+      "fund_pct": 16.27,
+      "benchmark_pct": 10.79
+     }
+    ]
+   }
   },
   "SIF-150": {
    "allocation": [
@@ -3048,8 +3080,8 @@
    "name": "Sapphire Equity Long-Short Fund",
    "source_url": "https://www.franklintempletonindia.com/sapphiresif/reports",
    "strategy_overview": {
-    "as_on": "2026-09-30",
-    "source": "Sapphire SIF factsheet, September 2026",
+    "as_on": "2026-11-30",
+    "source": "Sapphire SIF factsheet as on 30 Nov 2026",
     "tagline": "Alpha over the long term by investing across large, mid and small cap companies using long/short equity strategies.",
     "buckets": [
      {
@@ -3059,14 +3091,14 @@
        "Equity"
       ],
       "text": "Equity and equity-related instruments across large, mid and small cap companies.",
-      "note": ""
+      "note": "99.24% in equity at 30 Nov. HDFC Bank, ICICI Bank and Reliance are the largest holdings."
      },
      {
       "name": "Short exposure",
       "group": "Investment strategy",
       "match": [],
       "text": "Limited short exposure in equity through derivative instruments.",
-      "note": "Outstanding derivative exposure was 2.41% of net assets in September."
+      "note": "No derivative positions are listed in the November portfolio."
      },
      {
       "name": "Derivative positions",
@@ -3075,7 +3107,7 @@
        "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 0.00%, short 2.20% of the fund."
+      "note": "As on 30 Nov 2026: no long or short derivative positions."
      },
      {
       "name": "Debt and money market",
@@ -3084,25 +3116,65 @@
        "Fixed income"
       ],
       "text": "Treasury bills, repo and cash held alongside the equity.",
-      "note": ""
+      "note": "0.76% in TREPS, cash and other current assets."
      }
     ]
    },
    "split_source": "Franklin Templeton Sapphire SIF November 2026 workbook (30 Nov 2026, legacy .xls). Equity = listed stocks; Fixed income = cash and net current assets. No derivatives outstanding at month end.",
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "Nifty 500 TRI",
+    "note": "Regular plan, growth. Simple annualised returns (under 1 year).",
     "periods": [
      {
+      "period": "6M",
+      "fund_pct": 10.54,
+      "benchmark_pct": 16.37
+     },
+     {
       "period": "Since inception",
-      "fund_pct": -10.2,
-      "benchmark_pct": -7.19
+      "fund_pct": 7.33,
+      "benchmark_pct": 12.56
      }
-    ],
-    "note": "Simple annualised since inception (29 Apr 2026), Regular plan Growth"
+    ]
    },
    "unhedged_zero_since": "2026-11-30",
-   "unhedged_source": "Franklin Sapphire portfolio workbook, November 2026"
+   "unhedged_source": "Franklin Sapphire portfolio workbook, November 2026",
+   "scheme_details": {
+    "inception_date": "2026-04-29",
+    "benchmark": "Nifty 500 TRI",
+    "benchmark_short": "Nifty 500 TRI",
+    "plans": "Regular and Direct; Growth and IDCW options",
+    "nav_regular": 1043.1818,
+    "ber_regular_pct": 2.1,
+    "exit_load": "1% if units are redeemed within 1 year from the date of allotment; nil after 1 year.",
+    "exit_load_short": "1% within 1 year, nil after",
+    "min_application": "₹10,00,000; additional purchases ₹10,000",
+    "min_application_short": "₹10,00,000",
+    "min_sip_stp_swp": "SIP ₹10,000",
+    "min_sip_short": "₹10,000",
+    "fund_managers": [
+     {
+      "name": "Arihant Jain",
+      "role": "Fund manager",
+      "since": "Apr 2026"
+     }
+    ],
+    "benchmark_risk_band": 3,
+    "as_on": "2026-11-30",
+    "source": "Sapphire SIF factsheet as on 30 Nov 2026"
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "Sapphire SIF factsheet as on 30 Nov 2026, market outlook",
+    "points": [
+     "Indian equities rebounded sharply in November: the Nifty 50 rose 13.6%, while mid and small caps lagged it.",
+     "Foreign investors bought a record amount, helped by a weaker global AI trade, strong earnings and cheaper crude.",
+     "Inflation is above the RBI tolerance band and the policy rate is rising.",
+     "The AMC stays constructive but selective, favouring earnings-backed quality and reasonable valuations.",
+     "It wants to keep room to hedge or add short positions where valuations look stretched."
+    ]
+   }
   },
   "SIF-102": {
    "allocation": [
@@ -6260,8 +6332,8 @@
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The futures the fund holds are hedges against matching holdings (arbitrage), not directional bets.",
    "unhedged_zero_since": "2026-09-30",
    "strategy_overview": {
-    "as_on": "2026-10-30",
-    "source": "SBI Magnum SIF factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "SBI Magnum SIF factsheet, November 2026",
     "tagline": "Long term capital appreciation from an interval strategy investing predominantly in equity and debt, including limited short exposure through derivatives.",
     "buckets": [
      {
@@ -6271,7 +6343,7 @@
        "Equity"
       ],
       "text": "Equity shares, held predominantly alongside debt.",
-      "note": "Equity shares were 66.98% of net assets at 30 Oct, before derivative hedges."
+      "note": "Equity shares were 68.14% of net assets at 30 Nov, before derivative hedges."
      },
      {
       "name": "Arbitrage and covered calls",
@@ -6291,7 +6363,7 @@
        "Margin locked"
       ],
       "text": "Debt securities.",
-      "note": "NCDs 15.75%, T-bills 6.34%, government securities 2.53%, cash and others 3.86%."
+      "note": "NCDs 15.56%, T-bills 7.49%, government securities 2.49%, cash and others 1.84%."
      },
      {
       "name": "REITs and InvITs",
@@ -6301,19 +6373,19 @@
        "InvITs"
       ],
       "text": "Real estate and infrastructure investment trusts.",
-      "note": "REITs 0.79% and InvITs 3.75%."
+      "note": "REITs 0.79% and InvITs 3.69%."
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-30",
-    "source": "SBI Magnum SIF factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "SBI Magnum SIF factsheet, November 2026",
     "inception_date": "2025-10-20",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index TRI",
     "benchmark_short": "NIFTY 50 Hybrid Composite Debt 50:50",
     "strategy_type": "Interval",
     "plans": "Regular and Direct | Growth, IDCW",
-    "nav_regular": 10.2449,
+    "nav_regular": 10.5762,
     "ber_regular_pct": 0.92,
     "exit_load": "0.50% if redeemed on or before 15 days from allotment; 0.25% if after 15 days but on or before 1 month; nil after 1 month (for redemptions above the free limit)",
     "exit_load_short": "0.50% within 15 days, 0.25% to 1 month, nil after",
@@ -6332,39 +6404,39 @@
     "benchmark_risk_band": 2
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index TRI",
     "periods": [
      {
       "period": "1Y",
-      "fund_pct": 2.46,
-      "benchmark_pct": -4.67
+      "fund_pct": 4.53,
+      "benchmark_pct": 0.99
      },
      {
       "period": "Since inception",
-      "fund_pct": 3.08,
-      "benchmark_pct": -4.96
+      "fund_pct": 5.17,
+      "benchmark_pct": 1.63
      }
     ]
    },
    "debt_quants": {
-    "as_on": "2026-10-30",
-    "ytm_pct": 7.78,
-    "modified_duration_yr": 1.58,
-    "avg_maturity_yr": 2.05,
-    "macaulay_duration_yr": 1.72
+    "as_on": "2026-11-30",
+    "ytm_pct": 7.66,
+    "modified_duration_yr": 1.51,
+    "avg_maturity_yr": 1.95,
+    "macaulay_duration_yr": 1.63
    },
    "credit_quality": {
-    "as_on": "2026-10-30",
-    "basis": "Rated debt holdings (about 24.6% of the fund; excludes cash and margin), rebased to 100%",
+    "as_on": "2026-11-30",
+    "basis": "Rated debt holdings (about 25.5% of the fund; excludes cash and margin), rebased to 100%",
     "items": [
      [
       "Sovereign and AAA",
-      92
+      92.6
      ],
      [
       "AA",
-      8
+      7.4
      ]
     ]
    }
@@ -6544,8 +6616,8 @@
    "source_url": "https://www.sbimf.com/magnumsif-portfolios",
    "unhedged_source": "SBI Magnum SIF portfolio workbook, 30 Nov 2026",
    "strategy_overview": {
-    "as_on": "2026-10-30",
-    "source": "SBI Magnum SIF factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "SBI Magnum SIF factsheet, November 2026",
     "tagline": "Long term capital appreciation from equity of stocks other than large caps, including limited short exposure through derivatives.",
     "buckets": [
      {
@@ -6555,7 +6627,7 @@
        "Equity"
       ],
       "text": "Equity and equity-related instruments of stocks other than large cap stocks.",
-      "note": "Added in October: HDFC Bank, ASM Technologies (preferential allotment), Bank of India. Reduced: Navin Fluorine, Kotak Mahindra Bank."
+      "note": "83.76% in equity at 30 Nov; small caps about 65% of the fund, mid 10% and large 9%."
      },
      {
       "name": "Limited short exposure",
@@ -6572,7 +6644,7 @@
        "Margin locked"
       ],
       "text": "Short-term T-bills and debt.",
-      "note": "91-day T-bills were among the top 10 holdings in October."
+      "note": "Fixed income 14.17% and margin 2.07% at 30 Nov."
      },
      {
       "name": "Derivative positions",
@@ -6581,20 +6653,20 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-11-30: long 10.87%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 10.87%, short 0.00% of the fund."
      }
     ]
    },
    "scheme_details": {
-    "as_on": "2026-10-30",
-    "source": "SBI Magnum SIF factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "SBI Magnum SIF factsheet, November 2026",
     "inception_date": "2026-08-27",
     "benchmark": "BSE 500 TRI",
     "benchmark_short": "BSE 500 TRI",
     "strategy_type": "Open-ended",
     "plans": "Regular and Direct | Growth, IDCW",
-    "nav_regular": 9.3556,
-    "ber_regular_pct": 1.77,
+    "nav_regular": 10.006,
+    "ber_regular_pct": 1.76,
     "exit_load": "1% of the applicable NAV if redeemed or switched out on or before 3 months from allotment; nil after 3 months",
     "exit_load_short": "1% within 3 months, nil after",
     "min_application": "Rs 10,00,000 and in multiples of Re 1",
@@ -6612,13 +6684,14 @@
     "benchmark_risk_band": 3
    },
    "performance": {
-    "as_on": "2026-10-30",
+    "as_on": "2026-11-30",
     "benchmark": "BSE 500 TRI",
+    "note": "Regular plan, growth, as printed by the AMC; under 1 year.",
     "periods": [
      {
       "period": "Since inception",
-      "fund_pct": -1.88,
-      "benchmark_pct": -6.61
+      "fund_pct": 0.06,
+      "benchmark_pct": 3.92
      }
     ]
    },
@@ -6812,8 +6885,8 @@
     "note": "Net equity 50.26% on the workbook basis, against 74.5% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 64.09%."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026 (ICICI Prudential, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "inception_date": "2026-02-04",
     "benchmark": "Nifty 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
@@ -6851,25 +6924,25 @@
     "frequency": "Redemption daily"
    },
    "performance": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "benchmark": "Nifty 500 TRI",
-    "note": "Regular plan, growth. Simple annualised returns, as the strategy has completed 6 months but not 1 year. Absolute 6-month return -0.51%.",
+    "note": "Regular plan, growth. Simple annualised returns, as the strategy has completed 6 months but not 1 year. Absolute 6-month return 4.44%.",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": -1.02,
-      "benchmark_pct": -5.65
+      "fund_pct": 8.77,
+      "benchmark_pct": 16.37
      },
      {
       "period": "Since inception",
-      "fund_pct": -3.54,
-      "benchmark_pct": -8.49
+      "fund_pct": 4.15,
+      "benchmark_pct": 5.49
      }
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Equity Ex-Top 100 Long-Short Fund factsheet and fund note, October 2026",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "tagline": "A new investment flightpath beyond the Top 100 stocks: mid and small caps with limited short exposure through derivatives.",
     "buckets": [
      {
@@ -6879,7 +6952,7 @@
        "Equity"
       ],
       "text": "Mid and small cap companies outside the top 100, chosen on valuations, earnings revisions, market trend and macro signals. Derivatives enhance returns and manage risk, with unhedged shorts of up to 25% of net assets.",
-      "note": "81.37% held in October (net 72.3% after options). Mid caps 44.5%, small caps 26.0%, large caps 10.8% of NAV. The AMC points to a call-writing overlay (-11.75%) and selective put protection (+2.59%). Top sectors: financial services 22.4%, consumer services 10.3%, capital goods 9.1%. Shown here without the 11.42% under written calls."
+      "note": "74.5% held at 30 Nov. Net by market cap: mid 31.8%, small 27.8%, large 4.5%. Financial services and consumer services are the largest sectors."
      },
      {
       "name": "Call-writing overlay",
@@ -6888,7 +6961,7 @@
        "Covered calls"
       ],
       "text": "Calls are written on shares the fund already holds, so it keeps the option premium as extra income while still owning the shares. Upside above the strike is given up and a fall in the share is only cushioned by the premium.",
-      "note": "11.42% of the fund in October is covered by written calls, from the AMC's covered-call table (included in the equity held, not additional). Some puts are also bought on held shares for protection."
+      "note": "19.01% of the fund at 30 Nov is covered by written calls (part of the equity held, not additional)."
      },
      {
       "name": "Other equity and debt",
@@ -6898,23 +6971,20 @@
        "Margin locked"
       ],
       "text": "Large caps, debt and money market instruments and debt fund units for relative stability and carry.",
-      "note": "18.63% in October: T-bills 9.17% and short-term debt with net current assets 9.46%."
+      "note": "Fixed income 20.64% and margin on futures 4.86% at 30 Nov."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026: market outlook and strategy pages",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026: market outlook",
     "points": [
-     "The AMC held a mid and small cap bias in October: mid caps 44.5% and small caps 26.0% of NAV against large caps at 10.8%, with net equity of 72.3%.",
-     "Call writing (-11.75% of NAV) and selective put protection (+2.59%) are used for volatility compression, with unhedged shorts allowed up to 25%.",
-     "Indian equities were weak and volatile in October: Nifty 50 was flat while the Midcap 150 fell 3.6% and the Smallcap 250 fell 5.5%. IT (+6%) and PSU banks (+1%) led, FMCG (-4.8%), realty (-2.4%) and metals (-1.7%) lagged.",
-     "FPIs sold about US$4.0 bn in October while domestic institutions kept buying. Crude stayed high (Brent about US$124) and the rupee was weak at about 94.8 per US$.",
-     "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
-     "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
+     "Indian markets rebounded sharply in November as crude oil fell, the rupee firmed and foreign investors turned strong buyers.",
+     "Large caps led: the Nifty 50 rose about 14% over the month, ahead of mid and small caps.",
+     "Nifty 50 earnings grew about 25% year on year in the September quarter; headline inflation is near 6%.",
+     "The AMC expects near-term volatility; equity valuations are in its neutral zone and it suggests staggered investing."
     ]
-   },
-   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
+   }
   },
   "SIF-35": {
    "allocation": [
@@ -7113,8 +7183,8 @@
     "note": "Net equity 62.27% on the workbook basis, against 64.56% of equity held, as on 30 Nov 2026."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026 (ICICI Prudential, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "inception_date": "2026-02-04",
     "benchmark": "CRISIL Hybrid 50+50 Moderate Index",
     "benchmark_short": "CRISIL Hybrid 50+50 Moderate",
@@ -7133,85 +7203,85 @@
       "name": "Rajat Chandak",
       "role": "Fund manager",
       "experience_years": 18,
-      "since": "2026-02-04"
+      "since": "Feb 2026"
      },
      {
       "name": "Ayush Shah",
       "role": "Fund manager",
       "experience_years": 5,
-      "since": "2026-02-04"
+      "since": "Feb 2026"
      },
      {
       "name": "Manish Banthia",
       "role": "Fund manager",
       "experience_years": 23,
-      "since": "2026-02-04"
+      "since": "Feb 2026"
      },
      {
       "name": "Akhil Kakkar",
       "role": "Fund manager",
       "experience_years": 19,
-      "since": "2026-02-04"
+      "since": "Feb 2026"
      },
      {
       "name": "Manali Thakur",
       "role": "Fund manager",
       "experience_years": 4,
-      "since": "2026-11-01"
+      "since": "Nov 2026"
      }
     ],
     "benchmark_risk_band": 2
    },
    "performance": {
-    "as_on": "2026-10-31",
-    "benchmark": "CRISIL Hybrid 50+50 Moderate Index",
-    "note": "Regular plan, growth. Simple annualised returns, as the strategy has completed 6 months but not 1 year. Absolute 6-month return 2.54%.",
+    "as_on": "2026-11-30",
+    "benchmark": "CRISIL Hybrid 50+50 - Moderate Index",
+    "note": "Regular plan, growth. Simple annualised returns, as the strategy has completed 6 months but not 1 year. Absolute 6-month return 11.17%.",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": 5.06,
-      "benchmark_pct": -1.83
+      "fund_pct": 22.03,
+      "benchmark_pct": 11.02
      },
      {
       "period": "Since inception",
-      "fund_pct": 1.85,
-      "benchmark_pct": -4.09
+      "fund_pct": 11.94,
+      "benchmark_pct": 3.93
      }
     ]
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 7.69,
-    "modified_duration_yr": 2.62,
-    "avg_maturity_yr": 4.23,
-    "macaulay_duration_yr": 2.77,
+    "as_on": "2026-11-30",
+    "ytm_pct": 7.45,
+    "modified_duration_yr": 2.29,
+    "avg_maturity_yr": 3.91,
+    "macaulay_duration_yr": 2.42,
     "note": "As stated in the factsheet; annualised portfolio YTM"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "basis": "Rating allocation for debt holdings as stated by the AMC (includes TREPS and current assets), % of debt",
     "items": [
      [
       "AAA and equivalent",
-      21.58
+      14.81
      ],
      [
       "AA and equivalent",
-      26.78
+      26.06
      ],
      [
       "Sovereign",
-      25.32
+      21.05
      ],
      [
       "TREPS and current assets",
-      26.32
+      38.08
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Hybrid Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "tagline": "Predominantly equity for long-term capital appreciation, with debt for regular income and equity and debt derivative strategies.",
     "buckets": [
      {
@@ -7221,7 +7291,7 @@
        "Equity"
       ],
       "text": "A bottom-up stock selection approach. Allocation is guided by valuation signals (price to book, earnings yield against bond yield), market trend, FII positioning and flows. Up to 25% can be unhedged short exposure.",
-      "note": "67.70% held in October (net 67.0%). Largest sectors: automobiles 12.4% (TVS Motor 6.5%), banks 11.0%, capital markets 4.3%, transport services 4.6%. Shown here without the 5.41% under written calls."
+      "note": "64.56% held at 30 Nov. Banks (10.9%) and automobiles (10.3%) are the largest industries; TVS Motor 5.9% is the largest holding."
      },
      {
       "name": "Call-writing overlay",
@@ -7230,7 +7300,7 @@
        "Covered calls"
       ],
       "text": "Calls are written on shares the fund already holds, so it keeps the option premium as extra income while still owning the shares. Upside above the strike is given up and a fall in the share is only cushioned by the premium.",
-      "note": "5.41% of the fund in October is covered by written calls, from the AMC's covered-call table (included in the equity held, not additional). Some puts are also bought on held shares for protection."
+      "note": "4.13% of the fund at 30 Nov is covered by written calls (part of the equity held, not additional)."
      },
      {
       "name": "Debt and money market",
@@ -7240,7 +7310,7 @@
        "Margin locked"
       ],
       "text": "Debt, money market instruments and units of debt-oriented funds, with up to 25% unhedged short exposure through derivatives.",
-      "note": "32.30% in October: G-secs and state bonds 8.4%, corporate securities 13.65%, certificates of deposit 1.47%, cash, TREPS and net current assets 7.9%. Yield 7.69%, modified duration 2.62 years."
+      "note": "Fixed income 34.34% and margin 1.10% at 30 Nov. Yield 7.45%, modified duration 2.29 years."
      },
      {
       "name": "Derivative positions",
@@ -7249,22 +7319,21 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 1.54%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 0.85%, short 0.00% of the fund."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026: market outlook and strategy pages",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026: market outlook",
     "points": [
-     "Equity was held at 67.8% in October with net equity of 67.0%, at the upper end of the 65-75% range. The debt book is yielding 7.69% with a modified duration of 2.62 years.",
-     "Indian equities were weak and volatile in October: Nifty 50 was flat while the Midcap 150 fell 3.6% and the Smallcap 250 fell 5.5%. IT (+6%) and PSU banks (+1%) led, FMCG (-4.8%), realty (-2.4%) and metals (-1.7%) lagged.",
-     "FPIs sold about US$4.0 bn in October while domestic institutions kept buying. Crude stayed high (Brent about US$124) and the rupee was weak at about 94.8 per US$.",
-     "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
-     "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
+     "Indian markets rebounded sharply in November as crude oil fell, the rupee firmed and foreign investors turned strong buyers.",
+     "Large caps led: the Nifty 50 rose about 14% over the month, ahead of mid and small caps.",
+     "Nifty 50 earnings grew about 25% year on year in the September quarter; headline inflation is near 6%.",
+     "The AMC expects near-term volatility; equity valuations are in its neutral zone and it suggests staggered investing.",
+     "On debt, the AMC sees elevated yields as a chance to add fixed income and does not expect more rate hikes than the market has priced."
     ]
-   },
-   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
+   }
   },
   "SIF-124": {
    "allocation": [
@@ -7534,8 +7603,8 @@
     "note": "Net equity 11.24% on the workbook basis, against 43.15% of equity held, as on 30 Nov 2026."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026 (ICICI Prudential, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "inception_date": "2026-06-05",
     "benchmark": "50% Nifty 500 TRI + 40% Nifty Composite Debt Index + 7% Domestic Price of Gold + 3% Domestic Price of Silver",
     "benchmark_short": "50% Nifty 500 + 40% Debt + 7% Gold + 3% Silver",
@@ -7590,38 +7659,38 @@
     "benchmark_risk_band": 2
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 6.82,
-    "modified_duration_yr": 1.6,
-    "avg_maturity_yr": 2.32,
-    "macaulay_duration_yr": 1.7,
+    "as_on": "2026-11-30",
+    "ytm_pct": 6.98,
+    "modified_duration_yr": 1.93,
+    "avg_maturity_yr": 2.88,
+    "macaulay_duration_yr": 2.05,
     "note": "As stated in the factsheet; annualised portfolio YTM"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "basis": "Rating allocation for debt holdings as stated by the AMC (includes TREPS and current assets), % of debt",
     "items": [
      [
       "AAA and equivalent",
-      4.65
+      7.22
      ],
      [
       "AA and equivalent",
-      13.98
+      13.06
      ],
      [
       "Sovereign",
-      26.34
+      23.38
      ],
      [
       "TREPS and current assets",
-      55.03
+      56.34
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Active Asset Allocator Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "tagline": "Dynamically invests across equity, debt, InvITs and commodity derivatives on a buy-low, sell-high philosophy, aiming for risk-adjusted returns.",
     "buckets": [
      {
@@ -7631,7 +7700,7 @@
        "Equity"
       ],
       "text": "Equity level set by a model using rolling forward price to book and corporate profits as a share of GDP, with a bottom-up stock selection. Up to 25% unhedged short exposure.",
-      "note": "45.99% held in October but only 25.0% net: stock futures sold and options written hedge more than half. Largest holdings HDFC Bank 5.4% (hedged), LIC 4.5%. Shown here without the 31.67% under written calls."
+      "note": "43.16% held at 30 Nov, with much of it hedged by futures and options. Largest holdings: HDFC Bank 6.25%, LIC 4.38%, ICICI Bank 3.16%."
      },
      {
       "name": "Call-writing overlay",
@@ -7640,7 +7709,7 @@
        "Covered calls"
       ],
       "text": "Calls are written on shares the fund already holds, so it keeps the option premium as extra income while still owning the shares. Upside above the strike is given up and a fall in the share is only cushioned by the premium.",
-      "note": "31.67% of the fund in October is covered by written calls, from the AMC's covered-call table (included in the equity held, not additional). Some puts are also bought on held shares for protection."
+      "note": "32.82% of the fund at 30 Nov is covered by written calls (part of the equity held, not additional)."
      },
      {
       "name": "Debt and money market",
@@ -7650,7 +7719,7 @@
        "Margin locked"
       ],
       "text": "Debt and money market instruments and debt fund units, with duration and credit set by internal macro frameworks.",
-      "note": "50.54% in October: cash, call and TREPS 17.93%, T-bills 11.10%, corporate bonds 11.99%, G-secs 6.98%. Yield 6.82%, modified duration 1.60 years."
+      "note": "Debt holdings 51.87%: cash and TREPS 16.41%, corporate securities 15.74%, T-bills 11.85%, government securities 7.14%. Yield 6.98%, modified duration 1.93 years."
      },
      {
       "name": "InvITs",
@@ -7659,7 +7728,7 @@
        "InvITs"
       ],
       "text": "Units issued by infrastructure investment trusts.",
-      "note": "3.47% in October (Capital Infra Trust, Indus Infra Trust, Cube Highways Trust, IRB InvIT, Raajmarg)."
+      "note": "3.17% at 30 Nov."
      },
      {
       "name": "Derivative positions",
@@ -7671,22 +7740,21 @@
        "Commodity derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "31 Oct 2026."
+      "note": "As on 30 Nov 2026: long 1.17%, short 1.56%, commodity derivatives 1.97% and commodity arbitrage 1.95% of the fund."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026: market outlook and strategy pages",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026: market outlook",
     "points": [
-     "Commodities can go up to 30% of NAV through exchange-traded commodity derivatives. In October gold and silver futures were 2.9% of NAV, and equity was 46.1% held with 25.0% net.",
-     "Indian equities were weak and volatile in October: Nifty 50 was flat while the Midcap 150 fell 3.6% and the Smallcap 250 fell 5.5%. IT (+6%) and PSU banks (+1%) led, FMCG (-4.8%), realty (-2.4%) and metals (-1.7%) lagged.",
-     "FPIs sold about US$4.0 bn in October while domestic institutions kept buying. Crude stayed high (Brent about US$124) and the rupee was weak at about 94.8 per US$.",
-     "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
-     "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
+     "Indian markets rebounded sharply in November as crude oil fell, the rupee firmed and foreign investors turned strong buyers.",
+     "Large caps led: the Nifty 50 rose about 14% over the month, ahead of mid and small caps.",
+     "Nifty 50 earnings grew about 25% year on year in the September quarter; headline inflation is near 6%.",
+     "The AMC expects near-term volatility; equity valuations are in its neutral zone and it suggests staggered investing.",
+     "On debt, the AMC sees elevated yields as a chance to add fixed income and does not expect more rate hikes than the market has priced."
     ]
-   },
-   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
+   }
   },
   "SIF-126": {
    "allocation": [
@@ -7880,8 +7948,8 @@
     "note": "Net equity 78.22% on the workbook basis, against 85.28% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 88.45%."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026 (ICICI Prudential, data as on 31 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "inception_date": "2026-06-05",
     "benchmark": "Nifty 500 TRI",
     "benchmark_short": "Nifty 500 TRI",
@@ -7900,26 +7968,26 @@
       "name": "Mittul Kalawadia",
       "role": "Fund manager",
       "experience_years": 20,
-      "since": "2026-06-05"
+      "since": "June 2026"
      },
      {
       "name": "Nitya Mishra",
       "role": "Fund manager",
       "experience_years": 14,
-      "since": "2026-06-05"
+      "since": "June 2026"
      },
      {
       "name": "Sri Sharma",
       "role": "Fund manager",
       "experience_years": 9,
-      "since": "2026-06-05"
+      "since": "June 2026"
      }
     ],
     "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Equity Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026 (ICICI Prudential, data as on 30 Nov 2026)",
     "tagline": "A strategy that invests across market capitalisation, sectors and styles to capture opportunities, with limited short exposure through derivatives.",
     "buckets": [
      {
@@ -7929,7 +7997,7 @@
        "Equity"
       ],
       "text": "About 650 companies under coverage, selected on business fundamentals, industry structure, management quality and earnings drivers at reasonable valuations. Up to 25% can be unhedged short exposure through derivatives.",
-      "note": "85.34% held in October (net 81.4%). Large caps 39.4%, mid caps 15.2%, small caps 30.7% gross. Top sectors: capital goods 18.5%, financial services 16.0%, healthcare 9.8%, power 9.6%, consumer services 7.8%. Shown here without the 12.32% under written calls."
+      "note": "85.28% held at 30 Nov. Net by market cap: large 37.6%, mid 17.1%, small 33.8%. Capital goods (22%) and financial services (20%) are the largest sectors."
      },
      {
       "name": "Call-writing overlay",
@@ -7938,7 +8006,7 @@
        "Covered calls"
       ],
       "text": "Calls are written on shares the fund already holds, so it keeps the option premium as extra income while still owning the shares. Upside above the strike is given up and a fall in the share is only cushioned by the premium.",
-      "note": "12.32% of the fund in October is covered by written calls, from the AMC's covered-call table (included in the equity held, not additional). Some puts are also bought on held shares for protection."
+      "note": "6.22% of the fund at 30 Nov is covered by written calls (part of the equity held, not additional)."
      },
      {
       "name": "Debt and money market",
@@ -7948,7 +8016,7 @@
        "Margin locked"
       ],
       "text": "Debt, money market instruments and units of debt-oriented funds.",
-      "note": "14.66% in October: T-bills 2.19% and short-term debt with net current assets 12.46%."
+      "note": "Fixed income 12.61% and margin 2.11% at 30 Nov."
      },
      {
       "name": "Derivative positions",
@@ -7957,22 +8025,20 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 1.24%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 1.19%, short 0.00% of the fund."
      }
     ]
    },
    "commentary": {
-    "as_on": "2026-10-31",
-    "source": "iSIF Factsheet, October 2026: market outlook and strategy pages",
+    "as_on": "2026-11-30",
+    "source": "iSIF Factsheet, November 2026: market outlook",
     "points": [
-     "Equity held was 85.9% in October with net equity at 81.4%; the portfolio is large-cap anchored (39.4% gross) with 30.7% in small caps.",
-     "Indian equities were weak and volatile in October: Nifty 50 was flat while the Midcap 150 fell 3.6% and the Smallcap 250 fell 5.5%. IT (+6%) and PSU banks (+1%) led, FMCG (-4.8%), realty (-2.4%) and metals (-1.7%) lagged.",
-     "FPIs sold about US$4.0 bn in October while domestic institutions kept buying. Crude stayed high (Brent about US$124) and the rupee was weak at about 94.8 per US$.",
-     "The RBI raised the policy rate by 25 bps to 5.50%; the 10-year G-sec yield rose 21 bps to 7.39%. iSIF favours corporate bonds of 1 to 3 years for accrual and long-dated state government bonds, and sees higher yields as a chance to add duration.",
-     "Outlook: markets are likely to stay volatile near term (global uncertainty, crude, FPI selling, a heavy IPO pipeline). Equity valuations are in the neutral zone, so iSIF recommends staggered investing and, with volatility persisting, hybrid and asset allocation strategies."
+     "Indian markets rebounded sharply in November as crude oil fell, the rupee firmed and foreign investors turned strong buyers.",
+     "Large caps led: the Nifty 50 rose about 14% over the month, ahead of mid and small caps.",
+     "Nifty 50 earnings grew about 25% year on year in the September quarter; headline inflation is near 6%.",
+     "The AMC expects near-term volatility; equity valuations are in its neutral zone and it suggests staggered investing."
     ]
-   },
-   "stale_note": "Commentary, strategy overview, performance and debt quality still show October 2026 until the November factsheet text is processed"
+   }
   },
   "SIF-80": {
    "allocation": [
@@ -8540,14 +8606,13 @@
    "turnover_ratio": null,
    "benchmark_risk_band": 3,
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Apex Equity Ex-Top 100 Long-Short Fund factsheet, October 2026 (data as on 30 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026)",
     "inception_date": "2026-08-31",
     "benchmark": "NIFTY 500 TRI",
     "benchmark_short": "NIFTY 500 TRI",
     "strategy_type": "Open ended",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 9.93,
     "ber_regular_pct": 2.01,
     "exit_load": "For redemption / switch-out of units on or before 90 days from the date of allotment: 0.50% of applicable NAV. After 90 days: Nil.",
     "exit_load_short": "0.50% if sold within 90 days, nil after",
@@ -8569,8 +8634,8 @@
     "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Apex Equity Ex-Top 100 Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026)",
     "tagline": "Long-short strategy investing in equity of companies outside the top 100, including limited short exposure through derivatives.",
     "buckets": [
      {
@@ -8580,7 +8645,7 @@
        "Equity"
       ],
       "text": "Long equity in companies outside the top 100 by market cap, with short positions and relative-value pair trades used selectively.",
-      "note": "Cautious on the broader mid-cap universe; net equity exposure raised from about 13% to 21% in October (about 21% at month end). Long exposure in new-age technology, fintech, hospitals, industrials and NBFCs."
+      "note": "Net equity exposure raised from about 21% to 82% during November, with gross short exposure of 1.6%."
      },
      {
       "name": "Cash and T-bills",
@@ -8589,7 +8654,7 @@
        "Fixed income"
       ],
       "text": "Money held in T-bills and TREPS while the fund manages equity exposure.",
-      "note": "The AMC lists RBI T-bills 31.15% and TREPS 25.80% as the other holdings in October."
+      "note": "Fixed income 29.31% at 30 Nov."
      },
      {
       "name": "Margin on futures",
@@ -8831,14 +8896,13 @@
    "turnover_ratio": null,
    "benchmark_risk_band": 3,
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Apex Equity Long-Short Fund factsheet, October 2026 (data as on 30 Oct 2026)",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026)",
     "inception_date": "2026-08-31",
     "benchmark": "NIFTY 500 TRI",
     "benchmark_short": "NIFTY 500 TRI",
     "strategy_type": "Open ended",
     "plans": "Regular, Direct | Growth",
-    "nav_regular": 9.87,
     "ber_regular_pct": 2.05,
     "exit_load": "For redemption / switch-out of units on or before 90 days from the date of allotment: 0.50% of applicable NAV. After 90 days: Nil.",
     "exit_load_short": "0.50% if sold within 90 days, nil after",
@@ -8860,8 +8924,8 @@
     "benchmark_risk_band": 3
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Apex Equity Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "Apex December 2026 fund pack (data as on 30 Nov 2026)",
     "tagline": "Long-short strategy investing in high-conviction equity opportunities while strategically managing downside risk.",
     "buckets": [
      {
@@ -8871,7 +8935,7 @@
        "Equity"
       ],
       "text": "A diversified portfolio of equity and equity-related instruments, with limited short exposure through derivatives.",
-      "note": "Net equity exposure raised from about 43% to 75% during October (about 74% at month end). Positive on private sector banks, industrials, FMCG, new-age technology and NBFCs; no outright short positions at month end."
+      "note": "Equity exposure raised from about 75% to 84% during November: gross long 82.2% plus 1.5% in long-dated index call options, with no short positions."
      },
      {
       "name": "Cash and T-bills",
@@ -8880,7 +8944,7 @@
        "Fixed income"
       ],
       "text": "Money held in T-bills and TREPS while the fund manages equity exposure.",
-      "note": "The AMC lists RBI T-bills 13.29% and TREPS 11.63% as the other holdings in October."
+      "note": "Fixed income 21.20% at 30 Nov."
      },
      {
       "name": "Margin on futures",
@@ -9675,15 +9739,15 @@
     "note": "Equity on the workbook basis, net of the futures and written calls in the arbitrage and covered-call books. Open equity is the Special situations book (5.67%)."
    },
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Infinity Hybrid Long-Short Fund factsheet, October 2026 (Kotak)",
+    "as_on": "2026-11-30",
+    "source": "Infinity Hybrid Long-Short Fund factsheet, November 2026 (Kotak)",
     "inception_date": "2026-07-06",
     "benchmark": "NIFTY 50 Hybrid Composite debt 50:50 Index",
     "benchmark_short": "NIFTY 50 Hybrid Composite Debt 50:50",
     "strategy_type": "Interval",
     "plans": "Regular, Direct | Growth, IDCW",
-    "nav_regular": 10.365,
-    "ber_regular_pct": 1.61,
+    "nav_regular": 10.6299,
+    "ber_regular_pct": 1.63,
     "exit_load": "Nil",
     "exit_load_short": "Nil",
     "min_application": "INR 10 lakh and in multiples of Re 1 thereafter (across all investment strategies offered by the Infinity SIF at the PAN level)",
@@ -9739,8 +9803,8 @@
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Infinity Hybrid Long-Short Fund factsheet, October 2026",
+    "as_on": "2026-11-30",
+    "source": "Infinity Hybrid Long-Short Fund factsheet, November 2026",
     "tagline": "A blend of capital appreciation and income generation through equity and debt instruments, including limited short exposure in equity and debt through derivatives.",
     "buckets": [
      {
@@ -9750,7 +9814,7 @@
        "Arbitrage"
       ],
       "text": "Stock held in cash and sold in futures at the same time, so price risk is hedged.",
-      "note": "10.05% in October; the fund describes it as a low double-digit allocation."
+      "note": "11.19% in November."
      },
      {
       "name": "Covered calls",
@@ -9759,7 +9823,7 @@
        "Covered calls"
       ],
       "text": "Calls written on stocks the fund holds, to earn premium income.",
-      "note": "23.22% in October; gains were marginally positive despite sharp corrections of 10-15% in several underlying stocks."
+      "note": "18.53% in November; a main contributor to the month."
      },
      {
       "name": "Debt instruments",
@@ -9768,7 +9832,7 @@
        "Fixed income"
       ],
       "text": "Debt, money market instruments and debt fund units.",
-      "note": "45.25% in October: PSU bonds 18.94%, debentures and bonds 13.56%, money market 11.82%. Rated debt is about 60% AAA, 18% sovereign."
+      "note": "45.12% in November: PSU bonds 18.65%, money market 14.06%, debentures and bonds 11.64%."
      },
      {
       "name": "Special situations",
@@ -9777,7 +9841,7 @@
        "Special situations"
       ],
       "text": "Directional equity in IPOs, OFS, QIPs and block trades.",
-      "note": "3.99% in October; contributed positively to performance."
+      "note": "5.67% in November; contributed positively."
      },
      {
       "name": "Relative value trades",
@@ -9786,7 +9850,7 @@
        "Other derivative strategies"
       ],
       "text": "Long and short positions in related stocks, through futures and options.",
-      "note": "3.65% in October; it was marginally negative for performance."
+      "note": "5.24% in November."
      },
      {
       "name": "REITs",
@@ -9795,7 +9859,7 @@
        "REITs"
       ],
       "text": "Real estate investment trust units.",
-      "note": "2.85% in October (Embassy Office Parks, Brookfield India)."
+      "note": "3.06% in November (Embassy, Brookfield India, Knowledge Realty)."
      },
      {
       "name": "InvITs",
@@ -9804,7 +9868,7 @@
        "InvITs"
       ],
       "text": "Infrastructure investment trust units.",
-      "note": "2.41% in October (Capital Infra Trust, Cube Highway Trust)."
+      "note": "2.82% in November (Capital Infra Trust, Cube Highway Trust)."
      },
      {
       "name": "Derivative positions",
@@ -9813,7 +9877,7 @@
        "Long derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "As on 2026-10-31: long 3.76%, short 0.01% of the fund."
+      "note": "As on 30 Nov 2026: long 5.37%, short 0.01% of the fund."
      },
      {
       "name": "Cash and others",
@@ -9822,11 +9886,21 @@
        "Cash and others"
       ],
       "text": "Cash, margin and other small balances.",
-      "note": ""
+      "note": "8.37% in November, mainly triparty repo net of derivative offsets."
      }
     ]
    },
-   "stale_note": "Strategy overview, scheme details and risk band are still the October factsheet read"
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "Infinity Hybrid Long-Short Fund factsheet, November 2026, portfolio commentary",
+    "points": [
+     "Equities rebounded strongly: the Nifty 50 rose about 13.4%, its best month since 2020, led by banks, realty and consumption.",
+     "The fund stayed spread across arbitrage, REITs, covered calls, long-short and option strategies, special situations and fixed income.",
+     "All strategies added to returns, with derivatives and covered calls contributing most.",
+     "IPOs, QIPs and block trades in the special situations book added gains.",
+     "Fixed income held up despite a sharp rise in rates, helped by low duration."
+    ]
+   }
   },
   "SIF-161": {
    "allocation": [
