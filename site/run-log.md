@@ -1,5 +1,97 @@
 # SIF Tracker daily run log
 
+## 2026-12-21 16:05 Lisbon time
+Checklist: 18 of 41 funds complete (6 of 6 parts). Strict count: it includes commentary the AMC does not publish and a missing exposure card on long-only funds.
+
+Result: 8 funds updated from November factsheets (DynaSIF, Titanium, Diviniti, MSIF); facts.json committed and verified (38 funds, no risk band lost).
+
+**Updates found and made** (data as on 30 Nov 2026)
+- SIF-55 DynaSIF Equity (Rs 433 cr): factsheet details and returns; split rebuilt with margin and derivative lines.
+- SIF-87 DynaSIF Asset Allocator (Rs 454 cr): factsheet details; split corrected (hedged equity 24.85% -> 3.09%, REITs and InvITs separated); rating mix and yields.
+- SIF-143 DynaSIF Ex-Top 100 (Rs 460 cr): factsheet details; split corrected so the money lines add to 100%.
+- SIF-21 Diviniti (Rs 239 cr): November factsheet found (earlier logs said ITI published none); key details, returns, commentary, How it works, margin line.
+- SIF-174 MSIF (Rs 218 cr): How it works, exposure card; split now shows margin, derivatives and one hedged share.
+- SIF-29, 102 Titanium: November returns and How it works notes; benchmark risk band 5 read from the gauge.
+- SIF-169 Titanium Allocator (Rs 506 cr): risk band Level 1 / benchmark 2 confirmed; rating mix, How it works notes.
+
+**Updates available but not made, or only partly made**
+- Exposure card still missing for some funds with hedged positions (Titanium 29, 102, 169 and others). Retry next run.
+- SIF-40, SIF-62 Arudha: newest monthly workbook and factsheet are still September. Retry next run.
+- SIF-114 Arthaya: site would not open.
+
+### Data completeness
+Up to date: 36 of 41 SIF funds (88%) have data as on 30 Nov 2026.
+Of which 36 from the full Excel portfolio and 0 from the factsheet only.
+
+Not yet up to date:
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 | Arudha | 15 Oct 2026 | AMC has not published a monthly file after September |
+| SIF-62 | Arudha | 31 Oct 2026 | AMC has not published a monthly file after September |
+| SIF-183 | Eminence | not in tracker yet | new fund, first portfolio not out yet (eminencesif.ai checked, Nov and Dec) |
+| SIF-192 | H-SIF | not in tracker yet | new fund, first portfolio due 31 Dec |
+| SIF-197 | Infinity | not in tracker yet | new fund, first portfolio due 31 Dec |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why, in plain words | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Page would not open | Arthaya SIF-114 | unionmf.com navigation denied | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
+| 2 | Kotak factsheet reader (open from this morning, not re-run) | Infinity SIF-146 | November layout: REIT rows do not match the heading | Needs Ashish: ask for TU.loadKotak in site/adapters.js to be fixed before the December files |
+| 3 | No November factsheet | Platinum 136, Summit 150 and 177 | Invesco lists only up to October; Mirae's file named November holds October data | Will retry automatically next run |
+| 4 | No SIF factsheet found | Sundaram SIF-190 | Select SIF downloads page shows only the portfolio | Will retry automatically next run |
+| 5 | Exposure card not written | 29, 102, 169, 122, 105, 111, 96, 13, 157 | Not reconciled from the files in this run | Will retry automatically next run |
+| 6 | No commentary found | DynaSIF, Titanium, MSIF, Magnum | Fund pages carry none | Will retry automatically next run |
+| 7 | Factsheet and workbook cash lines differ | Diviniti SIF-21 | Factsheet prints cash -3.43%, workbook receivables +4.67% | Fixed in this run: workbook used; its money lines add to 100% and net equity matches the factsheet (99.27%) |
+| 8 | Fund size differs within one factsheet | Titanium 102, 169 | A summary page prints another figure | Fixed in this run: stored sizes unchanged, they match the fund's main page |
+| 9 | Margin not separated | SIF-29, 102, 169 | Not yet taken from the Tata workbook | Will retry automatically next run |
+| 10 | Older open items (not re-checked) | SIF-128 rating mix; risk band 105, 111, 146 | Not in the factsheet text or only an image | Will retry automatically next run |
+| 11 | Live page not yet confirmed | 8 funds written | The tracker caches data for 10 to 15 minutes | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva | 11, 122, 161 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov (this morning) | nothing new | none |
+| RedHex | 128 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| WSIF | 105, 111 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| Titanium | 29, 102, 169 | 30 Nov | 🟩 100% | yes | 30 Nov (loaded) | 30 Nov | factsheet details | 100% -> 100% |
+| Platinum | 136 | 30 Nov | 🟧 50% | yes | not re-checked | file named Nov (Oct data) | waiting | none |
+| Sapphire | 96 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | 30 Nov | nothing new | none |
+| DynaSIF | 55, 87, 143 | 30 Nov | 🟩 100% | yes | 30 Nov | 30 Nov | loaded from factsheet and Excel | 50% -> 100% |
+| Summit | 150, 177 | 30 Nov | 🟧 50% | yes | not re-checked | October | waiting | none |
+| qsif | 3, 7, 25, 93, 117 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| Prism | 138 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| Diviniti | 21 | 30 Nov | 🟩 100% | yes | 30 Nov | 30 Nov | loaded from factsheet and Excel | 50% -> 100% |
+| Magnum | 13, 157 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| iSIF | 34, 35, 124, 126 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| Apex | 80, 154, 156 | 30 Nov | 🟩 100% | not re-opened, already at target month | - | Nov | nothing new | none |
+| Arudha | 40, 62 | 15 / 31 Oct | 🟥 0% | yes | 30 Sep monthly | Sep | nothing new | none |
+| Infinity | 146, 197 | 30 Nov / not in tracker | 🟧 50% | not re-opened | - | Nov | nothing new | none |
+| Arthaya | 114 | 30 Nov | 🟧 50% | blocked | not read | not read | skipped | none |
+| Mahindra | 174 | 30 Nov | 🟩 100% | yes | 30 Nov | 30 Nov | loaded from factsheet and Excel | 100% -> 100% |
+| Eminence | 183 | not in tracker | 🟥 0% | yes | none | none | nothing new | none |
+| Sundaram | 190 | 30 Nov | 🟧 50% | yes | 30 Nov | none found | waiting | none |
+| H-SIF | 192 | not in tracker | 🟥 0% | not re-opened | - | - | first portfolio due 31 Dec | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): DynaSIF November factsheet read; its hedged and unhedged equity classes applied.
+Key-details check (Step 3h): written 55, 87, 143, 21, 174, 29, 102, 169; waiting for a factsheet or access: 136, 150, 177, 190, 114, 40, 62.
+Risk-band check (L20): read for DynaSIF, Titanium, Diviniti, MSIF; values unchanged; benchmark band newly filled for SIF-29 and 102 (5).
+Factsheet display check (Step 3i): no fund is factsheet-only.
+Split reconciliation (L25): DynaSIF 55, 87, 143, Diviniti and MSIF money lines add to 100%; 87 equity 22.66 + hedged 3.09 matches its three short stock futures; Diviniti equity 91.11 + long futures 8.16 = 99.27 (factsheet net equity); MSIF held-and-hedged One 97 0.72, other futures 1.42 long and 2.43 short match the unhedged list.
+Retry note: 360 ONE lists PDFs on x-docket.360.one (names Dyna_SIF_Factsheet_as_on_November_30_2026_REGULAR_<id>.pdf). ITI factsheets are in factsheetData in the HTML of sif.itiamc.com. Mahindra factsheets are on the msif/downloads page after the non-US button.
+WordPress: not edited.
+
+### Funds changed
+| Fund | Source | as_of | Size (Rs cr) | Risk band (fund/benchmark) | Unhedged long/short | Other |
+|---|---|---|---|---|---|---|
+| SIF-55 | Nov factsheet + workbook | same | unchanged | 5/5 | unchanged | key details written, AMC split, exposure |
+| SIF-87 | Nov factsheet + workbook | same | unchanged | 2/2 | unchanged (note reworded) | key details written, AMC split, exposure |
+| SIF-143 | Nov factsheet + workbook | same | unchanged | 5/5 | unchanged | key details written, split, exposure |
+| SIF-21 | Nov factsheet + workbook | same | unchanged | 5/5 | unchanged | key details written, margin line, exposure |
+| SIF-174 | Nov factsheet + workbook | same | unchanged | 5/3 | unchanged | How it works, split, exposure |
+| SIF-29, 102 | Nov factsheet | same | unchanged | 5/- -> 5/5 | unchanged | returns, How it works |
+| SIF-169 | Nov factsheet | same | unchanged | 1/2 | unchanged | rating mix, How it works |
+
 ## 2026-12-21 08:10 Lisbon time
 Checklist: 17 of 41 funds complete (6 of 6 parts). Strict count: it includes a missing exposure card on long-only funds, which may not need one.
 
@@ -2252,57 +2344,3 @@ Strategy-split check (Step 3g): not done this pass.
 Key-details check (Step 3h): not done this pass.
 Factsheet display check (Step 3i): not done this pass.
 
-## 2026-11-12 07:56 Lisbon time (partial sweep)
-Result: nothing changed. facts.json not committed (no newer data found).
-
-**Updates found and made**
-
-None
-
-**Updates available but not made, or only partly made**
-
-- Kotak SIF-146: loader error on the October factsheet (REIT summary table); entry stays on the 31 Oct factsheet load. Oct workbook not checked.
-- quant (SIF-3, 7, 25, 93, 117): site would not open in the browser pane; Oct workbook (if out) not checked.
-- Not done this run: Step 3e/3g/3h/3i sweeps, backfills, and the other AMCs already at the target month (not re-opened).
-
-### Data completeness
-Up to date: 24 of 39 SIF funds (62%) have data as on 31 Oct 2026
-of which 18 from the full Excel portfolio and 6 from the factsheet only (full portfolio still to come)
-
-| Fund | AMC | Data as on | Why |
-|---|---|---|---|
-| SIF-105, SIF-111 | WSIF | 30 Sep 2026 | AMC has not published yet (newest Excel 30 Sep) |
-| SIF-29, SIF-102 | Titanium (Tata) | 30 Sep 2026 | AMC has not published yet (newest Excel and factsheet 30 Sep) |
-| SIF-55, SIF-87, SIF-143 | DynaSIF (360 ONE) | 30 Sep 2026 | page blocked by Cloudflare |
-| SIF-96 | Sapphire (Franklin) | 30 Sep 2026 | AMC has not published yet (newest Excel and factsheet 30 Sep) |
-| SIF-40 | Arudha | 30 Sep 2026 | AMC has not published yet (newest Excel 30 Sep, factsheet Sep) |
-| SIF-114 | Arthaya (Union) | 30 Sep 2026 | site would not open in the browser pane |
-| SIF-169, SIF-174, SIF-183, SIF-190 | Titanium (Tata) and others in NAV feed | not in tracker yet | new funds, first portfolio not checked/out yet |
-
-### Fails and fixes
-
-| # | What failed | AMC / fund | Why | Resolution (proposed) |
-|---|---|---|---|---|
-| 1 | Page blocked | DynaSIF 360 ONE | Cloudflare "Attention Required" (403) | Will retry automatically next run |
-| 2 | Site would not open | quant SIF-3/7/25/93/117 | browser pane refused qsif.com | Will retry automatically next run |
-| 3 | Site would not open | Arthaya SIF-114 (Union MF) | browser pane refused unionmf.com | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads there, the next run reads it |
-| 4 | Loader error | Kotak SIF-146 | factsheet reit rows add to 12.66, heading says 5.26 | Will retry automatically next run (loader needs a fix for the October summary table) |
-| 5 | Four funds in NAV feed have no entry | SIF-169, 174, 183, 190 | first portfolios not checked this run | Will retry automatically next run |
-
-### AMC by AMC
-
-| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
-|---|---|---|---|---|---|---|---|---|
-| WSIF | 105, 111 | 30 Sep | 🟥 0% | yes | 30 Sep | none | nothing new | none |
-| Titanium (Tata) | 29, 102 | 30 Sep | 🟥 0% | yes (API) | 30 Sep | 30 Sep | nothing new | none |
-| DynaSIF (360 ONE) | 55, 87, 143 | 30 Sep | 🟥 0% | blocked | unknown | unknown | skipped: Cloudflare | none |
-| Sapphire (Franklin) | 96 | 30 Sep | 🟥 0% | yes | 30 Sep | 30 Sep | nothing new | none |
-| Arudha | 40, 62 | 30 Sep / 31 Oct | 🟧 50% | yes | 30 Sep | Sep | nothing new | none |
-| Infinity (Kotak) | 146 | 31 Oct | 🟧 50% | yes | not checked | Oct | skipped: loader error | none |
-| Arthaya (Union) | 114 | 30 Sep | 🟥 0% | blocked | unknown | unknown | skipped: site refused | none |
-| quant | 3, 7, 25, 93, 117 | 31 Oct (factsheet) | 🟧 50% | blocked | unknown | Oct | skipped: site refused | none |
-| Others (Altiva, HSBC, Summit, ITI, Mirae, Prism, SBI, iSIF, Apex) | rest | 31 Oct | 🟩 100% | not re-opened, already at target month | | | nothing new | none |
-
-Industry AUM (AMFI): not checked this run.
-Strategy-split check (Step 3g): not done this run.
-Key-details check (Step 3h): not done this run.
