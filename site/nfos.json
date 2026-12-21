@@ -67,6 +67,20 @@
    "first_seen": "2026-10-30"
   },
   {
+   "name": "Accelerate Hybrid Long-Short Fund",
+   "amc": "Axis Mutual Fund",
+   "strategy": "Hybrid Long-Short",
+   "open": null,
+   "close": null,
+   "sources": [
+    "SEBI filings (ISID, 21 Dec 2026)"
+   ],
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-hybrid-long-short-fund_106382.html",
+   "note": "Upcoming soon: draft ISID filed with SEBI on 21 Dec 2026 by Axis Asset Management (Accelerate SIF); NFO dates not yet published. Risk band 2 (per ISID cover). Interval strategy investing in equity and debt with limited short exposure through derivatives; benchmark NIFTY 50 Hybrid Composite Debt 50:50 Index (band 2).",
+   "amfi": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "name": "Arthaya Hybrid Long-Short Fund",
    "amc": "Union Mutual Fund",
    "strategy": "Hybrid Long-Short",
@@ -120,7 +134,7 @@
     "DSP Mutual Fund site"
    ],
    "url": "https://www.dspim.com/endurancesif",
-   "note": "Upcoming soon: launch announced, NFO dates not yet published.",
+   "note": "Upcoming soon: launch announced, NFO dates not yet published. Risk band not yet read.",
    "amfi": false,
    "first_seen": "2026-10-30"
   },
@@ -135,7 +149,7 @@
     "Business Today",
     "Angel One"
    ],
-   "note": "Upcoming soon: SEBI nod for the Fokkus SIF platform reported 22 Sep 2026; no scheme or NFO dates announced yet.",
+   "note": "Upcoming soon: SEBI nod for the Fokkus SIF platform reported 22 Sep 2026; no scheme or NFO dates announced yet. Risk band not yet read.",
    "amfi": false,
    "first_seen": "2026-10-30"
   },
@@ -220,7 +234,7 @@
     "MeraSIF (unconfirmed date)"
    ],
    "url": "https://sifscan.com/nfo",
-   "note": "Upcoming soon: listed as pending approval on SIFscan (13 Nov 2026); NFO dates not yet published. Draft offer document benchmark Nifty 50 Hybrid Composite Debt 50:50 Index TRI; Rs 10 per unit; Rs 10 lakh minimum. Risk band 2 (per Upstox report on the draft offer document, 6 Dec 2026). Unconfirmed 18 Dec 2026: MeraSIF lists opening from 6 Jan 2027; not on SIFscan or an AMC page yet, dates left blank until confirmed.",
+   "note": "Upcoming soon: listed as pending approval on SIFscan (13 Nov 2026); NFO dates not yet published. Draft offer document benchmark Nifty 50 Hybrid Composite Debt 50:50 Index TRI; Rs 10 per unit; Rs 10 lakh minimum. Risk band 2 (per Upstox report on the draft offer document, 6 Dec 2026). Unconfirmed 18 Dec 2026: MeraSIF lists opening from 6 Jan 2027; not on SIFscan or an AMC page yet, dates left blank until confirmed. Unconfirmed 21 Dec 2026: SIF Edge shows NFO 6-20 Jan 2027; not on SIFscan or an AMC page yet.",
    "amfi": false,
    "first_seen": "2026-11-13"
   }
