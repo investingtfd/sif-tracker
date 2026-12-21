@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:05:11.940Z",
+ "updated_at": "2026-12-21T16:01:17.076Z",
  "funds": {
   "SIF-11": {
    "allocation": [
@@ -2144,7 +2144,7 @@
    "derivative_gross_exposure_cr": 63.87,
    "derivative_basis": "futures",
    "risk_band": 5,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 5,
    "sectors": [
     [
      "Banks",
@@ -2265,24 +2265,25 @@
       "experience_years": 7,
       "since": "2025-12-17"
      }
-    ]
+    ],
+    "benchmark_risk_band": 5
    },
    "performance": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "benchmark": "CRISIL Hybrid 50+50 - Moderate Index (TRI)",
+    "note": "Regular plan, simple annualised returns as printed by the AMC",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": 0,
-      "benchmark_pct": -0.91
+      "fund_pct": 7.6,
+      "benchmark_pct": 5.57
      },
      {
       "period": "Since inception",
-      "fund_pct": -1.67,
-      "benchmark_pct": -3.23
+      "fund_pct": 7.16,
+      "benchmark_pct": 3.86
      }
-    ],
-    "note": "Regular plan, simple annualised returns as printed by the AMC"
+    ]
    },
    "debt_quants": {
     "as_on": "2026-11-30",
@@ -2293,36 +2294,37 @@
     "note": "YTM includes the current assets component covering Repo and below 91 days T-Bills"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
-    "basis": "Rated debt and sovereign holdings (about 24.7% of the fund; excludes cash and others), rebased to 100",
+    "as_on": "2026-11-30",
+    "basis": "Rated debt and sovereign holdings (about 24% of the fund; excludes cash and others), rebased to 100",
     "items": [
      [
       "AAA",
-      19.03
+      17.7
      ],
      [
       "Sovereign",
-      15.38
+      21.4
      ],
      [
       "AA+ and below",
-      65.59
+      60.9
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Tata Titanium SIF factsheet, 30 Nov 2026",
     "tagline": "Medium to long term capital appreciation from equity and debt, including limited short exposure in equity and debt through derivatives.",
     "buckets": [
      {
       "name": "Equity",
       "group": "Investment strategy",
       "match": [
-       "Equity"
+       "Equity",
+       "REITs"
       ],
       "text": "Equity and equity-related instruments, including REITs.",
-      "note": "Cash equity including REITs was 57.5% of net assets at October month-end; net equity exposure 58.8%."
+      "note": "Listed equity 56.6% and REITs 1.7% of net assets at 30 November."
      },
      {
       "name": "Debt and money market",
@@ -2332,7 +2334,7 @@
        "Margin locked"
       ],
       "text": "Debt and money market instruments.",
-      "note": "Government securities 3.8%, bonds and debentures 20.9%, money market 9.5%, repo 4.9% at October month-end."
+      "note": "Government securities 5.2%, bonds and debentures 19.2%, money market 4.4%, repo 10.6% at 30 November."
      },
      {
       "name": "Derivative positions",
@@ -2457,7 +2459,7 @@
     ]
    ],
    "equity_gross_pct": 86.27,
-   "equity_net_pct": 86.72,
+   "equity_net_pct": 85.55,
    "holdings_count": 80,
    "turnover_ratio": 5.65,
    "derivative_gross_exposure_cr": 34.91,
@@ -2492,16 +2494,32 @@
    ],
    "split": [
     [
-     "Equity (unhedged)",
-     83.58
+     "Equity",
+     86.05
     ],
     [
      "Fixed income",
-     13.28
+     12.02
     ],
     [
-     "Arbitrage (hedged equity)",
-     3.64
+     "Short derivatives (exposure)",
+     4.28
+    ],
+    [
+     "Long derivatives (exposure)",
+     3.78
+    ],
+    [
+     "Margin locked",
+     1.69
+    ],
+    [
+     "REITs",
+     0.15
+    ],
+    [
+     "InvITs",
+     0.09
     ]
    ],
    "sector_note": "Share of the fund held in stocks (86.3%), before futures and options hedges",
@@ -2541,14 +2559,14 @@
    "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (Regular plan)",
     "inception_date": "2026-02-25",
     "benchmark": "BSE 500 TRI",
     "benchmark_short": "BSE 500",
     "strategy_type": "Equity long-short (open-ended)",
     "plans": "Regular and Direct; Growth and IDCW",
-    "nav_regular": 9.9425,
+    "nav_regular": 10.6519,
     "exit_load": "Redeemed within 3 months from date of allotment - 0.5% | Thereafter - Nil",
     "exit_load_short": "0.50% if sold within 3 months, nil after",
     "min_application": "Rs 10,00,000 and in multiples of Re 1 thereafter (aggregate across DynaSIF strategies not less than Rs 10,00,000)",
@@ -2572,24 +2590,25 @@
     "ter_regular_pct": 2.47
    },
    "performance": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "benchmark": "BSE 500 TRI",
+    "note": "Regular plan, growth, as printed by the AMC",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": -2.26,
-      "benchmark_pct": -2.95
+      "fund_pct": 3.51,
+      "benchmark_pct": 8.18
      },
      {
       "period": "Since inception",
-      "fund_pct": -0.57,
-      "benchmark_pct": -5.98
+      "fund_pct": 6.52,
+      "benchmark_pct": 4.62
      }
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026 (objective and strategy description)",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (objective)",
     "tagline": "Long-term capital appreciation from structural, cyclical and tactical opportunities in listed equities, with the option of hedging and limited shorting through derivatives.",
     "buckets": [
      {
@@ -2599,16 +2618,7 @@
        "Equity"
       ],
       "text": "Investment in listed equity and equity-related instruments, using structural, cyclical and tactical opportunities.",
-      "note": "Largest October additions: Kotak Mahindra Bank (+0.75 points) and Bharti Airtel (+0.50). Largest reductions: IIFL Finance (-0.85) and Jyoti CNC Automation (-0.63)."
-     },
-     {
-      "name": "Hedging and shorting",
-      "group": "Investment strategy",
-      "match": [
-       "Arbitrage"
-      ],
-      "text": "Limited short exposure in equity through derivative instruments, and the option to hedge the equity book.",
-      "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
+      "note": "Largest holdings at 30 November: Bharti Airtel 4.41%, Eternal 3.61%, Kotak Mahindra Bank 3.09%."
      },
      {
       "name": "Derivative positions",
@@ -2617,8 +2627,17 @@
        "Long derivatives (exposure)",
        "Short derivatives (exposure)"
       ],
-      "text": "Futures and options bought or sold without paying the full value in cash. They add exposure on top of the 100% of money.",
-      "note": "31 Oct 2026: long 6.62%, short 5.88%."
+      "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
+      "note": "As on 30 Nov 2026: long 3.78%, short 4.28% of the fund."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Derivatives",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Money kept aside as margin for the futures positions.",
+      "note": "1.69% of the fund."
      },
      {
       "name": "Debt and money market",
@@ -2626,12 +2645,43 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Treasury bills, repo and cash held alongside the equity.",
+      "text": "Cash and short-term holdings alongside the equity.",
+      "note": ""
+     },
+     {
+      "name": "REITs and InvITs",
+      "group": "Investment strategy",
+      "match": [
+       "REITs",
+       "InvITs"
+      ],
+      "text": "Units of real estate and infrastructure trusts.",
       "note": ""
      }
     ]
    },
-   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
+   "split_source": "DynaSIF portfolio workbook and factsheet, 30 Nov 2026. Equity, REITs and InvITs as in the factsheet; Fixed income is net current assets (13.71%) less margin. Derivative lines are exposure on top of the 100%.",
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      86.05,
+      "eq"
+     ],
+     [
+      "Long futures",
+      3.78,
+      "eq"
+     ],
+     [
+      "Short futures on stocks not held",
+      -4.28,
+      "sh"
+     ]
+    ],
+    "net": 85.55,
+    "note": "The short futures are on stocks the fund does not hold, so they are directional positions. Index options used as hedges, REITs and InvITs are not counted."
+   }
   },
   "SIF-87": {
    "allocation": [
@@ -2763,7 +2813,7 @@
     ]
    ],
    "equity_gross_pct": 44.49,
-   "equity_net_pct": 46.1,
+   "equity_net_pct": 22.66,
    "holdings_count": 84,
    "turnover_ratio": 3.43,
    "derivative_gross_exposure_cr": 55.33,
@@ -2799,23 +2849,35 @@
    "split": [
     [
      "Fixed income",
-     38.33
+     38.05
     ],
     [
-     "Arbitrage (hedged equity)",
-     24.85
+     "Equity",
+     22.66
     ],
     [
-     "Equity (unhedged)",
-     19.29
+     "REITs",
+     18.7
     ],
     [
-     "REITs and InvITs",
-     15.56
+     "InvITs",
+     15.57
     ],
     [
-     "Futures (net)",
-     1.96
+     "Gold derivatives (exposure)",
+     4.99
+    ],
+    [
+     "Arbitrage",
+     3.09
+    ],
+    [
+     "Commodity arbitrage (exposure)",
+     2.03
+    ],
+    [
+     "Margin locked",
+     1.93
     ]
    ],
    "sector_note": "Share of the fund held in stocks (44.5%), before futures and options hedges",
@@ -2839,20 +2901,20 @@
    "unhedged_long": 7.07,
    "unhedged_short": 2.03,
    "unhedged_count": 3,
-   "unhedged_note": "Futures the fund is not using to hedge a holding (long futures, or shorts on stocks it does not hold), as % of net assets. Short gold and silver futures are matched against the physical gold and silver the fund holds.",
+   "unhedged_note": "Futures the fund is not using to hedge a holding, as % of net assets. The long and short silver futures are for different months and largely offset each other.",
    "name": "DynaSIF Active Asset Allocator Long-Short Fund",
    "as_of": "2026-11-30",
    "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (Regular plan)",
     "inception_date": "2026-03-25",
     "benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
     "benchmark_short": "25% Sensex / 60% short-term bond / 15% commodities",
     "strategy_type": "Active asset allocator long-short (interval)",
     "plans": "Regular and Direct; Growth and IDCW",
-    "nav_regular": 10.2943,
+    "nav_regular": 10.3864,
     "exit_load": "Redeemed within 3 months from date of allotment - 0.5% | Thereafter - Nil",
     "exit_load_short": "0.50% if sold within 3 months, nil after",
     "min_application": "Rs 10,00,000 and in multiples of Re 1 thereafter (aggregate across DynaSIF strategies not less than Rs 10,00,000)",
@@ -2888,31 +2950,32 @@
     "ter_regular_pct": 1.92
    },
    "performance": {
-    "as_on": "2026-10-31",
+    "as_on": "2026-11-30",
     "benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
+    "note": "Regular plan, growth, as printed by the AMC",
     "periods": [
      {
       "period": "6M",
-      "fund_pct": 1.81,
-      "benchmark_pct": -0.63
+      "fund_pct": 2.23,
+      "benchmark_pct": 1.02
      },
      {
       "period": "Since inception",
-      "fund_pct": 2.94,
-      "benchmark_pct": 1.24
+      "fund_pct": 3.86,
+      "benchmark_pct": 2.84
      }
     ]
    },
    "debt_quants": {
-    "as_on": "2026-10-31",
-    "ytm_pct": 7.99,
-    "modified_duration_yr": 1.3,
-    "avg_maturity_yr": 1.72,
-    "macaulay_duration_yr": 1.38
+    "as_on": "2026-11-30",
+    "ytm_pct": 8.56,
+    "modified_duration_yr": 1.53,
+    "avg_maturity_yr": 2.03,
+    "macaulay_duration_yr": 1.61
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026 (objective and strategy description)",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (objective and allocation)",
     "tagline": "Capital appreciation and income from dynamic allocation across equity, debt, InvITs and commodities, layered with long-short derivative strategies.",
     "buckets": [
      {
@@ -2921,8 +2984,8 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Debt instruments for income generation.",
-      "note": "Portfolio yield to maturity 7.99%, average maturity 1.72 years, modified duration 1.30 years in October."
+      "text": "Debt and money market instruments and cash for income.",
+      "note": "Portfolio yield 8.56%, average maturity 2.03 years, modified duration 1.53 years."
      },
      {
       "name": "InvITs and REITs",
@@ -2931,33 +2994,79 @@
        "REITs",
        "InvITs"
       ],
-      "text": "Investment in InvITs (and REIT units) as one of the asset classes the fund allocates across.",
-      "note": "Capital Infra Trust was the largest October addition (+1.01 points); Knowledge Realty Trust was reduced (-0.55)."
+      "text": "Real estate and infrastructure trust units.",
+      "note": "REITs 18.70% and InvITs 15.57% at 30 November."
      },
      {
-      "name": "Equity and derivative strategies",
+      "name": "Equity",
       "group": "Asset classes",
       "match": [
-       "Arbitrage",
-       "Equity"
+       "Equity",
+       "Arbitrage"
       ],
-      "text": "Equity, and equity and debt derivatives, including limited short exposure on permitted instruments.",
-      "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
+      "text": "Equity held outright, and shares hedged with futures.",
+      "note": "Unhedged equity 22.66%, hedged equity 3.09%."
      },
      {
       "name": "Commodity positions",
       "group": "Commodities",
       "match": [
-       "Commodity arbitrage (exposure)",
-       "Commodities",
-       "Commodity derivatives (exposure)"
+       "Gold derivatives (exposure)",
+       "Commodity arbitrage (exposure)"
       ],
-      "text": "Silver held plus gold, silver and natural gas futures. Futures need only margin, so they add exposure on top of the 100% of money; the short silver future offsets the silver held.",
-      "note": "Stored data, 31 Oct 2026."
+      "text": "Gold and silver futures. They need only margin, so they add exposure on top of the 100% of money.",
+      "note": "Gold futures long 4.99%; silver futures long and short in different months."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Derivatives",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Money kept aside as margin for the futures positions.",
+      "note": "1.93% of the fund."
      }
     ]
    },
-   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
+   "split_source": "Dyna SIF factsheet asset-class table and portfolio workbook, 30 Nov 2026 (AMC’s own classification: unhedged equity, hedged equity, REIT, InvIT, debt and net current assets). Margin is taken out of Fixed income. Derivative exposure lines are on top of the 100%.",
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      25.75,
+      "eq"
+     ],
+     [
+      "Hedged by arbitrage futures",
+      -3.09,
+      "hd"
+     ]
+    ],
+    "net": 22.66,
+    "note": "The hedged shares are matched by short futures on the same stocks, so open equity is about 22.66% of the fund. REITs and InvITs are not counted."
+   },
+   "credit_quality": {
+    "as_on": "2026-11-30",
+    "basis": "Rated debt, commercial paper, government bonds and T-bills (about 29% of the fund), rebased to 100",
+    "items": [
+     [
+      "AA-",
+      41.29
+     ],
+     [
+      "AA+",
+      28.93
+     ],
+     [
+      "Sovereign",
+      16.54
+     ],
+     [
+      "A1+",
+      13.24
+     ]
+    ]
+   }
   },
   "SIF-96": {
    "allocation": [
@@ -3289,7 +3398,7 @@
    "derivative_gross_exposure_cr": 46.84,
    "derivative_basis": "futures",
    "risk_band": 5,
-   "benchmark_risk_band": null,
+   "benchmark_risk_band": 5,
    "sectors": [
     [
      "Banks",
@@ -3406,11 +3515,12 @@
       "experience_years": 7,
       "since": "2026-05-20"
      }
-    ]
+    ],
+    "benchmark_risk_band": 5
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Tata Titanium SIF factsheet, 30 Nov 2026",
     "tagline": "Medium to long term capital appreciation from listed equity, including limited short exposure in equity through derivatives.",
     "buckets": [
      {
@@ -3420,7 +3530,7 @@
        "Equity"
       ],
       "text": "Listed equity and equity-related instruments.",
-      "note": "Cash equity including REITs was 84.3% of net assets at October month-end; net equity exposure 88.1%."
+      "note": "Cash equity including REITs 83.5% of net assets; net equity exposure 89.8% at 30 November."
      },
      {
       "name": "Debt and money market",
@@ -3429,7 +3539,7 @@
        "Fixed income"
       ],
       "text": "Debt and money market instruments, including cash.",
-      "note": "Money market instruments 11.7% at October month-end."
+      "note": "Money market 6.4% and repo 9.0% at 30 November."
      },
      {
       "name": "Derivative positions",
@@ -3449,6 +3559,23 @@
       ],
       "text": "Stocks held with call options sold against them to earn premium.",
       "note": ""
+     }
+    ]
+   },
+   "performance": {
+    "as_on": "2026-11-30",
+    "benchmark": "Nifty 500 (TRI)",
+    "note": "Regular plan, simple annualised returns as printed by the AMC",
+    "periods": [
+     {
+      "period": "6M",
+      "fund_pct": 9.46,
+      "benchmark_pct": 8.3
+     },
+     {
+      "period": "Since inception",
+      "fund_pct": 19.25,
+      "benchmark_pct": 18.24
      }
     ]
    }
@@ -3530,7 +3657,7 @@
     ]
    ],
    "equity_gross_pct": 96.35,
-   "equity_net_pct": 94.51,
+   "equity_net_pct": 94.49,
    "holdings_count": 54,
    "turnover_ratio": 0.31,
    "derivative_gross_exposure_cr": 8.47,
@@ -3566,15 +3693,19 @@
    "split": [
     [
      "Equity",
-     96.35
+     96.33
     ],
     [
      "Fixed income",
-     5.49
+     3.18
     ],
     [
-     "Futures (net)",
-     -1.84
+     "Short derivatives (exposure)",
+     1.84
+    ],
+    [
+     "Margin locked",
+     0.49
     ]
    ],
    "unhedged": [
@@ -3593,14 +3724,14 @@
    "source": "360 ONE Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.360.one/dyna-sif/download",
    "scheme_details": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (Regular plan)",
     "inception_date": "2026-06-19",
     "benchmark": "BSE 500 TRI",
     "benchmark_short": "BSE 500",
     "strategy_type": "Equity ex-top 100 long-short (open-ended)",
     "plans": "Regular and Direct; Growth and IDCW",
-    "nav_regular": 10.5818,
+    "nav_regular": 11.2597,
     "exit_load": "Redeemed within 3 months from date of allotment - 0.5% | Thereafter - Nil",
     "exit_load_short": "0.50% if sold within 3 months, nil after",
     "min_application": "Rs 10,00,000 and in multiples of Re 1 thereafter (aggregate across DynaSIF strategies not less than Rs 10,00,000)",
@@ -3630,8 +3761,8 @@
     "ter_regular_pct": 2.47
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Dyna SIF monthly factsheet, 31 Oct 2026 (objective and strategy description)",
+    "as_on": "2026-11-30",
+    "source": "Dyna SIF factsheet, 30 Nov 2026 (objective)",
     "tagline": "Long-term capital appreciation from mid and small cap equities (stocks other than large caps), with the option of hedging and limited shorting through derivatives.",
     "buckets": [
      {
@@ -3640,24 +3771,27 @@
       "match": [
        "Equity"
       ],
-      "text": "Equity and equity-related instruments, primarily in mid and small cap stocks, using structural, cyclical and tactical opportunities.",
-      "note": "Largest October addition: Kotak Mahindra Bank (+2.60 points). Largest reductions: Ujjivan Small Finance Bank (-1.07) and Behari Lal Engineering (-0.82)."
-     },
-     {
-      "name": "Hedging and shorting",
-      "group": "Investment strategy",
-      "match": [],
-      "text": "Limited short exposure in equity through derivatives, on stocks other than large caps.",
-      "note": "Split percentages are as on 30 Sep 2026; the October split follows when the full portfolio is published."
+      "text": "Equity and equity-related instruments, primarily in mid and small cap stocks.",
+      "note": "Largest holdings at 30 November: Kotak Mahindra Bank 4.10%, CDSL 3.25%, Voltamp Transformers 3.10%."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
+       "Long derivatives (exposure)",
        "Short derivatives (exposure)"
       ],
-      "text": "Futures sold without paying the full value in cash. They add short exposure on top of the 100% of money.",
-      "note": "31 Oct 2026: short futures 1.89%."
+      "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
+      "note": "As on 30 Nov 2026: short 1.84% of the fund."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Derivatives",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Money kept aside as margin for the futures positions.",
+      "note": "0.49% of the fund."
      },
      {
       "name": "Debt and money market",
@@ -3665,12 +3799,28 @@
       "match": [
        "Fixed income"
       ],
-      "text": "Treasury bills, repo and cash held alongside the equity.",
+      "text": "Cash and short-term holdings alongside the equity.",
       "note": ""
      }
     ]
    },
-   "split_source": "Loaded from the DynaSIF 30 Nov 2026 monthly portfolio workbook as parsed. The AMC states no strategy split in the workbook; its November factsheet is not out yet, so the split is not refined to the AMC strategy buckets."
+   "split_source": "DynaSIF portfolio workbook and factsheet, 30 Nov 2026. Fixed income is net current assets (3.67%) less margin. The short future is exposure on top of the 100%.",
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      96.33,
+      "eq"
+     ],
+     [
+      "Short futures on stocks not held",
+      -1.84,
+      "sh"
+     ]
+    ],
+    "net": 94.49,
+    "note": "The short future is on a stock the fund does not hold, so it is a directional position rather than a hedge of a holding."
+   }
   },
   "SIF-3": {
    "allocation": [
@@ -6016,7 +6166,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 91.11,
-   "equity_net_pct": 99.26,
+   "equity_net_pct": 99.27,
    "holdings_count": 95,
    "turnover_ratio": null,
    "derivative_gross_exposure_cr": 19.49,
@@ -6055,12 +6205,16 @@
      91.11
     ],
     [
-     "Fixed income",
-     8.89
-    ],
-    [
      "Long derivatives (exposure)",
      8.16
+    ],
+    [
+     "Fixed income",
+     7.44
+    ],
+    [
+     "Margin locked",
+     1.45
     ]
    ],
    "sector_note": "Share of the fund held in stocks (86.17%), before futures and options hedges",
@@ -6095,8 +6249,8 @@
    "source": "ITI Mutual Fund monthly portfolio disclosure",
    "source_url": "https://sif.itiamc.com/Disclosure?category=PORTFOLIO%20DISCLOSURES",
    "strategy_overview": {
-    "as_on": "2026-09-30",
-    "source": "Diviniti SIF factsheet, September 2026",
+    "as_on": "2026-11-30",
+    "source": "Diviniti SIF factsheet, November 2026",
     "tagline": "Long-term capital appreciation from a diversified equity portfolio across market capitalisations, with limited short exposure through derivatives.",
     "buckets": [
      {
@@ -6106,30 +6260,118 @@
        "Equity"
       ],
       "text": "A diversified portfolio of equity and equity-related securities across market capitalisation.",
-      "note": "Net equity allocation 71.09% in September; no. of scrips 58."
+      "note": "Large caps 73.86%, mid caps 14.01%, small caps 11.39%."
      },
      {
       "name": "Debt and cash",
       "group": "Investment strategy",
       "match": [
-       "Fixed income",
-       "Margin locked"
+       "Fixed income"
       ],
-      "text": "Debt and cash equivalents.",
-      "note": "Government securities 4.01%, TREPS and cash 24.90% in September."
+      "text": "Treasury bills and cash equivalents.",
+      "note": "Sovereign holdings 4.17% at 30 November."
      },
      {
       "name": "Derivative positions",
       "group": "Derivatives",
       "match": [
-       "Long derivatives (exposure)"
+       "Long derivatives (exposure)",
+       "Short derivatives (exposure)"
       ],
       "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
-      "note": "Latest portfolio: long 2.50%, short 0.00% of the fund."
+      "note": "As on 30 Nov 2026: long 8.16%, short 0.00% of the fund."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Derivatives",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Money kept aside as margin for the futures positions.",
+      "note": "1.45% of the fund."
      }
     ]
    },
-   "split_source": "ITI portfolio workbook, 30 Nov 2026. Derivative lines are exposure on top of the 100%."
+   "split_source": "ITI portfolio workbook, 30 Nov 2026. Margin on futures is taken out of Fixed income. Derivative lines are exposure on top of the 100%.",
+   "scheme_details": {
+    "as_on": "2026-11-30",
+    "source": "Diviniti SIF factsheet, November 2026",
+    "inception_date": "2025-12-01",
+    "benchmark": "Nifty 50 (TRI) Index",
+    "benchmark_short": "Nifty 50 TRI",
+    "strategy_type": "Equity long-short (open-ended)",
+    "plans": "Regular and Direct; Growth and IDCW",
+    "nav_regular": 938.9057,
+    "ber_regular_pct": 2.1,
+    "exit_load": "10% of the units allotted may be redeemed without exit load within 6 months. Beyond that, 0.50% if redeemed or switched out on or before 6 months from allotment; nil after 6 months.",
+    "exit_load_short": "0.50% within 6 months (10% of units free), nil after",
+    "min_application": "Rs 10 Lakh",
+    "min_application_short": "₹10,00,000",
+    "min_sip_stp_swp": "SIP: Rs 5,000 and in multiples of Re 1 thereafter",
+    "min_sip_short": "₹5,000",
+    "benchmark_risk_band": 5,
+    "fund_managers": [
+     {
+      "name": "Ritika Chhabra",
+      "role": "Fund manager",
+      "experience_years": 12,
+      "since": "2026-10-01"
+     }
+    ]
+   },
+   "performance": {
+    "as_on": "2026-11-30",
+    "benchmark": "Nifty 50 TRI",
+    "note": "Regular plan. Simple annualised returns, as printed by the AMC",
+    "periods": [
+     {
+      "period": "6M",
+      "fund_pct": 6.07,
+      "benchmark_pct": 23.39
+     },
+     {
+      "period": "Since inception",
+      "fund_pct": -6.16,
+      "benchmark_pct": 1.68
+     }
+    ]
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      91.11,
+      "eq"
+     ],
+     [
+      "Long futures",
+      8.16,
+      "eq"
+     ]
+    ],
+    "net": 99.27,
+    "note": "The AMC’s own net equity figure is 99.27%: shares held plus long futures."
+   },
+   "credit_quality": {
+    "as_on": "2026-11-30",
+    "basis": "Treasury bills (about 4% of the fund), rebased to 100",
+    "items": [
+     [
+      "Sovereign",
+      100
+     ]
+    ]
+   },
+   "commentary": {
+    "as_on": "2026-11-30",
+    "source": "Diviniti SIF factsheet, November 2026 (outlook and strategy)",
+    "points": [
+     "Large caps still offer a relatively attractive risk-reward, given reasonable valuations.",
+     "Financials, pharmaceuticals and IT services remain the preferred sectors.",
+     "After the sharp November rally some consolidation cannot be ruled out; the AMC favours a selective, valuation-aware approach.",
+     "Key risks named: higher crude oil, a stronger US dollar and a longer RBI rate-hike cycle."
+    ]
+   }
   },
   "SIF-13": {
    "allocation": [
@@ -10599,7 +10841,7 @@
     ]
    ],
    "equity_gross_pct": 77.9,
-   "equity_net_pct": 76.18,
+   "equity_net_pct": 76.17,
    "holdings_count": 69,
    "turnover_ratio": 0.08,
    "derivative_gross_exposure_cr": 10.09,
@@ -10634,11 +10876,27 @@
    "split": [
     [
      "Equity",
-     77.9
+     77.18
     ],
     [
      "Fixed income",
-     22.1
+     21.15
+    ],
+    [
+     "Short derivatives (exposure)",
+     2.43
+    ],
+    [
+     "Long derivatives (exposure)",
+     1.42
+    ],
+    [
+     "Margin locked",
+     0.95
+    ],
+    [
+     "Arbitrage",
+     0.72
     ]
    ],
    "unhedged": [
@@ -10700,7 +10958,7 @@
    "as_of": "2026-11-30",
    "source": "Mahindra Manulife Mutual Fund monthly portfolio disclosure",
    "source_url": "https://www.mahindramanulife.com/msif/downloads",
-   "split_source": "Mahindra Manulife monthly portfolio as on 30 Nov 2026. Fixed income is the balance of the fund: cash and units of Mahindra Manulife Liquid Fund (8.30%, held as margin for derivatives), net of futures exposure and other liabilities.",
+   "split_source": "Mahindra Manulife portfolio workbook and factsheet, 30 Nov 2026. Fixed income is cash and liquid fund units (8.30%) less futures margin. Derivative lines are exposure on top of the 100%.",
    "unhedged_note": "Futures the fund is not using to hedge a holding, as % of net assets (net -1.01%, matching the AMC's own non-hedging total of -1.01%). Short futures on stocks the fund does not hold are counted even where the AMC may call them hedges. Hedging futures against held stocks (One 97 Communications, -0.72%) are not counted. A Nifty option (0.03%) is a bought position and not counted.",
    "unhedged_source": "Mahindra Manulife monthly portfolio as on 30 Nov 2026",
    "scheme_details": {
@@ -10734,7 +10992,86 @@
      }
     ]
    },
-   "benchmark_risk_band": 3
+   "benchmark_risk_band": 3,
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      77.9,
+      "eq"
+     ],
+     [
+      "Long futures",
+      1.42,
+      "eq"
+     ],
+     [
+      "Short futures on stocks not held",
+      -2.43,
+      "sh"
+     ],
+     [
+      "Hedged by arbitrage futures",
+      -0.72,
+      "hd"
+     ]
+    ],
+    "net": 76.17,
+    "note": "One 97 is held and hedged with a future. The other shorts are on stocks not held. A small Nifty put held as a hedge is not counted."
+   },
+   "strategy_overview": {
+    "as_on": "2026-11-30",
+    "source": "MSIF Fund Facts, November 2026",
+    "tagline": "Long-term capital appreciation from listed equity, with selective tactical short positions through derivatives.",
+    "buckets": [
+     {
+      "name": "Listed equity",
+      "group": "Investment strategy",
+      "match": [
+       "Equity"
+      ],
+      "text": "Predominantly listed equity and equity-related instruments.",
+      "note": "Largest holdings at 30 November: HDFC Bank 5.71%, Reliance Industries 4.92%, ICICI Bank 4.85%."
+     },
+     {
+      "name": "Hedged shares",
+      "group": "Investment strategy",
+      "match": [
+       "Arbitrage"
+      ],
+      "text": "A share held with a short future on the same stock.",
+      "note": "One 97 Communications, 0.72%."
+     },
+     {
+      "name": "Derivative positions",
+      "group": "Derivatives",
+      "match": [
+       "Long derivatives (exposure)",
+       "Short derivatives (exposure)"
+      ],
+      "text": "Futures and options the fund holds beyond hedges. They need only margin or a premium, so they add market exposure on top of the 100% of money.",
+      "note": "As on 30 Nov 2026: long 1.42%, short 2.43% of the fund."
+     },
+     {
+      "name": "Margin on futures",
+      "group": "Derivatives",
+      "match": [
+       "Margin locked"
+      ],
+      "text": "Money kept aside as margin for the futures positions.",
+      "note": "0.95% of the fund."
+     },
+     {
+      "name": "Debt and money market",
+      "group": "Investment strategy",
+      "match": [
+       "Fixed income"
+      ],
+      "text": "Cash and liquid fund units; the AMC says the liquid fund units are margin for derivatives.",
+      "note": "Mahindra Manulife Liquid Fund 8.30%."
+     }
+    ]
+   }
   },
   "SIF-169": {
    "name": "Titanium Active Asset Allocator Long-Short Fund",
@@ -10856,7 +11193,8 @@
       "experience_years": 7,
       "since": "2026-10-16"
      }
-    ]
+    ],
+    "benchmark_risk_band": 2
    },
    "debt_quants": {
     "as_on": "2026-11-30",
@@ -10867,22 +11205,22 @@
     "note": "YTM includes the current assets component covering Repo and below 91 days T-Bills"
    },
    "credit_quality": {
-    "as_on": "2026-10-31",
-    "basis": "Rated debt holdings (about 14.5% of the fund; excludes cash, repo and money market), rebased to 100",
+    "as_on": "2026-11-30",
+    "basis": "Rated debt holdings (about 13% of the fund; excludes cash, repo and money market), rebased to 100",
     "items": [
      [
       "AAA",
-      9.66
+      18.8
      ],
      [
       "AA+ and below",
-      90.34
+      81.2
      ]
     ]
    },
    "strategy_overview": {
-    "as_on": "2026-10-31",
-    "source": "Tata Titanium SIF monthly factsheet, 31 Oct 2026",
+    "as_on": "2026-11-30",
+    "source": "Tata Titanium SIF factsheet, 30 Nov 2026",
     "tagline": "Medium to long term capital appreciation from equity and debt, including limited short exposure in equity and debt through derivatives.",
     "buckets": [
      {
@@ -10893,7 +11231,7 @@
        "Margin locked"
       ],
       "text": "Debt and money market instruments, repo and cash, as grouped in Tata’s portfolio summary.",
-      "note": "52.5% of net assets. Yield to maturity 7.20%, modified duration 0.43 years."
+      "note": "48.2% of net assets in Tata’s portfolio summary (margin and non-margin). Yield to maturity 7.46%, modified duration 0.63 years."
      },
      {
       "name": "Covered calls",
@@ -10902,7 +11240,7 @@
        "Covered calls"
       ],
       "text": "Call options written against shares the fund already holds, to earn premium.",
-      "note": "25% of net assets in Tata’s portfolio summary."
+      "note": "28% of net assets in Tata’s portfolio summary."
      },
      {
       "name": "Cash-future arbitrage",
@@ -10911,7 +11249,7 @@
        "Arbitrage"
       ],
       "text": "Shares bought in the cash market with the matching future sold.",
-      "note": "11.5% of net assets. A small commodities arbitrage position (-0.3%) is also listed."
+      "note": "9.6% of net assets."
      },
      {
       "name": "InvITs",
@@ -10920,7 +11258,7 @@
        "InvITs"
       ],
       "text": "Infrastructure investment trusts.",
-      "note": "About 10% of net assets."
+      "note": "8.5% of net assets."
      },
      {
       "name": "Commodity arbitrage",
@@ -10929,7 +11267,7 @@
        "Commodity arbitrage"
       ],
       "text": "Gold and silver held and hedged by opposite futures.",
-      "note": ""
+      "note": "14.4% of assets in Tata’s portfolio summary."
      }
     ]
    },
@@ -11052,7 +11390,7 @@
    "unhedged_zero_since": "2026-11-30",
    "unhedged_source": "Titanium portfolio workbook, November 2026",
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The workbook lists no non-hedging futures or options: the short stock futures (9.57%) sit against matching holdings, the options are covered calls and a protective Nifty put, and the short commodity futures sit against the physical commodities held.",
-   "risk_band_source": "Tata fund page (read 10 Dec 2026): the Risk Band picture for this fund is Level 1 and the benchmark Level 2. The Sept ISID and KIM show Level 2 for the fund (NFO labelling); to be confirmed in the factsheet."
+   "risk_band_source": "Titanium SIF factsheet as on 30 Nov 2026: fund Level 1, benchmark Level 2."
   },
   "SIF-190": {
    "name": "Select Equity Ex-Top 100 Long-Short Fund",
