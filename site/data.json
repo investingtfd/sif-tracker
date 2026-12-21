@@ -1,5 +1,5 @@
 {
-  "generated_at_data_date": "2026-12-18",
+  "generated_at_data_date": "2026-12-21",
   "categories": [
     "Interval Fund Schemes ( Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund )",
     "Interval Fund Schemes ( Hybrid Investment Strategies - Hybrid Long-Short Fund )",
@@ -6863,15 +6863,19 @@
         {
           "date": "2026-12-18",
           "nav": 936.0256
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 927.3792
         }
       ],
-      "latest_date": "2026-12-18",
-      "latest_nav": 936.0256,
-      "change_since_first_pct": -6.47,
-      "change_1d_pct": 0.27,
-      "return_1m_pct": 2.75,
-      "return_3m_pct": 3.77,
-      "return_annualised_pct": -6.23
+      "latest_date": "2026-12-21",
+      "latest_nav": 927.3792,
+      "change_since_first_pct": -7.34,
+      "change_1d_pct": -0.92,
+      "return_1m_pct": 0.12,
+      "return_3m_pct": 2.77,
+      "return_annualised_pct": -7.01
     },
     {
       "scheme_code": "SIF-29",
