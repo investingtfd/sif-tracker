@@ -27,7 +27,9 @@
     "Abakkus": "logo-abakkus.png",
     "Axis": "logo-axis-accelerate.png",
     "Nuvama": "logo-nuvama.svg",
-    "UTI": "logo-uti.webp"
+    "UTI": "logo-uti.webp",
+    "Nippon India": "logo-nippon-india.png",
+    "Motilal Oswal": "logo-motilal-oswal.png"
   },
   "aliases": {
     "quant": "Quant",
@@ -83,7 +85,9 @@
     "nuvama": "Nuvama",
     "numa": "Nuvama",
     "uti": "UTI",
-    "classif": "UTI"
+    "classif": "UTI",
+    "nippon": "Nippon India",
+    "motilal": "Motilal Oswal"
   },
   "wide": {
     "Edelweiss": "logo-altiva-sif.svg",
