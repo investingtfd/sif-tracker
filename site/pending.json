@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20",
+ "checked_at": "2026-12-21",
  "items": [
   {
    "name": "MSIF Hybrid Long-Short Fund",
@@ -12,34 +12,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "name": "Numa SIF Equity Long-Short Fund",
-   "amc": "Nuvama Mutual Fund",
-   "strategy": "Equity Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "Numa SIF ISID",
-    "SIFscan"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "name": "Altiva Active Asset Allocator Long-Short Fund",
-   "amc": "Edelweiss Mutual Fund",
-   "strategy": "Active Asset Allocator Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "Altiva SIF ISID"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-21"
   },
   {
    "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
@@ -48,11 +21,41 @@
    "open": "2026-12-04",
    "close": "2026-12-18",
    "sources": [
+    "H-SIF ISID",
     "SEBI filings (Mutual Funds draft)",
-    "H-SIF ISID"
+    "SIFPrime"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-21"
+  },
+  {
+   "name": "Numa SIF Equity Long-Short Fund",
+   "amc": "Nuvama Mutual Fund",
+   "strategy": "Equity Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "Numa SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime",
+    "SIFscan"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "name": "Altiva Active Asset Allocator Long-Short Fund",
+   "amc": "Edelweiss Mutual Fund",
+   "strategy": "Active Asset Allocator Long-Short",
+   "open": "2026-12-04",
+   "close": "2026-12-18",
+   "sources": [
+    "Altiva SIF ISID",
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-12-21"
   }
  ]
 }
