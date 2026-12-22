@@ -1,5 +1,64 @@
 # SIF Tracker daily run log
 
+## 2026-12-22 08:30 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 (Hybrid, 15 Oct 2026) and SIF-62 (Equity, 31 Oct 2026): Arudha's downloads page still shows 30 Sep 2026 as its newest monthly file and a September factsheet, nothing for October or November. Nothing newer to load; retried automatically next run.
+- Step 3h backfill (key details for funds with no scheme_details: SIF-136, 150, 114, 177, 40, 62) was not done in this run; it will be picked up in a later run.
+
+### Data completeness
+Up to date: 36 of 42 SIF funds (86%) have data as on 30 Nov 2026
+of which 36 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid Long-Short | Arudha | 15 Oct 2026 | AMC has not published yet (newest monthly Excel and factsheet are 30 Sep 2026) |
+| SIF-62 Arudha Equity Long-Short | Arudha | 31 Oct 2026 | AMC has not published yet (newest monthly Excel and factsheet are 30 Sep 2026) |
+| SIF-183 Eminence Hybrid Long-Short | AlphaGrep (Eminence SIF) | not in tracker yet | new AMC, no monthly portfolio listed yet (site alphagrepmf.ai lists only the AMC's non-SIF funds) |
+| SIF-192 H-SIF Hybrid Long-Short | H-SIF | not in tracker yet | new fund, first portfolio not out yet (first NAV 1 Dec 2026) |
+| SIF-197 Infinity Equity Long-Short | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet (first NAV 10 Dec 2026) |
+| SIF-200 MSIF Hybrid Long-Short | MSIF | not in tracker yet | new fund, first portfolio not out yet (first NAV 21 Dec 2026) |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | No Nov data | Arudha SIF-40, SIF-62 | Arudha has not posted an October or November monthly file or factsheet | Will retry automatically next run |
+| 2 | New AMC not tracked | Eminence SIF-183 (AlphaGrep MF, alphagrepmf.ai) | Portfolio page (Disclosures > Portfolio > Monthly) lists no Eminence fund yet | Will retry automatically next run; page path noted: alphagrepmf.ai/disclosures, tab Portfolio, button Monthly |
+| 3 | New funds, no data | H-SIF SIF-192, Infinity Equity SIF-197, MSIF Hybrid SIF-200 | Launched in Dec 2026; first month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 4 | Backfill not done | SIF-136, 150, 114, 177, 40, 62 | Step 3h key details not written this run | Will retry automatically in a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel found | Newest factsheet found | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 11, 122, 161 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| RedHex / HSBC | 128 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| WSIF / Wealth Co | 105, 111 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Titanium / Tata | 29, 102, 169 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Platinum / Mirae | 136 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Sapphire / Franklin | 96 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| DynaSIF / 360 ONE | 55, 87, 143 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Summit / Invesco | 150 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| qsif / quant | 3, 7, 25, 93, 117 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Prism / Jio BlackRock | 138 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Diviniti / ITI | 21 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Magnum / SBI | 13, 157 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| iSIF / ICICI Pru | 34, 35, 124, 126 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Apex / Aditya Birla | 80, 154, 156 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Infinity / Kotak | 146 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Arthaya / Union | 114 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Arudha | 40, 62 | 15 Oct / 31 Oct 2026 | 🟥 0% | yes | 30 Sep 2026 | Sep 2026 | nothing new | none |
+| AlphaGrep (Eminence) | 183 | not in tracker | 🟥 0% | yes | none listed | none listed | nothing new | none |
+| H-SIF, Infinity Equity, MSIF new funds | 192, 197, 200 | not in tracker | 🟥 0% | not re-opened (first portfolio due 31 Dec) | - | - | skipped: too new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not run today (all other AMCs already at the target month).
+Key-details check (Step 3h): none written; backfill deferred.
+Sweep (3c/3f/3g): no Mutual fund units lines, no combined REITs and InvITs line, SIF-11/80/146 carry no old labels, no risk band is null. Splits above 100 on several funds are derivative-exposure lines, as before.
+
 ## 2026-12-21 16:05 Lisbon time
 Checklist: 18 of 41 funds complete (6 of 6 parts). Strict count: it includes commentary the AMC does not publish and a missing exposure card on long-only funds.
 
@@ -2285,62 +2344,4 @@ Factsheet display check (Step 3i): not done this pass.
 | Fund | Source | as_of | Size | Risk band | Unhedged | Other fields changed |
 |---|---|---|---|---|---|---|
 | SIF-128 RedHex Hybrid | Factsheet Oct 2026 | 2026-10-31 (unchanged) | 1,780.56 (unchanged) | 2 (unchanged) | unchanged | key details written/updated: scheme_details, debt_quants, strategy_overview, exposure |
-
-## 2026-11-12 11:58 Lisbon time (full sweep, partial: 360 ONE, quant and Arthaya blocked)
-Result: nothing changed. facts.json not committed (no newer data found).
-
-**Updates found and made**
-
-None
-
-**Updates available but not made, or only partly made**
-
-- 360 ONE (SIF-55, 87, 143): site returns Cloudflare "Attention Required" (403); not read.
-- quant (SIF-3, 7, 25, 93, 117): browser pane refused qsif.com; November workbook (if out) not checked.
-- Arthaya SIF-114: browser pane refused unionmf.com.
-- Kotak SIF-146: loader still fails on the October factsheet (REIT table); entry stays on the 31 Oct factsheet load. October workbook is not out yet (newest is IHLSsept.xlsx, 30 Sep).
-- Step 3e/3g/3h/3i sweeps and backfills not run this pass.
-
-### Data completeness
-Up to date: 24 of 39 SIF funds (62%) have data as on 31 Oct 2026
-of which 18 from the full Excel portfolio and 6 from the factsheet only (full portfolio still to come)
-
-| Fund | AMC | Data as on | Why |
-|---|---|---|---|
-| SIF-105, SIF-111 | WSIF | 30 Sep 2026 | AMC has not published yet (newest Excel 30 Sep, published every two months) |
-| SIF-29, SIF-102 | Titanium (Tata) | 30 Sep 2026 | AMC has not published yet (Excel and factsheet 30 Sep) |
-| SIF-55, SIF-87, SIF-143 | DynaSIF (360 ONE) | 30 Sep 2026 | page blocked by Cloudflare |
-| SIF-96 | Sapphire (Franklin) | 30 Sep 2026 | AMC has not published yet (Excel and factsheet 30 Sep) |
-| SIF-40 | Arudha | 30 Sep 2026 | AMC has not published yet (Excel 30 Sep, factsheet Sep) |
-| SIF-114 | Arthaya (Union) | 30 Sep 2026 | site would not open in the browser pane |
-| SIF-169, SIF-174, SIF-183, SIF-190 | Titanium (Tata) and others in NAV feed | not in tracker yet | new funds, first portfolio not out / AMC site not identified |
-
-### Fails and fixes
-
-| # | What failed | AMC / fund | Why | Resolution (proposed) |
-|---|---|---|---|---|
-| 1 | Page blocked | DynaSIF 360 ONE | Cloudflare "Attention Required" (403) | Will retry automatically next run |
-| 2 | Site would not open | quant SIF-3/7/25/93/117 | browser pane refused qsif.com | Will retry automatically next run |
-| 3 | Site would not open | Arthaya SIF-114 (Union MF) | browser pane refused unionmf.com | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane; if it loads there, the next run reads it |
-| 4 | Loader error | Kotak SIF-146 | factsheet REIT rows add to 12.66, heading says 5.26 | Will retry automatically next run (loader needs a fix for the October summary table) |
-| 5 | Four NAV-feed funds have no entry | SIF-169, 174, 183, 190 | first portfolios not out or AMC not identified | Will retry automatically next run |
-
-### AMC by AMC
-
-| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
-|---|---|---|---|---|---|---|---|---|
-| WSIF | 105, 111 | 30 Sep | 🟥 0% | yes | 30 Sep | none | nothing new | none |
-| Titanium (Tata) | 29, 102 | 30 Sep | 🟥 0% | yes (API) | 30 Sep | 30 Sep | nothing new | none |
-| DynaSIF (360 ONE) | 55, 87, 143 | 30 Sep | 🟥 0% | blocked | unknown | unknown | skipped: Cloudflare | none |
-| Sapphire (Franklin) | 96 | 30 Sep | 🟥 0% | yes | 30 Sep | 30 Sep | nothing new | none |
-| Arudha | 40, 62 | 30 Sep / 31 Oct | 🟧 50% | yes | 30 Sep | Sep | nothing new | none |
-| Infinity (Kotak) | 146 | 31 Oct | 🟧 50% | yes | 30 Sep | Oct (loaded) | skipped: loader error, Oct Excel not out | none |
-| Arthaya (Union) | 114 | 30 Sep | 🟥 0% | blocked | unknown | unknown | skipped: site refused | none |
-| quant | 3, 7, 25, 93, 117 | 31 Oct (factsheet) | 🟧 50% | blocked | unknown | Oct (loaded) | skipped: site refused | none |
-| Others (Altiva, HSBC, Summit, ITI, Mirae, Prism, SBI, iSIF, Apex) | rest | 31 Oct | 🟩 100% | not re-opened, already at target month | | | nothing new | none |
-
-Industry AUM (AMFI): as on 2026-10-31
-Strategy-split check (Step 3g): not done this pass.
-Key-details check (Step 3h): not done this pass.
-Factsheet display check (Step 3i): not done this pass.
 
