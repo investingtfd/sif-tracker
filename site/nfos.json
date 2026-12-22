@@ -1,23 +1,6 @@
 {
- "checked_at": "2026-12-21",
+ "checked_at": "2026-12-22",
  "items": [
-  {
-   "name": "iSIF Sector Rotation Long-Short Fund",
-   "amc": "ICICI Prudential Mutual Fund",
-   "strategy": "Sector Rotation Long-Short",
-   "open": "2026-12-07",
-   "close": "2026-12-21",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "SIFPrime",
-    "SIFscan",
-    "iSIF ISID"
-   ],
-   "note": "NFO dates 07/12/2026 to 21/12/2026 per SIFscan (confirmed by Ashish to use SIFscan dates, 25 Nov 2026); verify on AMC page. draft ISID filed with SEBI on 29 Oct 2026 by ICICI Prudential AMC (iSIF). Risk band 5 (Very High); benchmark Nifty 500 TRI; Rs 10 per unit.",
-   "url": "https://www.sebi.gov.in/filings/mutual-funds/oct-2026/isif-sector-rotation-long-short-fund_105476.html",
-   "amfi": false,
-   "first_seen": "2026-11-04"
-  },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
    "amc": "Kotak Mahindra Mutual Fund",
