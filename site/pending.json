@@ -44,16 +44,15 @@
   },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
-   "amc": "Kotak Mahindra Mutual Fund",
+   "amc": "Kotak Mutual Fund",
    "strategy": "Active Asset Allocator Long-Short",
    "open": "2026-12-14",
    "close": "2026-12-22",
    "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "SIFPrime"
+    "SEBI filings (Mutual Funds draft)"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-11-08"
+   "first_seen": "2026-12-23"
   }
  ]
 }
