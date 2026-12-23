@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22",
+ "checked_at": "2026-12-23",
  "items": [
   {
    "name": "Numa SIF Equity Long-Short Fund",
@@ -13,7 +13,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-22"
+   "first_seen": "2026-12-23"
   },
   {
    "name": "Altiva Active Asset Allocator Long-Short Fund",
@@ -26,20 +26,7 @@
     "Altiva SIF ISID"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
-   "amc": "HDFC Mutual Fund",
-   "strategy": "Equity Ex-Top 100 Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "H-SIF ISID"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-22"
+   "first_seen": "2026-12-23"
   },
   {
    "name": "iSIF Sector Rotation Long-Short Fund",
@@ -53,7 +40,20 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-22"
+   "first_seen": "2026-12-23"
+  },
+  {
+   "name": "Infinity Active Asset Allocator Long-Short Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "strategy": "Active Asset Allocator Long-Short",
+   "open": "2026-12-14",
+   "close": "2026-12-22",
+   "sources": [
+    "SEBI filings (Mutual Funds draft)",
+    "SIFPrime"
+   ],
+   "status": "NFO closed, awaiting first NAV",
+   "first_seen": "2026-11-08"
   }
  ]
 }
