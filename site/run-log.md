@@ -1,5 +1,67 @@
 # SIF Tracker daily run log
 
+## 2026-12-23 07:52 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 (15 Oct 2026) and SIF-62 (31 Oct 2026): the downloads page still lists 30 Sep 2026 as its newest monthly file and factsheet (only a fortnightly 15 Oct file is newer, which is not a monthly file). Nothing newer to load; retried automatically next run.
+- Step 3h backfill and the L32 per-fund checklist were not re-run for AMCs already on 30 Nov: this run used the shortcut and re-opened only Arudha and the new-fund sites.
+
+### Data completeness
+Up to date: 36 of 43 SIF funds (84%) have data as on 30 Nov 2026
+of which 36 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid Long-Short | Arudha | 15 Oct 2026 | AMC has not published yet (newest monthly Excel and factsheet are 30 Sep 2026) |
+| SIF-62 Arudha Equity Long-Short | Arudha | 31 Oct 2026 | AMC has not published yet (newest monthly Excel and factsheet are 30 Sep 2026) |
+| SIF-183 Eminence Hybrid Long-Short | AlphaGrep (Eminence SIF) | not in tracker yet | new fund, first portfolio not out yet (eminencesif.ai Portfolio tab: no portfolio for any month) |
+| SIF-192 H-SIF Hybrid Long-Short | H-SIF | not in tracker yet | new fund, first portfolio not out yet (first NAV 1 Dec 2026) |
+| SIF-197 Infinity Equity Long-Short | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet (first NAV 10 Dec 2026) |
+| SIF-200 MSIF Hybrid Long-Short | MSIF | not in tracker yet | new fund, first portfolio not out yet (first NAV 21 Dec 2026) |
+| SIF-211 H-SIF Equity Ex-Top 100 Long-Short | H-SIF | not in tracker yet | new fund, first portfolio not out yet (first NAV 22 Dec 2026) |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | No Oct/Nov monthly data | Arudha SIF-40, SIF-62 | No monthly file or factsheet after 30 Sep 2026 on arudhasif.com/downloads | Will retry automatically next run |
+| 2 | New fund, no data | Eminence SIF-183 | eminencesif.ai/disclosures.html, Portfolio tab, year 2026-2027: no portfolio for any month | Will retry automatically next run |
+| 3 | New funds, no data | H-SIF SIF-192 and SIF-211, Infinity Equity SIF-197, MSIF Hybrid SIF-200 | Launched in Dec 2026; first month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 4 | Key-details backfill and L32 checklist not re-run | SIF-136, 150, 114, 177, 40, 62 and other AMCs | Short run used the at-target shortcut | Will retry automatically in a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel found | Newest factsheet found | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| Altiva / Edelweiss | 11, 122, 161 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| RedHex / HSBC | 128 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| WSIF / Wealth Co | 105, 111 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Titanium / Tata | 29, 102, 169 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Platinum / Mirae | 136 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Sapphire / Franklin | 96 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| DynaSIF / 360 ONE | 55, 87, 143 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Summit / Invesco | 150 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| qsif / quant | 3, 7, 25, 93, 117 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Prism / Jio BlackRock | 138 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Diviniti / ITI | 21 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Magnum / SBI | 13, 157 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| iSIF / ICICI Pru | 34, 35, 124, 126 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Apex / Aditya Birla | 80, 154, 156 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Infinity / Kotak | 146 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Arthaya / Union | 114 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Mahindra Manulife MSIF | 174 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Sundaram Select SIF | 190 | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Arudha | 40, 62 | 15 Oct / 31 Oct 2026 | 🟥 0% | yes | 30 Sep 2026 (monthly) | Sep 2026 | nothing new | none |
+| AlphaGrep (Eminence) | 183 | not in tracker | 🟥 0% | yes | none listed | none listed | nothing new | none |
+| H-SIF, Infinity Equity, MSIF new funds | 192, 197, 200, 211 | not in tracker | 🟥 0% | not re-opened (first portfolio due 31 Dec) | - | - | skipped: too new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; backfill deferred.
+Risk-band check (L20): not run today.
+
 ## 2026-12-22 08:30 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 
