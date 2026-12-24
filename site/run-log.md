@@ -1,5 +1,43 @@
 # SIF Tracker daily run log
 
+## 2026-12-24 09:30 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 (15 Oct 2026) and SIF-62 (31 Oct 2026): arudhasif.com no longer serves /downloads/ (404 "page not found"); the home page now links only to Our Strategies, Investor Services, About, FAQs, and the strategy and investor-services pages also return 404. No monthly file or factsheet could be read, so nothing was loaded. Retried automatically next run.
+- Step 3h backfill and strategy-split checks not re-run (shortcut: AMCs already at 30 Nov not re-opened).
+
+### Data completeness
+Up to date: 36 of 43 SIF funds (84%) have data as on 30 Nov 2026
+of which 36 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid | Arudha | 15 Oct 2026 | page blocked / error: arudhasif.com downloads page returns 404 |
+| SIF-62 Arudha Equity | Arudha | 31 Oct 2026 | page blocked / error: arudhasif.com downloads page returns 404 |
+| SIF-183, 192, 197, 200, 211 | Eminence, H-SIF, Infinity Equity, MSIF | not in tracker yet | new fund, first portfolio not out yet (not re-opened today) |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Downloads page 404 | Arudha SIF-40, SIF-62 | arudhasif.com/downloads/, /investor-services and strategy pages all return 404; site looks restructured | Will retry automatically next run (Needs Ashish if still 404 for several days: find Arudha's new disclosures URL) |
+| 2 | New funds, no data | SIF-183, 192, 197, 200, 211 | first month-end portfolio not yet due | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
+|---|---|---|---|---|---|---|---|---|
+| All 18 other tracked AMCs | all | 30 Nov 2026 | 🟩 100% | not re-opened, already at target month | - | - | nothing new | none |
+| Arudha | 40, 62 | 15 Oct / 31 Oct 2026 | 🟥 0% | error (404) | none readable | none readable | skipped: site 404 | none |
+| New-fund AMCs | 183, 192, 197, 200, 211 | not in tracker | 🟥 0% | not re-opened | - | - | skipped: too new | none |
+
+Industry AUM (AMFI): not re-checked today
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; backfill deferred.
+
+
 ## 2026-12-23 07:52 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 
