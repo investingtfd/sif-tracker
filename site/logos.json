@@ -28,6 +28,7 @@
     "Axis": "logo-axis-accelerate.png",
     "Nuvama": "logo-nuvama.svg",
     "UTI": "logo-uti.webp",
+    "Classif": "https://investingtfd.com/wp-content/uploads/2026/12/classif-sif-mark.png",
     "Nippon India": "logo-nippon-india.png",
     "Motilal Oswal": "logo-motilal-oswal.png"
   },
@@ -85,7 +86,7 @@
     "nuvama": "Nuvama",
     "numa": "Nuvama",
     "uti": "UTI",
-    "classif": "UTI",
+    "classif": "Classif",
     "nippon": "Nippon India",
     "motilal": "Motilal Oswal"
   },
