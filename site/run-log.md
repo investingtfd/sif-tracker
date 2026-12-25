@@ -1,5 +1,49 @@
 # SIF Tracker daily run log
 
+## 2026-12-25 07:52 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+Checklist: 36 of 38 tracked funds on the target month (30 Nov 2026); SIF-40 and SIF-62 (Arudha) not. Deep sweep (L35/L38) NOT done today: only Arudha and Eminence were re-opened; other AMCs not re-opened (already at 30 Nov, shortcut).
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Arudha SIF-40 (15 Oct 2026) and SIF-62 (31 Oct 2026): arudhasif.com/downloads/ still returns 404; home page links only to Our Strategies, Investor Services, About Us, Contact Us, FAQs. Nothing readable, nothing loaded.
+- Step 3h / L32 gaps not filled today: scheme_details missing for SIF-136, 150, 114, 177, 190, 40, 62; commentary missing for SIF-136, 150, 29, 55, 87, 102, 143, 13, 157, 169, 174, 114, 177, 190, 40, 62; strategy_overview missing for SIF-114, 177, 190.
+
+### Data completeness
+Up to date: 36 of 43 SIF funds (84%) have data as on 30 Nov 2026
+of which 36 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-40 Arudha Hybrid | Arudha | 15 Oct 2026 | site restructured: downloads page 404 |
+| SIF-62 Arudha Equity | Arudha | 31 Oct 2026 | same |
+| SIF-183 Eminence Hybrid | AlphaGrep (Eminence SIF) | not in tracker yet | new fund, first portfolio not out yet (eminencesif.ai Portfolio tab: none for Nov or Dec 2026) |
+| SIF-192, SIF-211 H-SIF | H-SIF | not in tracker yet | new fund, first portfolio not out yet (not re-opened) |
+| SIF-197 Infinity Equity | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet (not re-opened) |
+| SIF-200 MSIF Hybrid | Mahindra Manulife | not in tracker yet | new fund, first portfolio not out yet (not re-opened) |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Downloads page 404 | Arudha SIF-40, SIF-62 | arudhasif.com/downloads/ gone since at least 23 Dec | Will retry automatically next run (Needs Ashish if still 404: find Arudha's new disclosures URL) |
+| 2 | New fund, no data | Eminence SIF-183 | No portfolio for Nov or Dec on eminencesif.ai | Will retry automatically next run |
+| 3 | New funds, no data | SIF-192, 197, 200, 211 | First month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 4 | Checklist gaps and deep sweep not run | multiple | Short run, shortcut used | Will retry automatically in a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Action | Movement today |
+|---|---|---|---|---|---|---|
+| Arudha | 40, 62 | 15 Oct / 31 Oct 2026 | 🟥 0% | error (404) | skipped: site 404 | none |
+| Eminence / AlphaGrep | 183 | not in tracker | 🟥 0% | yes | nothing published | none |
+| All other tracked AMCs | 36 funds | 30 Nov 2026 | 🟩 100% (Excel loaded) | not re-opened, already at target month | nothing new | none |
+
+Industry AUM (AMFI): not re-checked today
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; backfill deferred.
+Risk-band check (L20): not run today.
+
 ## 2026-12-24 09:30 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 
@@ -2349,99 +2393,4 @@ Result: 1 fund updated (Infinity SIF-146 split). facts.json committed.
 **Updates available but not made, or only partly made**
 
 None new.
-
-## 2026-11-13 11:05 Lisbon time (catch-up: Kotak October factsheet supplied by Ashish)
-Result: 1 fund updated (Infinity SIF-146). facts.json committed.
-
-**Updates found and made**
-
-- Infinity SIF-146: key details, debt quality (YTM 7.40%, modified duration 1.07 yrs), rating mix, strategy overview ("How it works") and exposure card written from the October factsheet (31 Oct 2026, size Rs 3,841.14 cr). Top shorts replaced with the October arbitrage futures; turnover 194.14%; equity gross 37.26%, open equity 3.99%.
-
-**Updates available but not made, or only partly made**
-
-- SIF-146 stays factsheet_only: holdings count, sectors, allocation and unhedged card are still from the 30 Sep workbook (October Excel not out). The factsheet states no average exposure figures ("no factsheet exposure figures").
-- top_debt (issuer list) is not in the factsheet; kept as it was.
-- No returns: fund started 6 July 2026, none published.
-- Split left unchanged: it already equals the AMC's classification after netting (arbitrage 10.05 + covered calls 23.22 - 5.20 short futures = 28.07; debt 45.25 + triparty and net current assets 17.46 = 62.71).
-
-## 2026-11-13 10:15 Lisbon time (catch-up: key details)
-Result: 1 fund updated (strategy overview). facts.json committed.
-
-**Updates found and made**
-
-- Altiva SIF-122: "How this fund works" written from the October fund note (objective, bottom-up mid/small-cap approach, short exposure limit 25%, market-cap and sector mix). The note publishes no named strategy buckets and no returns table, so two buckets only (equity, cash); returns still pending.
-
-**Updates available but not made, or only partly made**
-
-None new; see the 09:40 entry above.
-
-## 2026-11-13 09:40 Lisbon time (full sweep of AMCs below target, plus key-details pass)
-Result: 1 fund updated (key details only). facts.json committed.
-
-**Updates found and made**
-
-- RedHex SIF-128: key details, debt quality, strategy overview and exposure written from the October factsheet (data as on 31 Oct 2026, size Rs 1,780.56 cr).
-
-**Updates available but not made, or only partly made**
-
-- Platinum SIF-136: newest Mirae factsheet is still "October 2026" (30 Sep data); key details wait for the 31 Oct one.
-- Summit SIF-150: newest Invesco factsheet is September; key details wait for October.
-- Altiva SIF-122: already has key details from the October fund note; the note has no returns table or strategy buckets yet (fund launched 8 June 2026).
-- RedHex SIF-128: credit-quality mix and top-10 returns not written (factsheet gives rating mix only as links; no returns yet, fund under 6 months). Factsheet InvITs 9.6% differs from the workbook's 14.08%: split left as the workbook has it.
-- Arthaya SIF-114: browser pane refused unionmf.com.
-- Kotak SIF-146: not re-opened this pass.
-- About 20 other funds still have no key details; they follow at four per run, as each AMC's October factsheet appears.
-
-### Data completeness
-Up to date: 24 of 39 SIF funds (62%) have data as on 31 Oct 2026
-of which 18 from the full Excel portfolio and 6 from the factsheet only (full portfolio still to come)
-
-| Fund | AMC | Data as on | Why |
-|---|---|---|---|
-| SIF-105, SIF-111 | WSIF | 30 Sep 2026 | AMC has not published yet (newest Excel 30 Sep) |
-| SIF-29, SIF-102 | Titanium (Tata) | 30 Sep 2026 | AMC has not published yet (Excel and factsheet 30 Sep) |
-| SIF-55, SIF-87, SIF-143 | DynaSIF (360 ONE) | 30 Sep 2026 | AMC has not published yet (Excel Sep, factsheet 30 Sep) |
-| SIF-96 | Sapphire (Franklin) | 30 Sep 2026 | AMC has not published yet (Excel 30 Sep) |
-| SIF-40 | Arudha | 30 Sep 2026 | AMC has not published yet (Excel and factsheet Sep) |
-| SIF-114 | Arthaya (Union) | 30 Sep 2026 | site would not open in the browser pane |
-| SIF-169, SIF-174, SIF-183, SIF-190 | NAV feed funds | not in tracker yet | new funds, first portfolio not out / AMC site not identified |
-
-### Fails and fixes
-
-| # | What failed | AMC / fund | Why | Resolution (proposed) |
-|---|---|---|---|---|
-| 1 | Site would not open | Arthaya SIF-114 (Union MF) | browser pane refused unionmf.com | Needs Ashish: open https://www.unionmf.com/arthayasif once in the Claude browser pane |
-| 2 | Not re-checked | Kotak SIF-146 | loader error on October factsheet known from 12 Nov | Will retry automatically next run |
-| 3 | No entry | SIF-169, 174, 183, 190 | first portfolios not out or AMC not identified | Will retry automatically next run |
-| 4 | Key details waiting | Platinum SIF-136, Summit SIF-150 | October factsheet not out | Will retry automatically next run |
-| 5 | Mismatch | RedHex SIF-128 | factsheet InvITs 9.6% vs workbook 14.08% | Will retry automatically next run (compare with November data) |
-
-### AMC by AMC
-
-| AMC | Funds | Data as on | Done | Page opened | Newest Excel | Newest factsheet | Action | Movement today |
-|---|---|---|---|---|---|---|---|---|
-| WSIF | 105, 111 | 30 Sep | 🟥 0% | yes | 30 Sep | none | nothing new | none |
-| Titanium (Tata) | 29, 102 | 30 Sep | 🟥 0% | yes (API) | 30 Sep | 30 Sep | nothing new | none |
-| DynaSIF (360 ONE) | 55, 87, 143 | 30 Sep | 🟥 0% | yes | Sep | 30 Sep | nothing new | none |
-| Sapphire (Franklin) | 96 | 30 Sep | 🟥 0% | yes | 30 Sep | not checked | nothing new | none |
-| Arudha | 40, 62 | 30 Sep / 31 Oct | 🟧 50% | yes | 30 Sep | Sep | nothing new | none |
-| Infinity (Kotak) | 146 | 31 Oct | 🟧 50% | not re-opened | not checked | Oct (loaded) | not re-checked | none |
-| Arthaya (Union) | 114 | 30 Sep | 🟥 0% | blocked | unknown | unknown | skipped: site refused | none |
-| quant | 3, 7, 25, 93, 117 | 31 Oct (factsheet) | 🟧 50% | yes | 30 Sep (next Nov) | Oct (loaded) | nothing new | none |
-| Altiva | 11, 122, 161 | 31 Oct | 🟩 100% | yes (factsheets) | 31 Oct | 31 Oct | nothing new to load | none |
-| HSBC (RedHex) | 128 | 31 Oct | 🟩 100% | yes | 31 Oct | 31 Oct | key details from factsheet | key details added |
-| Platinum (Mirae) | 136 | 31 Oct | 🟩 100% | yes | 31 Oct | 30 Sep | nothing new | none |
-| Summit (Invesco) | 150, 177 | 31 Oct | 🟩 100% | yes (factsheets) | 31 Oct | Sep | nothing new | none |
-| Others (Prism, SBI, iSIF, Apex, ITI) | rest | 31 Oct | 🟩 100% | not re-opened, already at target month | | | nothing new | none |
-
-Industry AUM (AMFI): as on 2026-10-31
-Strategy-split check (Step 3g): not done this pass.
-Key-details check (Step 3h): written RedHex SIF-128; SIF-122 already complete; SIF-136 and SIF-150 waiting for their October factsheet; others not yet reached.
-Factsheet display check (Step 3i): not done this pass.
-
-### Funds changed
-
-| Fund | Source | as_of | Size | Risk band | Unhedged | Other fields changed |
-|---|---|---|---|---|---|---|
-| SIF-128 RedHex Hybrid | Factsheet Oct 2026 | 2026-10-31 (unchanged) | 1,780.56 (unchanged) | 2 (unchanged) | unchanged | key details written/updated: scheme_details, debt_quants, strategy_overview, exposure |
 
