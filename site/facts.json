@@ -3985,11 +3985,19 @@
    "split": [
     [
      "Equity",
-     67.86
+     67.42
     ],
     [
      "Fixed income and cash",
-     32.13
+     32.58
+    ],
+    [
+     "Long derivatives (exposure)",
+     25.26
+    ],
+    [
+     "Short derivatives (exposure)",
+     5.85
     ]
    ],
    "unhedged": [
@@ -4366,11 +4374,11 @@
    "split": [
     [
      "Equity",
-     62
+     39.04
     ],
     [
      "Fixed income and cash",
-     28.7
+     51.66
     ],
     [
      "InvITs",
@@ -4379,6 +4387,14 @@
     [
      "Covered calls",
      3.4
+    ],
+    [
+     "Long derivatives (exposure)",
+     18.33
+    ],
+    [
+     "Short derivatives (exposure)",
+     3.59
     ]
    ],
    "unhedged": [
@@ -4804,6 +4820,14 @@
     [
      "Fixed income and cash",
      26.9
+    ],
+    [
+     "Long derivatives (exposure)",
+     17
+    ],
+    [
+     "Short derivatives (exposure)",
+     5.9
     ]
    ],
    "unhedged": [
@@ -5162,23 +5186,23 @@
    "split": [
     [
      "Equity",
-     51.5
+     33.86
     ],
     [
      "Fixed income and cash",
-     34.05
-    ],
-    [
-     "Silver futures",
-     9
+     62.74
     ],
     [
      "Covered calls",
      3.4
     ],
     [
-     "Gold futures",
-     2.05
+     "Long derivatives (exposure)",
+     25.8
+    ],
+    [
+     "Short derivatives (exposure)",
+     2.87
     ]
    ],
    "unhedged": [
@@ -5546,6 +5570,10 @@
     [
      "Arbitrage (hedged equity)",
      6.08
+    ],
+    [
+     "Long derivatives (exposure)",
+     19
     ]
    ],
    "sector_note": "Share of net assets by industry, from the 30 Nov 2026 portfolio file (shares and, for SIF-7, REITs and InvITs)",
@@ -10220,17 +10248,17 @@
     [
      "364 DAY T-BILL 03.12.26",
      "Sovereign",
-     1.96
+     1.4
     ],
     [
      "364 DAY T-BILL 10.12.26",
      "Sovereign",
-     1.95
+     1.4
     ],
     [
      "364 DAY T-BILL 25.12.26",
      "Sovereign",
-     1.95
+     1.4
     ]
    ],
    "top_shorts": [],
