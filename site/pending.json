@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24",
+ "checked_at": "2026-12-25",
  "items": [
   {
    "name": "Numa SIF Equity Long-Short Fund",
@@ -13,7 +13,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
    "name": "Altiva Active Asset Allocator Long-Short Fund",
@@ -26,7 +26,7 @@
     "Altiva SIF ISID"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
    "name": "iSIF Sector Rotation Long-Short Fund",
@@ -40,7 +40,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
@@ -52,7 +52,7 @@
     "SEBI filings (Mutual Funds draft)"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   }
  ]
 }
