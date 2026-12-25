@@ -9411,7 +9411,7 @@
     ]
    ],
    "equity_gross_pct": 35.31,
-   "equity_net_pct": -0.03,
+   "equity_net_pct": 0,
    "holdings_count": 150,
    "turnover_ratio": null,
    "derivative_gross_exposure_cr": 70.01,
@@ -9500,11 +9500,11 @@
      ],
      [
       "Short futures (hedge)",
-      -35.34,
+      -35.31,
       "hd"
      ]
     ],
-    "net": -0.03,
+    "net": 0,
     "note": "Net equity from shares held less short futures plus long futures, as disclosed in the 30 Nov 2026 portfolio workbook."
    }
   },
