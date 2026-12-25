@@ -1,6 +1,6 @@
 Ashish Jain | ARN-294841 | AMFI Registered Mutual Fund & SIF Distributor
 
-📊 SIF daily sheet. NAV as on 23 Dec 2026: 41 of 43 SIFs up on the day. Best: DynaSIF Ex-Top 100 +1.2%. Weakest: qsif Ex-Top 100 −0.1%.
+📊 SIF daily sheet. NAV as on 24 Dec 2026: 2 of 43 SIFs up on the day. Best: Summit Asset Allocator +0.0%. Weakest: qsif Equity −1.0%.
 
 ▪️ 1D, 1W, 1M, 3M, 6M and since start
 ▪️ Risk-adjusted (Sharpe) rank and SD (volatility) within each strategy
