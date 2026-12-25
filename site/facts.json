@@ -9292,182 +9292,178 @@
    "allocation": [
     [
      "eq",
-     37.75
+     35.31
     ],
     [
      "fut",
-     -37.85
+     -35.34
     ],
     [
      "fi",
-     62.25
+     64.69
     ]
    ],
-   "net_assets_cr": 180.21,
+   "net_assets_cr": 198.08,
    "top_equity": [
-    [
-     "ICICI Bank Ltd",
-     "Banks",
-     2.64
-    ],
     [
      "Reliance Industries Ltd",
      "Petroleum Products",
-     2.29
-    ],
-    [
-     "HDFC Bank Ltd.",
-     "Banks",
-     1.65
+     2.37
     ],
     [
      "Bajaj Finance Ltd.",
      "Finance",
-     1.61
-    ],
-    [
-     "State Bank of India",
-     "Banks",
-     1.36
+     1.66
     ],
     [
      "Bharti Airtel Ltd.",
      "Telecom - Services",
-     1.27
+     1.6
+    ],
+    [
+     "State Bank of India",
+     "Banks",
+     1.5
+    ],
+    [
+     "Sun Pharmaceutical Industries Limited",
+     "Pharmaceuticals & Biotechnology",
+     1.36
+    ],
+    [
+     "Tata Power Company Ltd",
+     "Power",
+     1.32
     ],
     [
      "Axis Bank Ltd",
      "Banks",
-     1.25
-    ],
-    [
-     "Mahindra and Mahindra Ltd",
-     "Automobiles",
-     1.05
-    ],
-    [
-     "Adani Green Energy Ltd",
-     "Power",
-     1
+     1.23
     ],
     [
      "Larsen and Toubro Ltd",
      "Construction",
-     0.88
+     0.93
+    ],
+    [
+     "ITC Ltd",
+     "Diversified FMCG",
+     0.87
+    ],
+    [
+     "HDFC Life Insurance Company Ltd.",
+     "Insurance",
+     0.8
     ]
    ],
    "top_debt": [
     [
      "CD - ICICI Bank Limited -12/02/2027",
      "[ICRA]A1+",
-     10.85
-    ],
-    [
-     "7.42% SIDBI 2029(SR- VII) 12/03/2029",
-     "CRISIL AAA",
-     5.47
+     9.94
     ],
     [
      "7.44% UNSNCD NABARD - 17/07/2029",
      "CRISIL AAA",
-     5.46
+     4.95
     ],
     [
      "7.7% Bajaj Finance Ltd - 20/9/2029",
      "CRISIL AAA",
-     5.43
+     4.93
+    ],
+    [
+     "CD - HDFC BANK Ltd - 04/12/2026",
+     "[ICRA]A1+",
+     4.04
     ],
     [
      "(3MTBILL+3.15%):MUTHFIN 53A I:MAT:4.9.29",
      "CRISIL AA+",
-     2.77
+     2.52
     ]
    ],
    "top_shorts": [
     [
-     "ICICI Bank Ltd 27/10/2026",
+     "Reliance Industries Ltd 29/12/2026",
      "",
-     -2.64
+     -2.39
     ],
     [
-     "HDFC Bank Ltd. 27/10/2026",
+     "Bajaj Finance Ltd. 29/12/2026",
      "",
-     -1.65
+     -1.66
     ],
     [
-     "State Bank of India 27/10/2026",
+     "State Bank of India 29/12/2026",
      "",
-     -1.36
+     -1.49
     ],
     [
-     "Bharti Airtel Ltd. 27/10/2026",
+     "Sun Pharmaceutical Industries Limited 29/12/2026",
      "",
-     -1.27
+     -1.34
     ],
     [
-     "Reliance Industries Ltd 23/11/2026",
+     "Tata Power Company Ltd 29/12/2026",
      "",
-     -1.25
+     -1.34
     ]
    ],
-   "equity_gross_pct": 37.75,
-   "equity_net_pct": -0.1,
-   "holdings_count": 157,
+   "equity_gross_pct": 35.31,
+   "equity_net_pct": -0.03,
+   "holdings_count": 150,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 68.2,
+   "derivative_gross_exposure_cr": 70.01,
    "derivative_basis": "futures",
    "risk_band": 1,
    "benchmark_risk_band": 3,
    "sectors": [
     [
      "Banks",
-     10.94
-    ],
-    [
-     "Finance",
-     3.24
+     7.58
     ],
     [
      "Petroleum Products",
-     3.08
+     3.17
     ],
     [
-     "Automobiles",
-     2.58
+     "Finance",
+     3.15
+    ],
+    [
+     "Pharmaceuticals & Biotechnology",
+     2.76
     ],
     [
      "Telecom - Services",
-     2.46
+     2.63
     ],
     [
      "Other sectors",
-     15.45
+     16.03
     ]
    ],
    "split": [
     [
      "Fixed income",
-     52.76
+     64.69
     ],
     [
-     "Arbitrage",
-     37.75
-    ],
-    [
-     "Margin locked",
-     9.49
+     "Arbitrage (hedged equity)",
+     35.31
     ]
    ],
    "unhedged": [],
    "unhedged_count": 0,
    "unhedged_long": 0,
    "unhedged_short": 0,
-   "sector_note": "Share of the fund held in stocks (37.8%), before futures and options hedges",
+   "sector_note": "Share of the fund held in stocks (35.3%), before futures and options hedges",
    "name": "Arudha Hybrid Long-Short Fund",
-   "as_of": "2026-10-15",
-   "source": "Arudha SIF fortnightly portfolio statement (15 Oct 2026)",
-   "source_url": "https://arudhasif.com/downloads/",
-   "unhedged_note": "Arudha Hybrid has not used unhedged derivatives since August 2026 (3 months running). As on 15 Oct 2026 every future the fund holds is a short hedge against a matching share (arbitrage), not a directional bet.",
+   "as_of": "2026-11-30",
+   "source": "Arudha SIF monthly portfolio statement (30 Nov 2026)",
+   "source_url": "https://arudhasif.com/statutory-disclosures/scheme-portfolios/monthly-half-yearly",
+   "unhedged_note": "Arudha Hybrid has not used unhedged derivatives since August 2026. As on 30 Nov 2026 every future the fund holds is a short hedge against a matching share (arbitrage), not a directional bet.",
    "unhedged_zero_since": "2026-08-31",
    "strategy_overview": {
     "as_on": "2026-09-30",
@@ -9495,220 +9491,232 @@
      }
     ]
    },
-   "split_source": "Arudha fortnightly portfolio, 15 Oct 2026. The fund holds no unhedged derivatives."
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      35.31,
+      "eq"
+     ],
+     [
+      "Short futures (hedge)",
+      -35.34,
+      "hd"
+     ]
+    ],
+    "net": -0.03,
+    "note": "Net equity from shares held less short futures plus long futures, as disclosed in the 30 Nov 2026 portfolio workbook."
+   }
   },
   "SIF-62": {
    "allocation": [
     [
      "eq",
-     75.25
+     79.52
     ],
     [
      "reit",
-     1.62
+     1.46
     ],
     [
      "fi",
-     23.1
+     18.99
     ],
     [
      "fut",
-     -6.25
+     -4.23
     ]
    ],
-   "net_assets_cr": 139.37,
+   "net_assets_cr": 156.58,
    "top_equity": [
-    [
-     "ICICI Bank Ltd",
-     "Banks",
-     4.88
-    ],
     [
      "HDFC Bank Ltd.",
      "Banks",
-     4.28
+     5.4
+    ],
+    [
+     "ICICI Bank Ltd",
+     "Banks",
+     5.24
     ],
     [
      "Bharti Airtel Ltd.",
      "Telecom - Services",
-     3.72
+     3.6
     ],
     [
-     "Mahindra and Mahindra Ltd",
-     "Automobiles",
-     2.82
+     "State Bank of India",
+     "Banks",
+     3.54
     ],
     [
-     "Info Edge India Ltd",
-     "Retailing",
-     2.4
+     "Bajaj Holdings & Investment Ltd",
+     "Finance",
+     2.6
     ],
     [
-     "Cipla Ltd.",
-     "Pharmaceuticals & Biotechnology",
-     2.36
+     "Bharat Electronics Ltd.",
+     "Aerospace & Defense",
+     2.57
     ],
     [
      "HD Fire Protect Ltd",
      "Industrial Manufacturing",
-     2.33
+     2.24
     ],
     [
-     "TVS Holdings Ltd",
-     "Finance",
-     2.02
-    ],
-    [
-     "Ipca Laboratories Limited",
+     "Cipla Ltd.",
      "Pharmaceuticals & Biotechnology",
-     1.94
+     2.22
     ],
     [
-     "Sagility India Ltd.",
-     "IT - Services",
-     1.92
+     "Info Edge India Ltd",
+     "Retailing",
+     2.17
+    ],
+    [
+     "Larsen and Toubro Ltd",
+     "Construction",
+     2.07
     ]
    ],
    "top_debt": [
     [
      "182 DAYS T-BILL - 17/12/2026",
      "Sovereign",
-     3.56
+     3.19
     ],
     [
      "364 DAYS T-BILL - 10/12/2026",
      "Sovereign",
-     1.43
+     1.28
     ],
     [
      "6.68% GSEC BONDS- 07/07/2040",
      "Sovereign",
-     0.67
+     0.6
+    ],
+    [
+     "7.06% GOI - 27/07/2041",
+     "Sovereign",
+     0.31
     ],
     [
      "6% NCPRS TVS Holding Ltd",
      "",
-     0.09
+     0.08
     ]
    ],
    "top_shorts": [
     [
-     "NIFTY 23/11/2026",
+     "NIFTY 29/12/2026",
      "",
-     -2.8
+     -0.98
     ],
     [
-     "Hindustan Petroleum Corporation Ltd. 23/11/2026",
+     "Hindustan Petroleum Corporation Ltd. 29/12/2026",
      "",
      -0.7
     ],
     [
-     "InterGlobe Aviation Ltd. 23/11/2026",
+     "RBL Bank Ltd. 29/12/2026",
      "",
-     -0.58
+     -0.56
     ],
     [
-     "Page Industries Ltd. 23/11/2026",
+     "United Spirits Ltd. 29/12/2026",
      "",
-     -0.55
+     -0.53
     ],
     [
-     "United Spirits Ltd. 23/11/2026",
+     "Avenue Supermarts Ltd. 29/12/2026",
      "",
-     -0.54
+     -0.48
     ]
    ],
-   "equity_gross_pct": 75.25,
-   "equity_net_pct": 69,
-   "holdings_count": 66,
+   "equity_gross_pct": 79.52,
+   "equity_net_pct": 75.29,
+   "holdings_count": 70,
    "turnover_ratio": null,
-   "derivative_gross_exposure_cr": 10.73,
+   "derivative_gross_exposure_cr": 8.87,
    "derivative_basis": "futures",
    "risk_band": 5,
    "benchmark_risk_band": 5,
    "sectors": [
     [
      "Banks",
-     14.28
+     17.39
     ],
     [
      "Finance",
-     6.88
-    ],
-    [
-     "Pharmaceuticals & Biotechnology",
-     6.84
+     7.97
     ],
     [
      "Telecom - Services",
-     5.33
+     5.04
     ],
     [
      "Capital Markets",
-     4.05
+     4.39
+    ],
+    [
+     "Pharmaceuticals & Biotechnology",
+     4.33
     ],
     [
      "Other sectors",
-     37.87
+     40.4
     ]
    ],
    "split": [
     [
      "Equity",
-     75.25
+     79.52
     ],
     [
      "Fixed income",
-     23.1
+     18.99
     ],
     [
-     "Short derivatives (exposure)",
-     6.98
-    ],
-    [
-     "REITs",
-     1.62
-    ],
-    [
-     "Long derivatives (exposure)",
-     0.72
+     "REITs and InvITs",
+     1.46
     ]
    ],
    "unhedged": [
     [
-     "NIFTY (futures)",
+     "NIFTY 29/12/2026",
      "",
-     -2.8
+     -0.98
     ],
     [
-     "Indian Oil Corporation Ltd. (futures)",
+     "Indian Oil Corporation Ltd. 29/12/2026",
      "",
      0.72
     ],
     [
-     "Hindustan Petroleum Corporation Ltd. (futures)",
+     "Hindustan Petroleum Corporation Ltd. 29/12/2026",
      "",
      -0.7
     ],
     [
-     "InterGlobe Aviation Ltd. (futures)",
+     "RBL Bank Ltd. 29/12/2026",
      "",
-     -0.58
+     -0.56
     ],
     [
-     "Page Industries Ltd. (futures)",
+     "United Spirits Ltd. 29/12/2026",
      "",
-     -0.55
+     -0.53
     ]
    ],
-   "unhedged_count": 10,
+   "unhedged_count": 13,
    "unhedged_long": 0.72,
-   "unhedged_short": 6.98,
-   "unhedged_note": "Futures the fund is not using to hedge a holding, as % of net assets: short futures on 8 stocks it does not hold (Ambuja Cements, InterGlobe, Page, HPCL, Voltas, Siemens, United Spirits, Avenue Supermarts), a short NIFTY future (2.80%) and a long Indian Oil future. Arudha (Bandhan Mutual Fund) acknowledged that its September 2026 disclosure had listed these as hedging in error, revised that file, and classes them as non-hedging in October; the card now follows the AMC. Its own non-hedging total is -6.25% net, in line with the card (6.98% short less 0.72% long). Not counted: calls written on DLF and Indus Towers, which it holds (covered calls).",
+   "unhedged_short": 4.94,
+   "unhedged_note": "Futures not used to hedge a holding, as % of net assets on 30 Nov 2026: short futures totalling 4.96% (including a 0.98% NIFTY future) and a 0.72% long Indian Oil future.",
    "name": "Arudha Equity Long-Short Fund",
-   "as_of": "2026-10-31",
-   "source": "Bandhan Mutual Fund monthly portfolio disclosure",
-   "source_url": "https://arudhasif.com/downloads/",
+   "as_of": "2026-11-30",
+   "source": "Arudha SIF monthly portfolio statement (30 Nov 2026)",
+   "source_url": "https://arudhasif.com/statutory-disclosures/scheme-portfolios/monthly-half-yearly",
    "benchmark": "NIFTY 500 TRI",
    "nav_regular_growth": 10.51,
    "unhedged_source": "Arudha portfolio workbook, 31 Oct 2026 (as supplied by Bandhan Mutual Fund; futures classed as non-hedging by the AMC)",
@@ -9763,7 +9771,27 @@
      }
     ]
    },
-   "split_source": "Long and short derivative lines are exposure on top of the 100% of money (not part of it); margin is not yet separated from Fixed income for this fund."
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      79.52,
+      "eq"
+     ],
+     [
+      "Short futures",
+      -4.96,
+      "sh"
+     ],
+     [
+      "Long futures",
+      0.72,
+      "lg"
+     ]
+    ],
+    "net": 75.28,
+    "note": "Net equity from shares held less short futures plus long futures, as disclosed in the 30 Nov 2026 portfolio workbook."
+   }
   },
   "SIF-146": {
    "name": "Infinity Hybrid Long-Short Fund",
