@@ -7068,7 +7068,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 74.5,
-   "equity_net_pct": 50.26,
+   "equity_net_pct": 64.09,
    "holdings_count": 123,
    "turnover_ratio": 2.09,
    "derivative_gross_exposure_cr": 807.3,
@@ -7136,23 +7136,23 @@
    "exposure": {
     "items": [
      [
-      "Equity held (not covered)",
-      55.49,
+      "Equity held",
+      74.5,
       "eq"
      ],
      [
-      "Equity covered by written calls",
-      19.01,
-      "eq"
-     ],
-     [
-      "Hedged by options and futures",
-      -24.24,
+      "Call options written",
+      -19.23,
       "hd"
+     ],
+     [
+      "Put options (as ICICI reports them)",
+      8.82,
+      "lg"
      ]
     ],
-    "net": 50.26,
-    "note": "Net equity 50.26% on the workbook basis, against 74.5% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 64.09%."
+    "net": 64.09,
+    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -7357,7 +7357,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 64.56,
-   "equity_net_pct": 62.27,
+   "equity_net_pct": 61.47,
    "holdings_count": 103,
    "turnover_ratio": 1.63,
    "derivative_gross_exposure_cr": 80.43,
@@ -7434,23 +7434,28 @@
    "exposure": {
     "items": [
      [
-      "Equity held (not covered)",
-      60.43,
+      "Equity held",
+      64.56,
       "eq"
      ],
      [
-      "Equity covered by written calls",
-      4.13,
-      "eq"
-     ],
-     [
-      "Hedged by options and futures",
-      -2.29,
+      "Call options written",
+      -3.15,
       "hd"
+     ],
+     [
+      "Long futures",
+      0.85,
+      "lg"
+     ],
+     [
+      "Short futures",
+      -0.8,
+      "sh"
      ]
     ],
-    "net": 62.27,
-    "note": "Net equity 62.27% on the workbook basis, against 64.56% of equity held, as on 30 Nov 2026."
+    "net": 61.47,
+    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -7736,7 +7741,7 @@
     ]
    ],
    "equity_gross_pct": 43.15,
-   "equity_net_pct": 11.24,
+   "equity_net_pct": 11.67,
    "holdings_count": 146,
    "turnover_ratio": 2.24,
    "derivative_gross_exposure_cr": 755.17,
@@ -7854,23 +7859,33 @@
    "exposure": {
     "items": [
      [
-      "Equity held (not covered)",
-      10.33,
+      "Equity held",
+      43.15,
       "eq"
      ],
      [
-      "Equity covered by written calls",
-      32.82,
-      "eq"
-     ],
-     [
-      "Hedged by options and futures",
-      -31.91,
+      "Call options written",
+      -38,
       "hd"
+     ],
+     [
+      "Put options (as ICICI reports them)",
+      10.36,
+      "lg"
+     ],
+     [
+      "Long futures",
+      1.16,
+      "lg"
+     ],
+     [
+      "Short futures",
+      -5,
+      "sh"
      ]
     ],
-    "net": 11.24,
-    "note": "Net equity 11.24% on the workbook basis, against 43.15% of equity held, as on 30 Nov 2026."
+    "net": 11.67,
+    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -8122,7 +8137,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 85.28,
-   "equity_net_pct": 78.22,
+   "equity_net_pct": 88.45,
    "holdings_count": 117,
    "turnover_ratio": 1.62,
    "derivative_gross_exposure_cr": 170.41,
@@ -8199,23 +8214,28 @@
    "exposure": {
     "items": [
      [
-      "Equity held (not covered)",
-      79.06,
+      "Equity held",
+      85.28,
       "eq"
      ],
      [
-      "Equity covered by written calls",
-      6.22,
-      "eq"
-     ],
-     [
-      "Hedged by options and futures",
-      -7.06,
+      "Call options written",
+      -6.27,
       "hd"
+     ],
+     [
+      "Put options (as ICICI reports them)",
+      7.21,
+      "lg"
+     ],
+     [
+      "Long futures",
+      1.19,
+      "lg"
      ]
     ],
-    "net": 78.22,
-    "note": "Net equity 78.22% on the workbook basis, against 85.28% of equity held, as on 30 Nov 2026. The AMC's own factsheet net equity after derivatives is about 88.45%."
+    "net": 88.45,
+    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -11418,7 +11438,29 @@
    "unhedged_zero_since": "2026-11-30",
    "unhedged_source": "Titanium portfolio workbook, November 2026",
    "unhedged_note": "No unhedged derivative positions as on 30 Nov 2026. The workbook lists no non-hedging futures or options: the short stock futures (9.57%) sit against matching holdings, the options are covered calls and a protective Nifty put, and the short commodity futures sit against the physical commodities held.",
-   "risk_band_source": "Titanium SIF factsheet as on 30 Nov 2026: fund Level 1, benchmark Level 2."
+   "risk_band_source": "Titanium SIF factsheet as on 30 Nov 2026: fund Level 1, benchmark Level 2.",
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      36.73,
+      "eq"
+     ],
+     [
+      "Short stock and index futures",
+      -9.57,
+      "sh"
+     ],
+     [
+      "Equity options (at market value)",
+      -1.32,
+      "hd"
+     ]
+    ],
+    "net": 25.84,
+    "note": "From the 30 Nov 2026 workbook. Commodity derivatives, InvITs and REITs are left out."
+   },
+   "equity_net_pct": 25.84
   },
   "SIF-190": {
    "name": "Select Equity Ex-Top 100 Long-Short Fund",
