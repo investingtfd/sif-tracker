@@ -1,5 +1,41 @@
 # SIF Tracker daily run log
 
+## 2026-12-26 10:35 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+Checklist: 38 of 38 tracked funds are on the target month (30 Nov 2026), all from the full Excel portfolio. This includes Arudha SIF-40 and SIF-62, which facts.json now shows at 30 Nov (the 25 Dec entry listed them as behind). Shortcut used: AMC pages not re-opened, deep sweep (L35/L38) not run.
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Five funds in the NAV feed have no facts.json entry yet: SIF-183 (Eminence), SIF-192, SIF-211 (H-SIF), SIF-197 (Infinity Equity), SIF-200 (MSIF Hybrid). Their first month-end portfolio is 31 Dec 2026, so there is nothing to load yet. Retried automatically next run.
+
+### Data completeness
+Up to date: 38 of 43 SIF funds (88%) have data as on 30 Nov 2026
+of which 38 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-183 | Eminence | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-192, SIF-211 | H-SIF | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-197 | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-200 | Mahindra Manulife | not in tracker yet | new fund, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | New funds, no data | SIF-183, 192, 197, 200, 211 | First month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 2 | Checklist gaps and deep sweep not run | multiple | Short run, shortcut used | Will retry automatically in a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Action | Movement today |
+|---|---|---|---|---|---|---|
+| All 17 tracked AMCs | 38 funds | 30 Nov 2026 | 🟩 100% (Excel loaded) | not re-opened, already at target month | nothing new | none |
+
+Industry AUM (AMFI): not re-checked today
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; backfill deferred.
+
 ## 2026-12-25 07:52 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 Checklist: 36 of 38 tracked funds on the target month (30 Nov 2026); SIF-40 and SIF-62 (Arudha) not. Deep sweep (L35/L38) NOT done today: only Arudha and Eminence were re-opened; other AMCs not re-opened (already at 30 Nov, shortcut).
@@ -2382,15 +2418,3 @@ Result: tracker page edited (WordPress page 896) and facts.json committed.
 **Updates available but not made, or only partly made**
 
 None new.
-
-## 2026-11-13 11:30 Lisbon time (catch-up: Infinity split follows the AMC's own printed buckets)
-Result: 1 fund updated (Infinity SIF-146 split). facts.json committed.
-
-**Updates found and made**
-
-- Infinity SIF-146: split now shows the AMC's own allocation table as printed (Fixed income 45.25, Covered calls 23.22, Arbitrage 10.05, Others 8.59, Special situations 3.99, Other derivative strategies 3.65, REITs 2.85, InvITs 2.41; adds to 100.01). Replaces the earlier netted split (Fixed income 62.71, Arbitrage and covered calls 28.07) at Ashish's request; this overrides the Step 3f layout for SIF-146 only. Strategy overview buckets re-mapped to the same lines.
-
-**Updates available but not made, or only partly made**
-
-None new.
-
