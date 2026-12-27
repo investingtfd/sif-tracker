@@ -1124,7 +1124,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 28.32,
-   "equity_net_pct": 28.32,
+   "equity_net_pct": 0,
    "holdings_count": 97,
    "turnover_ratio": 1.85,
    "derivative_gross_exposure_cr": 589.01,
@@ -1419,7 +1419,7 @@
     ]
    ],
    "equity_gross_pct": 80.47,
-   "equity_net_pct": 77.27,
+   "equity_net_pct": 72.57,
    "holdings_count": 66,
    "turnover_ratio": null,
    "derivative_gross_exposure_cr": 3.31,
@@ -1593,6 +1593,37 @@
       "benchmark_pct": 10.79
      }
     ]
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      80.47,
+      "eq"
+     ],
+     [
+      "Long futures",
+      0.51,
+      "lg"
+     ],
+     [
+      "Short futures on stocks not held",
+      -3.17,
+      "sh"
+     ],
+     [
+      "Call options written",
+      -8.07,
+      "hd"
+     ],
+     [
+      "Put options written",
+      2.83,
+      "lg"
+     ]
+    ],
+    "net": 72.57,
+    "note": "The fund writes both call and put options. They are counted at the full strike value of the shares they cover, not delta adjusted."
    }
   },
   "SIF-111": {
@@ -1681,7 +1712,7 @@
     ]
    ],
    "equity_gross_pct": 79.9,
-   "equity_net_pct": 78.41,
+   "equity_net_pct": 79.7,
    "holdings_count": 60,
    "turnover_ratio": null,
    "derivative_gross_exposure_cr": 1.4,
@@ -1850,6 +1881,37 @@
       "benchmark_pct": 10.79
      }
     ]
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      79.9,
+      "eq"
+     ],
+     [
+      "Long futures",
+      0.92,
+      "lg"
+     ],
+     [
+      "Short futures on stocks not held",
+      -1.86,
+      "sh"
+     ],
+     [
+      "Call options written",
+      -6.89,
+      "hd"
+     ],
+     [
+      "Put options written",
+      7.63,
+      "lg"
+     ]
+    ],
+    "net": 79.7,
+    "note": "The fund writes both call and put options. They are counted at the full strike value of the shares they cover, not delta adjusted."
    }
   },
   "SIF-150": {
@@ -5921,7 +5983,7 @@
     ]
    ],
    "equity_gross_pct": 40.02,
-   "equity_net_pct": 25.35,
+   "equity_net_pct": 0.8,
    "holdings_count": 170,
    "turnover_ratio": 2.4,
    "derivative_gross_exposure_cr": 106.7,
@@ -10571,7 +10633,7 @@
     "items": [
      [
       "Equity held (not covered)",
-      77.63,
+      77.54,
       "eq"
      ],
      [
@@ -10583,6 +10645,11 @@
       "Long futures",
       12.96,
       "lg"
+     ],
+     [
+      "Calls written on holdings",
+      -8.96,
+      "hd"
      ]
     ],
     "net": 90.5,
