@@ -2173,16 +2173,12 @@
    ],
    "split": [
     [
+     "Equity",
+     52.43
+    ],
+    [
      "Fixed income",
      41.7
-    ],
-    [
-     "Equity",
-     39.71
-    ],
-    [
-     "Covered calls",
-     16.99
     ],
     [
      "Short derivatives (exposure)",
@@ -2191,6 +2187,10 @@
     [
      "Long derivatives (exposure)",
      4.89
+    ],
+    [
+     "Covered calls",
+     4.27
     ],
     [
      "REITs",
@@ -3428,15 +3428,11 @@
    "split": [
     [
      "Equity",
-     74.14
+     77.54
     ],
     [
      "Fixed income",
      16.5
-    ],
-    [
-     "Covered calls",
-     9.3
     ],
     [
      "Long derivatives (exposure)",
@@ -3445,6 +3441,10 @@
     [
      "Short derivatives (exposure)",
      5.96
+    ],
+    [
+     "Covered calls",
+     5.9
     ]
    ],
    "sector_note": "Share of the fund held in stocks (83.5%), before futures and options hedges",
@@ -6526,7 +6526,7 @@
     ]
    ],
    "equity_gross_pct": 68.14,
-   "equity_net_pct": 62.43,
+   "equity_net_pct": 2.32,
    "holdings_count": 146,
    "turnover_ratio": 3.73,
    "derivative_gross_exposure_cr": 210.21,
@@ -6562,7 +6562,7 @@
    "split": [
     [
      "Covered calls",
-     56.26
+     56.55
     ],
     [
      "Fixed income",
@@ -6570,11 +6570,11 @@
     ],
     [
      "Equity",
-     6.17
+     5.87
     ],
     [
      "Arbitrage",
-     5.19
+     5.2
     ],
     [
      "InvITs",
@@ -6709,6 +6709,32 @@
       7.4
      ]
     ]
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      68.14,
+      "eq"
+     ],
+     [
+      "Call options written (on put-protected shares)",
+      -57.07,
+      "hd"
+     ],
+     [
+      "Short futures",
+      -5.2,
+      "sh"
+     ],
+     [
+      "Nifty collar",
+      -3.55,
+      "hd"
+     ]
+    ],
+    "net": 2.32,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. Shares with a written call (and bought put) count as hedged. The Nifty put expiring 1 Dec is left out."
    }
   },
   "SIF-157": {
@@ -10757,7 +10783,7 @@
     ]
    ],
    "equity_gross_pct": 68.23,
-   "equity_net_pct": 53.93,
+   "equity_net_pct": 0,
    "holdings_count": 119,
    "derivative_gross_exposure_cr": 86.03,
    "derivative_basis": "futures",
@@ -10792,11 +10818,11 @@
    "split": [
     [
      "Collar strategies",
-     53.93
+     54.01
     ],
     [
      "Arbitrage",
-     13.91
+     14.22
     ],
     [
      "Commodity arbitrage",
@@ -10809,10 +10835,6 @@
     [
      "Margin locked",
      10.02
-    ],
-    [
-     "Equity",
-     0.39
     ]
    ],
    "unhedged": [],
@@ -10829,7 +10851,28 @@
    "caveat": "The fund launched on 30 Oct 2026 and is still being deployed from the NFO proceeds, so the October portfolio is not representative of how it will be run.",
    "sector_note": "Share of the fund held in stocks (68.23%), before futures and options hedges",
    "unhedged_source": "Summit portfolio workbook, November 2026",
-   "risk_band_source": "Invesco's own November 2026 portfolio workbook: the Scheme Risk-Band picture shows Level 1 and the Benchmark Risk-Band picture shows Level 2 (read 10 Dec 2026). The AMFI-hosted ISID text says Level 3 and is not used."
+   "risk_band_source": "Invesco's own November 2026 portfolio workbook: the Scheme Risk-Band picture shows Level 1 and the Benchmark Risk-Band picture shows Level 2 (read 10 Dec 2026). The AMFI-hosted ISID text says Level 3 and is not used.",
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      68.23,
+      "eq"
+     ],
+     [
+      "Collars (written calls and bought puts)",
+      -54.01,
+      "hd"
+     ],
+     [
+      "Short futures",
+      -14.22,
+      "sh"
+     ]
+    ],
+    "net": 0,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. A collared share counts as hedged."
+   }
   },
   "SIF-174": {
    "allocation": [
@@ -11490,20 +11533,20 @@
       "eq"
      ],
      [
-      "Short stock and index futures",
-      -9.57,
-      "sh"
+      "Call options written",
+      -27.16,
+      "hd"
      ],
      [
-      "Equity options (at market value)",
-      -1.32,
-      "hd"
+      "Short stock futures",
+      -9.57,
+      "sh"
      ]
     ],
-    "net": 25.84,
-    "note": "From the 30 Nov 2026 workbook. Commodity derivatives, InvITs and REITs are left out."
+    "net": 0,
+    "note": "Matches the Tata factsheet for 30 Nov 2026: net equity exposure 0.0%."
    },
-   "equity_net_pct": 25.84
+   "equity_net_pct": 0
   },
   "SIF-190": {
    "name": "Select Equity Ex-Top 100 Long-Short Fund",
