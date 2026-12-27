@@ -9996,7 +9996,7 @@
    ],
    "holdings_count": 201,
    "equity_gross_pct": 32.25,
-   "equity_net_pct": 23.98,
+   "equity_net_pct": 4.41,
    "derivative_gross_exposure_cr": 884.2,
    "derivative_basis": "unhedged",
    "turnover_ratio": 2.423,
@@ -10048,13 +10048,28 @@
       "eq"
      ],
      [
-      "Hedged by arbitrage futures and covered calls",
-      -8.27,
+      "Call options written",
+      -21.7,
       "hd"
+     ],
+     [
+      "Short futures",
+      -12.45,
+      "sh"
+     ],
+     [
+      "Long futures",
+      5.36,
+      "lg"
+     ],
+     [
+      "Put options written",
+      0.95,
+      "lg"
      ]
     ],
-    "net": 23.98,
-    "note": "Equity on the workbook basis, net of the futures and written calls in the arbitrage and covered-call books. Open equity is the Special situations book (5.67%)."
+    "net": 4.41,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. A written call offsets the share or long future under it, and options are counted at full market value. REITs and InvITs are not counted."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
