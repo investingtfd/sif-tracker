@@ -890,7 +890,7 @@
     ]
    ],
    "equity_gross_pct": 69.3,
-   "equity_net_pct": 45.94,
+   "equity_net_pct": 7.85,
    "holdings_count": 132,
    "turnover_ratio": 3.98,
    "derivative_gross_exposure_cr": 130.2,
@@ -925,8 +925,8 @@
    ],
    "split": [
     [
-     "Equity",
-     42.26
+     "Collar strategies",
+     38.46
     ],
     [
      "Fixed income",
@@ -935,6 +935,10 @@
     [
      "Arbitrage",
      27.04
+    ],
+    [
+     "Equity",
+     3.8
     ],
     [
      "Long derivatives (exposure)",
@@ -1021,6 +1025,32 @@
       "note": "Latest portfolio: long 4.00%, short 0.00% of the fund."
      }
     ]
+   },
+   "exposure": {
+    "items": [
+     [
+      "Equity held",
+      69.3,
+      "eq"
+     ],
+     [
+      "Hedged by arbitrage futures",
+      -26.78,
+      "hd"
+     ],
+     [
+      "Collared shares (call written, put bought)",
+      -38.46,
+      "hd"
+     ],
+     [
+      "Long futures",
+      3.79,
+      "lg"
+     ]
+    ],
+    "net": 7.85,
+    "note": "Most shares held are collared, so their price moves largely cancel within a band. Collars are counted at full value, not delta adjusted. The AMC factsheet shows collar strategies and arbitrage as separate buckets."
    }
   },
   "SIF-128": {
@@ -4023,7 +4053,7 @@
     ]
    ],
    "equity_gross_pct": 67.42,
-   "equity_net_pct": 86.81,
+   "equity_net_pct": 83.51,
    "holdings_count": 35,
    "turnover_ratio": 13.06,
    "derivative_gross_exposure_cr": 380.97,
@@ -4075,7 +4105,11 @@
    "split": [
     [
      "Equity",
-     67.42
+     64.09
+    ],
+    [
+     "Covered calls",
+     3.33
     ],
     [
      "Fixed income and cash",
@@ -4275,9 +4309,14 @@
       "Short stock futures",
       -5.85,
       "sh"
+     ],
+     [
+      "Covered call on ITC holding",
+      -3.33,
+      "hd"
      ]
     ],
-    "net": 86.83,
+    "net": 83.51,
     "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average: net exposure about 85%, short about 4%, beta 0.71."
    }
   },
@@ -4396,7 +4435,7 @@
     ]
    ],
    "equity_gross_pct": 42.44,
-   "equity_net_pct": 57.15,
+   "equity_net_pct": 53.96,
    "holdings_count": 36,
    "turnover_ratio": 8.92,
    "derivative_gross_exposure_cr": 223.94,
@@ -4704,9 +4743,14 @@
       "Short stock futures",
       -3.59,
       "sh"
+     ],
+     [
+      "Covered call on ITC holding",
+      -3.22,
+      "hd"
      ]
     ],
-    "net": 57.18,
+    "net": 53.96,
     "note": "Month-end positions from the 30 Nov 2026 portfolio file. The AMC's November average: net exposure about 60%, short about 2%, beta 0.47."
    }
   },
@@ -5224,7 +5268,7 @@
     ]
    ],
    "equity_gross_pct": 37.26,
-   "equity_net_pct": 49.14,
+   "equity_net_pct": 45.93,
    "holdings_count": 34,
    "turnover_ratio": 4.89,
    "derivative_gross_exposure_cr": 377.24,
@@ -5514,9 +5558,14 @@
       "Short stock futures",
       -2.87,
       "sh"
+     ],
+     [
+      "Covered call on ITC holding",
+      -3.21,
+      "hd"
      ]
     ],
-    "net": 49.14,
+    "net": 45.93,
     "note": "Month-end positions from the 30 Nov 2026 portfolio file. Silver and gold futures add another 11.5% outside equity. The AMC's November average: net exposure about 55%, short about 3%, beta 0.33."
    }
   },
@@ -11070,7 +11119,7 @@
     ]
    ],
    "equity_gross_pct": 77.9,
-   "equity_net_pct": 76.17,
+   "equity_net_pct": 70.83,
    "holdings_count": 69,
    "turnover_ratio": 0.08,
    "derivative_gross_exposure_cr": 10.09,
@@ -11105,7 +11154,7 @@
    "split": [
     [
      "Equity",
-     77.18
+     75.74
     ],
     [
      "Fixed income",
@@ -11114,6 +11163,10 @@
     [
      "Short derivatives (exposure)",
      2.43
+    ],
+    [
+     "Covered calls",
+     1.44
     ],
     [
      "Long derivatives (exposure)",
@@ -11232,7 +11285,7 @@
      [
       "Long futures",
       1.42,
-      "eq"
+      "lg"
      ],
      [
       "Short futures on stocks not held",
@@ -11243,10 +11296,20 @@
       "Hedged by arbitrage futures",
       -0.72,
       "hd"
+     ],
+     [
+      "Covered calls on holdings",
+      -1.44,
+      "hd"
+     ],
+     [
+      "Nifty put held as a hedge",
+      -3.9,
+      "hd"
      ]
     ],
-    "net": 76.17,
-    "note": "One 97 is held and hedged with a future. The other shorts are on stocks not held. A small Nifty put held as a hedge is not counted."
+    "net": 70.83,
+    "note": "Options are counted at the full value of the shares or index they cover, not delta adjusted."
    },
    "strategy_overview": {
     "as_on": "2026-11-30",
