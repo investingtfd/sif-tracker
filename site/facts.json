@@ -2459,7 +2459,7 @@
     ]
    ],
    "equity_gross_pct": 86.27,
-   "equity_net_pct": 85.55,
+   "equity_net_pct": 79.96,
    "holdings_count": 80,
    "turnover_ratio": 5.65,
    "derivative_gross_exposure_cr": 34.91,
@@ -2495,7 +2495,7 @@
    "split": [
     [
      "Equity",
-     86.05
+     84.4
     ],
     [
      "Fixed income",
@@ -2512,6 +2512,10 @@
     [
      "Margin locked",
      1.69
+    ],
+    [
+     "Covered calls",
+     1.65
     ],
     [
      "REITs",
@@ -2677,10 +2681,25 @@
       "Short futures on stocks not held",
       -4.28,
       "sh"
+     ],
+     [
+      "Call option written on a holding",
+      -1.65,
+      "hd"
+     ],
+     [
+      "Index call options bought",
+      28.33,
+      "lg"
+     ],
+     [
+      "Index put options bought",
+      -32.27,
+      "sh"
      ]
     ],
-    "net": 85.55,
-    "note": "The short futures are on stocks the fund does not hold, so they are directional positions. Index options used as hedges, REITs and InvITs are not counted."
+    "net": 79.96,
+    "note": "Index options are counted at the full value of the index they cover, not delta adjusted. REITs and InvITs are not counted."
    }
   },
   "SIF-87": {
@@ -2813,7 +2832,7 @@
     ]
    ],
    "equity_gross_pct": 44.49,
-   "equity_net_pct": 22.66,
+   "equity_net_pct": 0.16,
    "holdings_count": 84,
    "turnover_ratio": 3.43,
    "derivative_gross_exposure_cr": 55.33,
@@ -2852,8 +2871,8 @@
      38.05
     ],
     [
-     "Equity",
-     22.66
+     "Covered calls",
+     22.5
     ],
     [
      "REITs",
@@ -2878,6 +2897,10 @@
     [
      "Margin locked",
      1.93
+    ],
+    [
+     "Equity",
+     0.16
     ]
    ],
    "sector_note": "Share of the fund held in stocks (44.5%), before futures and options hedges",
@@ -3037,13 +3060,18 @@
       "eq"
      ],
      [
+      "Call options written on holdings",
+      -22.5,
+      "hd"
+     ],
+     [
       "Hedged by arbitrage futures",
       -3.09,
       "hd"
      ]
     ],
-    "net": 22.66,
-    "note": "The hedged shares are matched by short futures on the same stocks, so open equity is about 22.66% of the fund. REITs and InvITs are not counted."
+    "net": 0.16,
+    "note": "Almost all shares held are offset by covered calls or short futures on the same stocks, so open equity is close to nil. Options are counted at full value, not delta adjusted. REITs and InvITs are not counted."
    },
    "credit_quality": {
     "as_on": "2026-11-30",
