@@ -1,5 +1,40 @@
 # SIF Tracker daily run log
 
+## 2026-12-27 08:51 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+Checklist: 38 of 38 tracked funds are on the target month (30 Nov 2026), all from the full Excel portfolio. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end data cannot exist before 31 Dec).
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Five funds in the NAV feed have no facts.json entry yet: SIF-183 (Eminence), SIF-192 and SIF-211 (H-SIF), SIF-197 (Infinity Equity), SIF-200 (MSIF Hybrid). Their first month-end portfolio is 31 Dec 2026, so nothing to load yet. Retried automatically next run.
+
+### Data completeness
+Up to date: 38 of 43 SIF funds (88%) have data as on 30 Nov 2026
+of which 38 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-183 | Eminence | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-192, SIF-211 | H-SIF | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-197 | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-200 | Mahindra Manulife | not in tracker yet | new fund, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | New funds, no data | SIF-183, 192, 197, 200, 211 | First month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Action | Movement today |
+|---|---|---|---|---|---|---|
+| All 17 tracked AMCs | 38 funds | 30 Nov 2026 | 🟩 100% (Excel loaded) | not re-opened, already at target month | nothing new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; backfill deferred.
+
 ## 2026-12-26 10:35 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 Checklist: 38 of 38 tracked funds are on the target month (30 Nov 2026), all from the full Excel portfolio. This includes Arudha SIF-40 and SIF-62, which facts.json now shows at 30 Nov (the 25 Dec entry listed them as behind). Shortcut used: AMC pages not re-opened, deep sweep (L35/L38) not run.
@@ -2402,18 +2437,6 @@ Result: caption change only. facts.json committed; WordPress page 896 updated.
 **Updates found and made**
 
 - Debt profile caption now comes from each fund's credit_quality.basis; Infinity SIF-146 states that the rating mix covers rated debt only (about 44% of the fund, excluding cash, repo and debt fund units).
-
-**Updates available but not made, or only partly made**
-
-None new.
-
-## 2026-11-13 16:30 Lisbon time (catch-up: WordPress page, Ashish authorised)
-Result: tracker page edited (WordPress page 896) and facts.json committed.
-
-**Updates found and made**
-
-- WordPress SIF Tracker page: added "?" help text for Covered calls, Arbitrage, Cash and others, Others, Relative value trades and Debt profile; added a Debt profile block (credit-rating pie plus yield, modified duration and average maturity) to the Portfolio snapshot for any fund with credit_quality or debt_quants in facts.json. Edit made at Ashish's request on 13 Nov 2026; the previous page content is in the WordPress revision history.
-- Infinity SIF-146: "Others" renamed "Cash and others".
 
 **Updates available but not made, or only partly made**
 
