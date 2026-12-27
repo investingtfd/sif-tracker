@@ -7094,7 +7094,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 74.5,
-   "equity_net_pct": 64.09,
+   "equity_net_pct": 48.76,
    "holdings_count": 123,
    "turnover_ratio": 2.09,
    "derivative_gross_exposure_cr": 807.3,
@@ -7168,17 +7168,17 @@
      ],
      [
       "Call options written",
-      -19.23,
+      -19.01,
       "hd"
      ],
      [
-      "Put options (as ICICI reports them)",
-      8.82,
-      "lg"
+      "Put options bought",
+      -6.73,
+      "hd"
      ]
     ],
-    "net": 64.09,
-    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
+    "net": 48.76,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. Written calls and bought puts reduce exposure; options are counted at full value, not delta adjusted."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -7767,7 +7767,7 @@
     ]
    ],
    "equity_gross_pct": 43.15,
-   "equity_net_pct": 11.67,
+   "equity_net_pct": -4.83,
    "holdings_count": 146,
    "turnover_ratio": 2.24,
    "derivative_gross_exposure_cr": 755.17,
@@ -7886,32 +7886,32 @@
     "items": [
      [
       "Equity held",
-      43.15,
+      43.16,
       "eq"
      ],
      [
       "Call options written",
-      -38,
+      -34.09,
       "hd"
      ],
      [
-      "Put options (as ICICI reports them)",
-      10.36,
-      "lg"
-     ],
-     [
-      "Long futures",
-      1.16,
-      "lg"
+      "Put options bought",
+      -4.81,
+      "hd"
      ],
      [
       "Short futures",
-      -5,
+      -3.84,
       "sh"
+     ],
+     [
+      "Index options",
+      -5.25,
+      "hd"
      ]
     ],
-    "net": 11.67,
-    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
+    "net": -4.83,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. Written calls and bought puts reduce exposure; options are counted at full value, not delta adjusted. Commodity positions are not counted."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
@@ -8163,7 +8163,7 @@
    ],
    "top_shorts": [],
    "equity_gross_pct": 85.28,
-   "equity_net_pct": 88.45,
+   "equity_net_pct": 74.59,
    "holdings_count": 117,
    "turnover_ratio": 1.62,
    "derivative_gross_exposure_cr": 170.41,
@@ -8246,13 +8246,13 @@
      ],
      [
       "Call options written",
-      -6.27,
+      -6.22,
       "hd"
      ],
      [
-      "Put options (as ICICI reports them)",
-      7.21,
-      "lg"
+      "Put options bought",
+      -5.66,
+      "hd"
      ],
      [
       "Long futures",
@@ -8260,8 +8260,8 @@
       "lg"
      ]
     ],
-    "net": 88.45,
-    "note": "Net equity on the basis ICICI reports it: shares held, plus its equity options and futures as disclosed in the 30 Nov 2026 workbook. Commodity derivatives are left out."
+    "net": 74.59,
+    "note": "Stock by stock from the 30 Nov 2026 portfolio workbook. Written calls and bought puts reduce exposure; options are counted at full value, not delta adjusted."
    },
    "scheme_details": {
     "as_on": "2026-11-30",
