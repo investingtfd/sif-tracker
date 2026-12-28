@@ -16,33 +16,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "name": "Altiva Active Asset Allocator Long-Short Fund",
-   "amc": "Edelweiss Mutual Fund",
-   "strategy": "Active Asset Allocator Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "Altiva SIF ISID"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "name": "iSIF Sector Rotation Long-Short Fund",
-   "amc": "ICICI Prudential Mutual Fund",
-   "strategy": "Sector Rotation Long-Short",
-   "open": "2026-12-07",
-   "close": "2026-12-21",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "iSIF ISID",
-    "SIFscan"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-28"
-  },
-  {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
    "amc": "Kotak Mutual Fund",
    "strategy": "Active Asset Allocator Long-Short",
