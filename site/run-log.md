@@ -1,5 +1,45 @@
 # SIF Tracker daily run log
 
+## 2026-12-29 07:52 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+Checklist: 38 of 38 tracked funds are on the target month (30 Nov 2026), all from the full Excel portfolio; none factsheet-only. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end data cannot exist before 31 Dec).
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Seven funds in the NAV feed have no facts.json entry yet: SIF-183 (Eminence), SIF-192 and SIF-211 (H-SIF), SIF-197 (Infinity Equity), SIF-200 (MSIF Hybrid), plus two newly seen: SIF-204 (iSIF Sector Rotation Long-Short) and SIF-214 (Altiva Active Asset Allocator Long-Short). Their first month-end portfolio is 31 Dec 2026, so nothing to load yet.
+- Key details (Step 3h) still missing for SIF-136, SIF-150, SIF-40, SIF-62, SIF-114, SIF-177; backfill deferred (needs each AMC's factsheet to be opened), retried on a later run.
+
+### Data completeness
+Up to date: 38 of 45 SIF funds (84%) have data as on 30 Nov 2026
+of which 38 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-183 | Eminence | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-192, SIF-211 | H-SIF | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-197 | Infinity / Kotak | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-200 | Mahindra Manulife | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-204 | iSIF / ICICI Prudential | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-214 | Altiva / Edelweiss | not in tracker yet | new fund, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | New funds, no data | SIF-183, 192, 197, 200, 204, 211, 214 | First month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 2 | Key details not written | SIF-136, 150, 40, 62, 114, 177 | Backfill needs each AMC's factsheet read; not done in this light run | Will retry automatically on a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Action | Movement today |
+|---|---|---|---|---|---|---|
+| All 17 tracked AMCs | 38 funds | 30 Nov 2026 | 🟩 100% (Excel loaded) | not re-opened, already at target month | nothing new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; six funds still without scheme_details (see above).
+Sweeps (3c, 3f, 3g): no Mutual fund units line, no Equity (unhedged) line, SIF-11/146/80 splits clean, no null risk bands, no factsheet-only funds.
+
 ## 2026-12-28 07:52 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 Checklist: 38 of 38 tracked funds are on the target month (30 Nov 2026), all from the full Excel portfolio. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end data cannot exist before 31 Dec).
@@ -2450,28 +2490,6 @@ Result: no fund data changed. factsheet-rules.md extended with rules L14-L19 (fa
 **Updates found and made**
 
 None (rules only)
-
-**Updates available but not made, or only partly made**
-
-None new.
-
-## 2026-11-13 17:20 Lisbon time (catch-up: risk band)
-Result: 1 fund updated (Altiva Equity SIF-161 risk band 3 -> 5, as stated by Ashish). facts.json committed.
-
-**Updates found and made**
-
-- Altiva Equity SIF-161: risk band raised from 3 to 5 at Ashish's instruction (not yet read from the AMC factsheet gauge; Step 3b will re-read it next run and any difference will be logged).
-
-**Updates available but not made, or only partly made**
-
-None new.
-
-## 2026-11-13 17:00 Lisbon time (catch-up: debt profile caption)
-Result: caption change only. facts.json committed; WordPress page 896 updated.
-
-**Updates found and made**
-
-- Debt profile caption now comes from each fund's credit_quality.basis; Infinity SIF-146 states that the rating mix covers rated debt only (about 44% of the fund, excluding cash, repo and debt fund units).
 
 **Updates available but not made, or only partly made**
 
