@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28",
+ "checked_at": "2026-12-29",
  "items": [
   {
    "name": "Numa SIF Equity Long-Short Fund",
@@ -13,7 +13,7 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-29"
   },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
@@ -25,7 +25,7 @@
     "SEBI filings (Mutual Funds draft)"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-29"
   }
  ]
 }
