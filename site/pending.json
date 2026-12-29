@@ -13,7 +13,8 @@
     "SIFscan"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-29",
+   "risk_band": 5
   },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
@@ -25,7 +26,8 @@
     "SEBI filings (Mutual Funds draft)"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-29",
+   "risk_band": 3
   }
  ]
 }
