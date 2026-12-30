@@ -191,4 +191,9 @@ window.annCell=function(f){var d=fundDays(f);if(d<1||f.ann==null)return '—';re
 var orig=window.refreshAllViews;
 window.refreshAllViews=function(){try{Object.keys(FUNDS).forEach(function(c){var f=FUNDS[c],s=f&&f.series;if(f&&f.ann==null&&s&&s.length>1){var d=(new Date(s[s.length-1][0]+'T00:00:00')-new Date(s[0][0]+'T00:00:00'))/864e5;if(d>=1&&s[0][1]>0)f.ann=(Math.pow(s[s.length-1][1]/s[0][1],365/d)-1)*100}})}catch(e){}return orig.apply(this,arguments)};
 try{window.refreshAllViews()}catch(e){}
+/* compare search: close the list on outside click or Escape */
+var st=document.createElement('style');st.textContent='#comparepage .cx-add.tfd-shut #cxRes{display:none!important}';document.head.appendChild(st);
+function cxShut(t){var a=document.querySelector('#comparepage .cx-add');if(a)a.classList.toggle('tfd-shut',!t||!a.contains(t))}
+['pointerdown','focusin','input'].forEach(function(n){document.addEventListener(n,function(e){cxShut(e.target)},true)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')cxShut(null)},true);
 })();
