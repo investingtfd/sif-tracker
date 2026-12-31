@@ -1,20 +1,6 @@
 {
- "checked_at": "2026-12-30",
+ "checked_at": "2026-12-31",
  "items": [
-  {
-   "name": "Numa SIF Equity Long-Short Fund",
-   "amc": "Nuvama Mutual Fund",
-   "strategy": "Equity Long-Short",
-   "open": "2026-12-04",
-   "close": "2026-12-18",
-   "sources": [
-    "SEBI filings (Mutual Funds draft)",
-    "Numa SIF ISID",
-    "SIFscan"
-   ],
-   "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-30"
-  },
   {
    "name": "Infinity Active Asset Allocator Long-Short Fund",
    "amc": "Kotak Mutual Fund",
@@ -25,7 +11,7 @@
     "SEBI filings (Mutual Funds draft)"
    ],
    "status": "NFO closed, awaiting first NAV",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   }
  ]
 }
