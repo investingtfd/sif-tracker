@@ -1,5 +1,45 @@
 # SIF Tracker daily run log
 
+## 2026-12-31 08:19 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+Checklist: 38 of 38 funds with real data are on the target month (30 Nov 2026), all from the full Excel portfolio; none factsheet-only. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end portfolios cannot exist before 31 Dec). Note: the run fired late (scheduled 07:52, started 08:19).
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- Eight funds have no real data yet: SIF-192, 197, 200, 204, 211, 214 are stub placeholders dated 29 Dec; SIF-183 and SIF-206 (new in the NAV feed, now 46 funds) have no entry. First month-end portfolio is 31 Dec 2026, so they will load from January.
+- Key details (Step 3h) still missing for SIF-136, SIF-150, SIF-40, SIF-62, SIF-114, SIF-177; backfill deferred, retried on a later run.
+
+### Data completeness
+Up to date: 38 of 46 SIF funds (83%) have data as on 30 Nov 2026
+of which 38 from the full Excel portfolio and 0 from the factsheet only (full portfolio still to come)
+
+| Fund | AMC | Data as on | Why |
+|---|---|---|---|
+| SIF-183, SIF-206 | not checked | not in tracker yet | new fund, first portfolio not out yet |
+| SIF-192, SIF-211 | H-SIF | placeholder (29 Dec) | new fund, first portfolio not out yet |
+| SIF-197 | Infinity / Kotak | placeholder (29 Dec) | new fund, first portfolio not out yet |
+| SIF-200 | Mahindra Manulife | placeholder (29 Dec) | new fund, first portfolio not out yet |
+| SIF-204 | iSIF / ICICI Prudential | placeholder (29 Dec) | new fund, first portfolio not out yet |
+| SIF-214 | Altiva / Edelweiss | placeholder (29 Dec) | new fund, first portfolio not out yet |
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | New funds, no data | SIF-183, 192, 197, 200, 204, 206, 211, 214 | First month-end portfolio is 31 Dec 2026 | Will retry automatically next run |
+| 2 | Key details not written | SIF-136, 150, 40, 62, 114, 177 | Backfill needs each AMC's factsheet read; not done in this light run | Will retry automatically on a later run |
+
+### AMC by AMC
+| AMC | Funds | Data as on | Done | Page opened | Action | Movement today |
+|---|---|---|---|---|---|---|
+| All tracked AMCs | 38 funds | 30 Nov 2026 | 🟩 100% (Excel loaded) | not re-opened, already at target month | nothing new | none |
+
+Industry AUM (AMFI): as on 30 Nov 2026
+Strategy-split check (Step 3g): not run today.
+Key-details check (Step 3h): none written; six funds still without scheme_details (see above).
+Sweeps (3c, 3f, 3g): not re-run; no funds changed today, no factsheet-only funds.
+
 ## 2026-12-30 09:01 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 Checklist: 38 of 38 fully loaded funds are on the target month (30 Nov 2026), all from the full Excel portfolio; none factsheet-only. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end data cannot exist before 31 Dec). Note: the run fired late (scheduled 07:52 UTC, started 09:01 UTC).
