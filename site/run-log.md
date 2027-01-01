@@ -1,5 +1,24 @@
 # SIF Tracker daily run log
 
+## 2027-01-01 13:19 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only. (Run fired late, scheduled 07:52 UTC.)
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- None found. The target month is now 31 Dec 2026, but no December month-end portfolio is out yet (AMCs publish in the first days of the month). Only The Wealth Company was re-opened as a spot check: its newest files are still 30 Nov 2026. The other AMC pages were not re-opened in this early-holiday run; the next firings will check them.
+
+### Data completeness
+Up to date: 0 of 46 SIF funds (0%) have data as on 31 Dec 2026 (38 are on 30 Nov 2026, six are 29 Dec placeholders, SIF-183 and SIF-206 are not in the tracker yet).
+of which 0 from the full Excel portfolio and 0 from the factsheet only
+
+### Fails and fixes
+No fails today.
+
+### AMC by AMC
+Wealth Company (SIF-105, SIF-111): page opened, newest Excel 30 Nov 2026, action nothing new. All other AMCs: not re-opened, December portfolios not expected on 1 Jan; will be checked on later firings.
+
 ## 2026-12-31 08:19 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only.
 Checklist: 38 of 38 funds with real data are on the target month (30 Nov 2026), all from the full Excel portfolio; none factsheet-only. AMFI industry AUM is as on 30 Nov 2026. Shortcut used: AMC pages not re-opened (all at target month; December month-end portfolios cannot exist before 31 Dec). Note: the run fired late (scheduled 07:52, started 08:19).
