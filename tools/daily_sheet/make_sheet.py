@@ -11,7 +11,7 @@ d = json.load(open(ROOT / 'site' / 'data.json')); F = json.load(open(ROOT / 'sit
 
 # Risk bands (AMC-declared) for funds whose facts entry has none yet: SIFscan fund pages, 10 Dec 2026; H-SIF Hybrid per Ashish (13 Nov, riskometer)
 RISK_FALLBACK = {'SIF-169': 2, 'SIF-174': 5, 'SIF-177': 3, 'SIF-183': 2, 'SIF-192': 2}
-LOGO = {'SUMMIT SIF': 'logo-summit-sif.png', 'SUMMIT SIF': 'logo-summit-sif.png', 'Altiva SIF': 'logo-altiva-sif.svg', 'Magnum SIF': 'logo-magnum-sif.png', 'qsif SIF': 'logo-quant.png', 'iSIF SIF': 'logo-icici-prudential.png', 'Titanium SIF': 'logo-titanium-sif.webp', 'RedHex SIF': 'logo-hsbc.svg', 'Prism SIF': 'logo-jio-blackrock.svg', 'Platinum SIF': 'logo-platinum-sif.svg', 'Arudha SIF': 'logo-bandhan.png', 'Apex SIF': 'logo-apex-sif.jpg', 'Infinity SIF': 'logo-kotak.svg', 'Sapphire SIF': 'logo-sapphire-sif.png', 'Diviniti SIF': 'logo-iti.png', 'WSIF': 'logo-the-wealth-company.svg', 'DynaSIF SIF': 'logo-360-one.svg', 'Arthaya SIF': 'logo-union.png', 'Mahindra Manulife Mutual Fund': 'logo-mahindra-manulife.svg', 'Sundaram Mutual Fund': 'logo-sundaram.png', 'Eminence SIF': 'logo-alphagrep.png', 'H-SIF': 'logo-hdfc.png'}
+LOGO = {'SUMMIT SIF': 'logos/tiles/summit.png', 'Altiva SIF': 'logos/tiles/altiva.png', 'Magnum SIF': 'logos/tiles/magnum.png', 'qsif SIF': 'logos/tiles/qsif.png', 'iSIF SIF': 'logos/tiles/isif.png', 'Titanium SIF': 'logos/tiles/titanium.png', 'RedHex SIF': 'logos/tiles/redhex.png', 'Prism SIF': 'logos/tiles/prism.png', 'Platinum SIF': 'logos/tiles/platinum.png', 'Arudha SIF': 'logos/tiles/arudha.png', 'Apex SIF': 'logos/tiles/apex.png', 'Infinity SIF': 'logos/tiles/infinity.png', 'Sapphire SIF': 'logos/tiles/sapphire.png', 'Diviniti SIF': 'logos/tiles/diviniti.png', 'WSIF': 'logos/tiles/wsif.png', 'DynaSIF SIF': 'logos/tiles/dyna.png', 'Arthaya SIF': 'logos/tiles/arthaya.png', 'Mahindra Manulife Mutual Fund': 'logos/tiles/msif.png', 'Sundaram Mutual Fund': 'logos/tiles/select.png', 'Eminence SIF': 'logos/tiles/eminence.png', 'H-SIF': 'logos/tiles/hsif.png', 'Numa SIF': 'logos/tiles/numa.png'}
 BRAND = {'Altiva SIF': 'Altiva', 'Magnum SIF': 'Magnum', 'qsif SIF': 'qsif', 'iSIF SIF': 'iSIF', 'Titanium SIF': 'Titanium', 'RedHex SIF': 'RedHex', 'Prism SIF': 'Prism', 'Platinum SIF': 'Platinum', 'Arudha SIF': 'Arudha', 'Apex SIF': 'Apex', 'Infinity SIF': 'Infinity', 'Sapphire SIF': 'Sapphire', 'Diviniti SIF': 'Diviniti', 'WSIF': 'WSIF', 'DynaSIF SIF': 'DynaSIF', 'Arthaya SIF': 'Arthaya', 'SUMMIT SIF': 'Summit', 'Mahindra Manulife Mutual Fund': 'MSIF', 'Sundaram Mutual Fund': 'Sundaram', 'Eminence SIF': 'Eminence'}
 
 def cat(c):
@@ -109,8 +109,7 @@ def pc(v, w, hi=False):
 def lgo(prov):
     f = LOGO.get(prov)
     if not f: return "<div style='width:52px'></div>"
-    bg = '#1b3a78' if 'magnum' in f else '#fff'
-    return f"<div style='width:44px;height:26px;margin-right:8px;border-radius:6px;border:1px solid {LINE};background:{bg};display:flex;align-items:center;justify-content:center;padding:2px 4px'><img src='file://{L}/{f}' style='max-height:20px;max-width:36px;object-fit:contain'></div>"
+    return f"<div style='width:44px;height:26px;margin-right:8px;border-radius:6px;border:1px solid {LINE};overflow:hidden;display:flex;align-items:center;justify-content:center'><img src='file://{L}/{f}' style='width:100%;height:100%;object-fit:cover'></div>"
 RB = {1: '#2e8a5a', 2: '#8aae3a', 3: '#d9a22b', 4: '#d9772b', 5: '#b6452c'}
 def rd(r, rank):
     pass
