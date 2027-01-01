@@ -25,12 +25,14 @@
     "HDFC": "logo-hdfc.png",
     "DSP": "logo-dsp.png",
     "Abakkus": "logo-abakkus.png",
-    "Axis": "logo-axis-accelerate.png",
+    "Axis": "logo-accelerate-sif.png",
     "Nuvama": "logo-nuvama.svg",
     "UTI": "logo-uti.webp",
     "Classif": "https://investingtfd.com/wp-content/uploads/2026/12/classif-sif-mark.png",
     "Nippon India": "logo-nippon-india.png",
-    "Motilal Oswal": "logo-motilal-oswal.png"
+    "Motilal Oswal": "logo-motilal-oswal.png",
+    "Baroda BNP Paribas": "logo-baroda-bnp.png",
+    "LIC": "logo-lic.png"
   },
   "aliases": {
     "quant": "Quant",
@@ -88,7 +90,10 @@
     "uti": "UTI",
     "classif": "Classif",
     "nippon": "Nippon India",
-    "motilal": "Motilal Oswal"
+    "motilal": "Motilal Oswal",
+    "baroda": "Baroda BNP Paribas",
+    "lic mutual": "LIC",
+    "lic mf": "LIC"
   },
   "wide": {
     "Edelweiss": "logo-altiva-sif.svg",
