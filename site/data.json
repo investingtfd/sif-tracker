@@ -24991,15 +24991,19 @@
         {
           "date": "2026-12-31",
           "nav": 10.2165
+        },
+        {
+          "date": "2027-01-01",
+          "nav": 10.2123
         }
       ],
-      "latest_date": "2026-12-31",
-      "latest_nav": 10.2165,
-      "change_since_first_pct": 1.97,
-      "change_1d_pct": 0.05,
-      "return_1m_pct": 0.61,
+      "latest_date": "2027-01-01",
+      "latest_nav": 10.2123,
+      "change_since_first_pct": 1.93,
+      "change_1d_pct": -0.04,
+      "return_1m_pct": 0.5,
       "return_3m_pct": null,
-      "return_annualised_pct": 9.82
+      "return_annualised_pct": 9.48
     },
     {
       "scheme_code": "SIF-174",
