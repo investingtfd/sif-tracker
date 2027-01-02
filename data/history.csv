@@ -23407,6 +23407,8 @@ date,scheme_code,scheme_name,provider,category,plan,option,nav,isin_growth,isin_
 2027-01-01,SIF-121,Altiva Equity Ex- Top 100 Long - Short Fund,Altiva SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund),Direct,IDCW,10.7896,INF754K30102,INF754K30110
 2027-01-01,SIF-122,Altiva Equity Ex- Top 100 Long - Short Fund,Altiva SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund),Regular,Growth,10.6966,INF754K30136,
 2027-01-01,SIF-123,Altiva Equity Ex- Top 100 Long - Short Fund,Altiva SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund),Regular,IDCW,10.6965,INF754K30144,
+2027-01-01,SIF-124,iSIF Active Asset Allocator Long-Short Fund,iSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,Growth,10.468,INF109K30059,
+2027-01-01,SIF-125,iSIF Active Asset Allocator Long-Short Fund,iSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,Growth,10.5487,INF109K30067,
 2027-01-01,SIF-126,iSIF Equity Long-Short Fund,iSIF SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Regular,Growth,10.83,INF109K30075,
 2027-01-01,SIF-127,iSIF Equity Long-Short Fund,iSIF SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Direct,Growth,10.92,INF109K30083,
 2027-01-01,SIF-128,RedHex Hybrid Long-Short Fund,RedHex SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Regular,Growth,10.3784,INF336L30015,
@@ -23455,6 +23457,10 @@ date,scheme_code,scheme_name,provider,category,plan,option,nav,isin_growth,isin_
 2027-01-01,SIF-171,MSIF Equity Long-Short Fund,MSIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Regular,IDCW,10.3454,INF174V30027,INF174V30035
 2027-01-01,SIF-172,MSIF Equity Long-Short Fund,MSIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Direct,GROWTH,10.3893,INF174V30043,
 2027-01-01,SIF-174,MSIF Equity Long-Short Fund,MSIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Regular,GROWTH,10.3454,INF174V30019,
+2027-01-01,SIF-175,Summit Active Asset Allocator Long-Short Fund,SUMMIT SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,Growth,10.1799,INF205K30105,
+2027-01-01,SIF-176,Summit Active Asset Allocator Long-Short Fund,SUMMIT SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,IDCW,10.1761,INF205K30113,INF205K30121
+2027-01-01,SIF-177,Summit Active Asset Allocator Long-Short Fund,SUMMIT SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,Growth,10.1634,INF205K30071,
+2027-01-01,SIF-178,Summit Active Asset Allocator Long-Short Fund,SUMMIT SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,IDCW,10.1646,INF205K30089,INF205K30097
 2027-01-01,SIF-181,Eminence Hybrid Long Short Fund,Eminence SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Direct,Growth,10.08,INF2VOA30011,
 2027-01-01,SIF-182,Eminence Hybrid Long Short Fund,Eminence SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Direct,IDCW,10.08,INF2VOA30037,INF2VOA30029
 2027-01-01,SIF-183,Eminence Hybrid Long Short Fund,Eminence SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Regular,Growth,10.0608,INF2VOA30045,
@@ -23533,7 +23539,15 @@ date,scheme_code,scheme_name,provider,category,plan,option,nav,isin_growth,isin_
 2027-01-01,SIF-80,Apex Hybrid Long-Short Fund,Apex SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Regular,GROWTH,10.966,INF209K30040,
 2027-01-01,SIF-81,Apex Hybrid Long-Short Fund,Apex SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Regular,IDCW,10.966,INF209K30057,INF209K30065
 2027-01-01,SIF-83,Apex Hybrid Long-Short Fund,Apex SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Direct,IDCW,11.0639,INF209K30024,INF209K30032
+2027-01-01,SIF-86,DynaSIF Active Asset Allocator Long-Short Fund,DynaSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,IDCW Option,10.5016,INF579M30117,INF579M30125
+2027-01-01,SIF-87,DynaSIF Active Asset Allocator Long-Short Fund,DynaSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,GROWTH OPTION,10.3946,INF579M30075,
+2027-01-01,SIF-88,DynaSIF Active Asset Allocator Long-Short Fund,DynaSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,GROWTH OPTION,10.5016,INF579M30109,
+2027-01-01,SIF-89,DynaSIF Active Asset Allocator Long-Short Fund,DynaSIF SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,IDCW Option,10.3946,INF579M30083,INF579M30091
 2027-01-01,SIF-9,Altiva Hybrid Long-Short Fund,Altiva SIF,Interval Fund Schemes(Hybrid Investment Strategies - Hybrid Long-Short Fund),Direct,Growth,11.1607,INF754K30011,
+2027-01-01,SIF-90,qsif Active Asset Allocator Long-Short Fund,qsif SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,Growth Option,13.0644,INF966L30241,
+2027-01-01,SIF-91,qsif Active Asset Allocator Long-Short Fund,qsif SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,IDCW Option,12.9293,INF966L30225,INF966L30233
+2027-01-01,SIF-92,qsif Active Asset Allocator Long-Short Fund,qsif SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Direct,IDCW Option,13.0644,INF966L30258,INF966L30266
+2027-01-01,SIF-93,qsif Active Asset Allocator Long-Short Fund,qsif SIF,Interval Fund Schemes(Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund),Regular,Growth Option,12.9293,INF966L30217,
 2027-01-01,SIF-94,Sapphire Equity Long-Short SIF,Sapphire SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Direct,IDCW,1019.7328,INF090I30063,INF090I30055
 2027-01-01,SIF-95,Sapphire Equity Long-Short SIF,Sapphire SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Direct,Growth,1019.7328,INF090I30048,
 2027-01-01,SIF-96,Sapphire Equity Long-Short SIF,Sapphire SIF,Open Ended Schemes(Equity Oriented Investment Strategies - Equity Long-Short Fund),Regular,Growth,1008.0026,INF090I30014,
