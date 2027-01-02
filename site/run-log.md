@@ -1,5 +1,32 @@
 # SIF Tracker daily run log
 
+## 2027-01-02 09:08 Lisbon time
+Result: nothing changed; facts.json not touched. Run log only.
+
+**Updates found and made**
+- None
+
+**Updates available but not made, or only partly made**
+- None found. Target month is 31 Dec 2026; no December file was found at the AMCs opened this run (WSIF, Tata/Titanium, HSBC/RedHex). All other AMCs were not re-opened in this run; December portfolios are normally published in the first days of the month.
+
+### Data completeness
+Up to date: 0 of 47 SIF funds (0%) have data as on 31 Dec 2026 (41 funds on 30 Nov 2026, 6 new funds on 29 Dec 2026 from their first portfolio).
+Not yet up to date: all funds; December month-end files not published yet. Not in tracker yet: SIF-183, SIF-206, SIF-217 (in the NAV feed, no published portfolio found; will retry).
+
+### Fails and fixes
+| # | What failed | AMC / fund | Why | Resolution (proposed) |
+|---|---|---|---|---|
+| 1 | Three funds in the NAV feed have no facts entry | SIF-183, SIF-206, SIF-217 | Not identified or first portfolio not checked this run | Will retry automatically next run |
+| 2 | Most AMC pages not opened this run | 14 other AMCs | Run kept light; December files not expected yet | Will retry automatically next run |
+
+### AMC by AMC
+| AMC | Page opened | Newest Excel | Newest factsheet | Action |
+|---|---|---|---|---|
+| WSIF / Wealth Company | yes | 30 Nov 2026 | none published | nothing new |
+| Titanium / Tata | yes (API) | 30 Nov 2026 | 30 Nov 2026 | nothing new |
+| RedHex / HSBC | yes (filtered pages) | 30 Nov 2026 | Nov 2026 | nothing new |
+| Other 14 AMCs | not re-opened | - | - | not checked this run |
+
 ## 2027-01-01 13:19 Lisbon time
 Result: nothing changed; facts.json not touched. Run log only. (Run fired late, scheduled 07:52 UTC.)
 
